@@ -3504,7 +3504,7 @@ function gradeMove(input) {
   }
   const winningBefore = epBefore >= 0.7;
   const lostTheChance = winningBefore && epAfter < 0.5;
-  const missedWin = epBefore >= 0.75 && epBefore - epAfter >= 0.15 && epAfter >= 0.4;
+  const missedWin = epBefore >= 0.65 && epBefore - epAfter >= 0.12;
   if (loss < 0.02) return "excellent";
   if (loss < 0.05) return trap ? "tricky" : "good";
   if (loss < 0.1) return lostTheChance || missedWin ? "miss" : trap ? "tricky" : "inaccuracy";
@@ -3802,6 +3802,9 @@ async function reviewGame(engine, options) {
   const depth = options.depth ?? (mode === "deep" ? 16 : mode === "cloud" ? 18 : 10);
   const movetime = options.movetime ?? (mode === "deep" ? 1500 : mode === "cloud" ? 900 : 350);
   const rating = options.rating ?? 1200;
+  const elo = (tag) => Number((options.pgn.match(new RegExp("\\[" + tag + '\\s+"(\\d+)"\\]')) || [])[1] || 0) || void 0;
+  const ratingW = options.ratings?.w ?? elo("WhiteElo") ?? rating;
+  const ratingB = options.ratings?.b ?? elo("BlackElo") ?? rating;
   const fenHeader = (options.pgn.match(/\[FEN\s+"([^"]+)"\]/) || [])[1];
   const startFen = fenHeader && fenHeader.trim() ? fenHeader.trim() : null;
   const game = new Chess();
@@ -3979,8 +3982,9 @@ async function reviewGame(engine, options) {
     const before = evals[i];
     const after = evals[i + 1];
     const moverSign = mover === "w" ? 1 : -1;
-    const epBefore = expectedPoints(before.cp * moverSign, void 0, rating);
-    const epAfter = expectedPoints(after.cp * moverSign, void 0, rating);
+    const moverRating = mover === "w" ? ratingW : ratingB;
+    const epBefore = expectedPoints(before.cp * moverSign, void 0, moverRating);
+    const epAfter = expectedPoints(after.cp * moverSign, void 0, moverRating);
     const loss = Math.max(0, epBefore - epAfter);
     const uci = move.from + move.to + (move.promotion ?? "");
     const book = isBookMove(fens[i], uci, move.san, i, bookIndex);
@@ -4000,7 +4004,7 @@ async function reviewGame(engine, options) {
       trap,
       allowsMate,
       losesMaterial,
-      rating
+      rating: moverRating
     });
     options.onMoveFeatures?.({
       ply: i,
@@ -4078,7 +4082,7 @@ async function reviewGame(engine, options) {
     color: options.color,
     result: "",
     opening: openingName(sans),
-    accuracy: calibrateAccuracy(accuracyFromCounts(counts, moves.length), rating),
+    accuracy: calibrateAccuracy(accuracyFromCounts(counts, moves.length), options.color === "w" ? ratingW : ratingB),
     phases: {
       w: {
         opening: phaseMoves.w.opening ? calibrateAccuracy(accuracyFromCounts(phaseCounts.w.opening, phaseMoves.w.opening), rating) : null,
@@ -4098,7 +4102,7 @@ async function reviewGame(engine, options) {
     acpl: losses.length ? Math.round(losses.reduce((a, b) => a + b, 0) / losses.length * 10) / 10 : 0,
     counts,
     opponentCounts: oppCounts,
-    opponentAccuracy: calibrateAccuracy(accuracyFromCounts(oppCounts, allMoves.length - moves.length), rating),
+    opponentAccuracy: calibrateAccuracy(accuracyFromCounts(oppCounts, allMoves.length - moves.length), options.color === "w" ? ratingB : ratingW),
     moves,
     allMoves,
     fens,
