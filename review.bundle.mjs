@@ -1,3 +1,4 @@
+export const BUNDLE_BUILD = "mxwdb926";
 // src/reviewcli.ts
 import { readFileSync } from "node:fs";
 
@@ -3498,7 +3499,8 @@ function gradeMove(input) {
   const turnedItAround = epBefore < 0.5 && epAfter >= 0.5;
   const tookTheLead = epBefore >= 0.5 && epBefore < 0.8 && epAfter >= 0.8;
   const bigSwing = rating <= 1200 && epAfter - epBefore >= 0.08;
-  if (isBest) {
+  const equalBest = loss <= 5e-3;
+  if (isBest || equalBest) {
     if ((onlyMove || turnedItAround || tookTheLead || bigSwing) && epBefore < 0.95) return "great";
     return "best";
   }
@@ -3513,19 +3515,9 @@ function gradeMove(input) {
   return "blunder";
 }
 function calibrateAccuracy(raw, rating) {
-  const clamp = (value2) => Math.max(0, Math.min(100, value2));
-  const shift = Math.max(-21, Math.min(0, -21 + 21 / 237 * (rating - 763)));
-  const low = clamp(raw + shift);
-  const mid = clamp(-12.9153 + 1.0987 * raw);
-  const high = clamp(-12.4384 + 1.1122 * raw);
-  let value;
-  if (rating < 1e3) value = low;
-  else if (rating < 1600) {
-    const t = (rating - 1e3) / 600;
-    value = low * (1 - t) + mid * t;
-  } else if (rating < 2e3) value = mid;
-  else value = high;
-  return Math.round(value * 10) / 10;
+  const clamp = (value) => Math.max(0, Math.min(100, value));
+  const shift = rating < 900 ? -10.5 : rating < 1e3 ? -8.2 : rating < 1600 ? -7.8 : rating < 2e3 ? -7 : -4.9;
+  return Math.round(clamp(raw + shift) * 10) / 10;
 }
 function accuracyFromCounts(counts, total) {
   if (!total) return 0;
@@ -4085,14 +4077,14 @@ async function reviewGame(engine, options) {
     accuracy: calibrateAccuracy(accuracyFromCounts(counts, moves.length), options.color === "w" ? ratingW : ratingB),
     phases: {
       w: {
-        opening: phaseMoves.w.opening ? calibrateAccuracy(accuracyFromCounts(phaseCounts.w.opening, phaseMoves.w.opening), rating) : null,
-        middlegame: phaseMoves.w.middlegame ? calibrateAccuracy(accuracyFromCounts(phaseCounts.w.middlegame, phaseMoves.w.middlegame), rating) : null,
-        endgame: phaseMoves.w.endgame ? calibrateAccuracy(accuracyFromCounts(phaseCounts.w.endgame, phaseMoves.w.endgame), rating) : null
+        opening: phaseMoves.w.opening ? calibrateAccuracy(accuracyFromCounts(phaseCounts.w.opening, phaseMoves.w.opening), ratingW) : null,
+        middlegame: phaseMoves.w.middlegame ? calibrateAccuracy(accuracyFromCounts(phaseCounts.w.middlegame, phaseMoves.w.middlegame), ratingW) : null,
+        endgame: phaseMoves.w.endgame ? calibrateAccuracy(accuracyFromCounts(phaseCounts.w.endgame, phaseMoves.w.endgame), ratingW) : null
       },
       b: {
-        opening: phaseMoves.b.opening ? calibrateAccuracy(accuracyFromCounts(phaseCounts.b.opening, phaseMoves.b.opening), rating) : null,
-        middlegame: phaseMoves.b.middlegame ? calibrateAccuracy(accuracyFromCounts(phaseCounts.b.middlegame, phaseMoves.b.middlegame), rating) : null,
-        endgame: phaseMoves.b.endgame ? calibrateAccuracy(accuracyFromCounts(phaseCounts.b.endgame, phaseMoves.b.endgame), rating) : null
+        opening: phaseMoves.b.opening ? calibrateAccuracy(accuracyFromCounts(phaseCounts.b.opening, phaseMoves.b.opening), ratingB) : null,
+        middlegame: phaseMoves.b.middlegame ? calibrateAccuracy(accuracyFromCounts(phaseCounts.b.middlegame, phaseMoves.b.middlegame), ratingB) : null,
+        endgame: phaseMoves.b.endgame ? calibrateAccuracy(accuracyFromCounts(phaseCounts.b.endgame, phaseMoves.b.endgame), ratingB) : null
       }
     },
     ratings: {
