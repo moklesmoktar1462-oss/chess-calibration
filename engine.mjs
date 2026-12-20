@@ -45,7 +45,7 @@ export async function createEngine() {
             send('setoption name MultiPV value ' + multipv);
             send('ucinewgame');
             send('position fen ' + fen);
-            const go = movetime ? `go movetime ${movetime}` : `go depth ${depth}`;
+            const go = movetime && depth ? `go depth ${depth} movetime ${movetime}` : movetime ? `go movetime ${movetime}` : `go depth ${depth}`;
             send(go);
             const best = await waitFor((l) => l.startsWith('bestmove'), (movetime || depth * 4000) + 30000);
             const lines = [];
