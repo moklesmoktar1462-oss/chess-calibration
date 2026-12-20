@@ -1,7 +1,7 @@
 {
  "model": "book-v1",
  "note": "Calibration measurements, not evidence of model improvement. Rows are partitioned by buildId; never average across builds. gen0-old-harness-pre-2304 rows predate 23:04 and are not comparable to current builds.",
- "mergedAt": "2026-12-20T22:05:08.914Z",
+ "mergedAt": "2026-12-20T22:06:13.019Z",
  "totals": {
   "rows": 4588,
   "distinctGames": 4588,
