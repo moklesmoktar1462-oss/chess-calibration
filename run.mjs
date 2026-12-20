@@ -20,11 +20,12 @@ const bundleText = readFileSync(new URL('./review.bundle.mjs', import.meta.url),
 const codeSha = createHash('sha256').update(bundleText).digest('hex').slice(0, 16);
 const buildId = (() => {
     const patterns = [
+        /BUNDLE_BUILD\s*=\s*['"]([A-Za-z0-9._-]+)['"]/,
         /BUILD_ID\s*=\s*['"]([A-Za-z0-9._-]+)['"]/,
         /buildId\s*=\s*['"]([A-Za-z0-9._-]+)['"]/,
         /siteBuild\s*=\s*['"]([A-Za-z0-9._-]+)['"]/,
         /\bbuild[:=]\s*['"]?([A-Za-z0-9._-]{4,})['"]?/i,
-        /\b(mxwc[A-Za-z0-9]+)\b/,
+        /\b(mxw[A-Za-z0-9]{4,})\b/,
     ];
     for (const re of patterns) {
         const hit = bundleText.match(re);
