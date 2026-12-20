@@ -3489,9 +3489,10 @@ function expectedPoints(cp, mate, rating) {
 function gradeMove(input) {
   const { loss, epBefore, epAfter, isBest, book, sacrifice, onlyMove, trap, allowsMate, losesMaterial } = input;
   const rating = input.rating ?? 1200;
-  if (book) return "book";
+  if (book && loss < 0.05) return "book";
   const lenient = rating <= 1200;
-  if ((isBest || loss < 0.02) && sacrifice && epAfter >= (lenient ? 0.4 : 0.45) && epBefore <= (lenient ? 0.95 : 0.9)) {
+  const onlyGoodMove = onlyMove && isBest && epAfter >= 0.55 && epBefore <= 0.9;
+  if ((isBest || loss < 0.02) && sacrifice && epAfter >= (lenient ? 0.4 : 0.45) && epBefore <= (lenient ? 0.95 : 0.9) || onlyGoodMove) {
     return "brilliant";
   }
   const turnedItAround = epBefore < 0.5 && epAfter >= 0.5;
@@ -3503,12 +3504,28 @@ function gradeMove(input) {
   }
   const winningBefore = epBefore >= 0.7;
   const lostTheChance = winningBefore && epAfter < 0.5;
+  const missedWin = epBefore >= 0.75 && epBefore - epAfter >= 0.15 && epAfter >= 0.4;
   if (loss < 0.02) return "excellent";
   if (loss < 0.05) return trap ? "tricky" : "good";
-  if (loss < 0.1) return lostTheChance ? "miss" : trap ? "tricky" : "inaccuracy";
-  if (loss < 0.2) return lostTheChance ? "miss" : "mistake";
-  if (lostTheChance) return "miss";
+  if (loss < 0.1) return lostTheChance || missedWin ? "miss" : trap ? "tricky" : "inaccuracy";
+  if (loss < 0.2) return lostTheChance || missedWin ? "miss" : "mistake";
+  if (lostTheChance || missedWin) return "miss";
   return "blunder";
+}
+function calibrateAccuracy(raw, rating) {
+  const clamp = (value2) => Math.max(0, Math.min(100, value2));
+  const shift = Math.max(-21, Math.min(0, -21 + 21 / 237 * (rating - 763)));
+  const low = clamp(raw + shift);
+  const mid = clamp(-12.9153 + 1.0987 * raw);
+  const high = clamp(-12.4384 + 1.1122 * raw);
+  let value;
+  if (rating < 1e3) value = low;
+  else if (rating < 1600) {
+    const t = (rating - 1e3) / 600;
+    value = low * (1 - t) + mid * t;
+  } else if (rating < 2e3) value = mid;
+  else value = high;
+  return Math.round(value * 10) / 10;
 }
 function accuracyFromCounts(counts, total) {
   if (!total) return 0;
@@ -3782,16 +3799,22 @@ function aftermath(fenAfter, mover, mateAfterWhite) {
 }
 async function reviewGame(engine, options) {
   const mode = options.mode ?? "cloud";
-  const depth = mode === "deep" ? Math.max(16, options.depth ?? 16) : mode === "cloud" ? 18 : 10;
-  const movetime = mode === "deep" ? 1500 : mode === "cloud" ? 900 : 350;
+  const depth = options.depth ?? (mode === "deep" ? 16 : mode === "cloud" ? 18 : 10);
+  const movetime = options.movetime ?? (mode === "deep" ? 1500 : mode === "cloud" ? 900 : 350);
   const rating = options.rating ?? 1200;
+  const fenHeader = (options.pgn.match(/\[FEN\s+"([^"]+)"\]/) || [])[1];
+  const startFen = fenHeader && fenHeader.trim() ? fenHeader.trim() : null;
   const game = new Chess();
-  game.loadPgn(options.pgn);
+  try {
+    game.loadPgn(options.pgn);
+  } catch (error) {
+    if (!startFen) throw error;
+  }
   const verbose = game.history({ verbose: true });
   const sans = verbose.map((m) => m.san);
   const bookIndex = await loadBook().catch(() => null);
   const fens = [];
-  const replay = new Chess();
+  const replay = startFen ? new Chess(startFen) : new Chess();
   fens.push(replay.fen());
   for (const move of verbose) {
     try {
@@ -3802,6 +3825,7 @@ async function reviewGame(engine, options) {
     fens.push(replay.fen());
   }
   const total = fens.length;
+  if (total < 2) throw new Error("review: the PGN has no moves");
   const localPoint = async (index2) => {
     const result = await engine.search(fens[index2], { depth, movetime, multipv: 2 });
     const white = toWhite(fens[index2], result);
@@ -3879,6 +3903,37 @@ async function reviewGame(engine, options) {
     const first = evals[i].cp;
     const second = evals[i].secondCp;
     if (second !== void 0 && Math.abs(first - second) >= 50) onlyMovePlies.add(i);
+  }
+  const finishAt = evals.findIndex((point) => point.mate !== void 0 && point.mate !== null);
+  if (finishAt > 0 && engine && !options.isCancelled?.()) {
+    const from = Math.max(0, finishAt - 6);
+    for (let i = from; i < finishAt; i += 1) {
+      if (options.isCancelled?.()) break;
+      try {
+        const deep = await engine.search(fens[i], { depth: Math.min(depth + 6, 26), movetime: Math.max(movetime, 2e3), multipv: 2 });
+        const white = toWhite(fens[i], deep);
+        let bestSan;
+        if (deep.best) {
+          const probe = new Chess(fens[i]);
+          try {
+            const played = probe.move({ from: deep.best.slice(0, 2), to: deep.best.slice(2, 4), promotion: deep.best.slice(4, 5) || void 0 });
+            bestSan = played?.san;
+          } catch (error) {
+            bestSan = void 0;
+          }
+        }
+        evals[i] = {
+          cp: white.cp,
+          mate: white.mate,
+          best: deep.best,
+          bestSan,
+          secondCp: white.lines[1]?.cp,
+          depth: deep.depth,
+          source: "local"
+        };
+      } catch (error) {
+      }
+    }
   }
   const winPercents = evals.map((point) => expectedPoints(point.cp, point.mate, rating) * 100);
   const moves = [];
@@ -3975,6 +4030,9 @@ async function reviewGame(engine, options) {
     losses.push(loss);
     moves.push(entry);
   }
+  if (!verbose.length) throw new Error("review: the PGN contains no moves");
+  if (!allMoves.length) throw new Error("review: no move of this game could be evaluated");
+  if (!moves.length) throw new Error("review: no move of the reviewed side could be evaluated");
   const errors = moves.map((m, index2) => ({ m, index: index2 })).filter((entry) => ["blunder", "mistake", "miss", "inaccuracy"].includes(entry.m.label)).sort((a, b) => b.m.loss - a.m.loss).map((entry) => entry.index);
   return {
     id: "rev-" + Date.now().toString(36),
@@ -3983,11 +4041,11 @@ async function reviewGame(engine, options) {
     color: options.color,
     result: "",
     opening: openingName(sans),
-    accuracy: accuracyFromCounts(counts, moves.length),
+    accuracy: calibrateAccuracy(accuracyFromCounts(counts, moves.length), rating),
     acpl: losses.length ? Math.round(losses.reduce((a, b) => a + b, 0) / losses.length * 10) / 10 : 0,
     counts,
     opponentCounts: oppCounts,
-    opponentAccuracy: accuracyFromCounts(oppCounts, allMoves.length - moves.length),
+    opponentAccuracy: calibrateAccuracy(accuracyFromCounts(oppCounts, allMoves.length - moves.length), rating),
     moves,
     allMoves,
     fens,
