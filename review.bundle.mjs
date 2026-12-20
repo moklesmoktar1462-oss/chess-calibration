@@ -3941,6 +3941,36 @@ async function reviewGame(engine, options) {
   const losses = [];
   const counts = {};
   const oppCounts = {};
+  const phaseOf = [];
+  const bookExit = bookPlies.size ? Math.max(...Array.from(bookPlies)) + 1 : 0;
+  let endgameStart = Number.POSITIVE_INFINITY;
+  {
+    const material = (fen) => {
+      const board = fen.split(" ")[0];
+      let total2 = 0;
+      for (const ch of board) {
+        const piece = ch.toLowerCase();
+        if (piece === "q") total2 += 9;
+        else if (piece === "r") total2 += 5;
+        else if (piece === "b" || piece === "n") total2 += 3;
+      }
+      return total2;
+    };
+    for (let i = 0; i < fens.length; i++) {
+      if (material(fens[i]) <= 13) {
+        endgameStart = i;
+        break;
+      }
+    }
+  }
+  const phaseCounts = {
+    w: { opening: {}, middlegame: {}, endgame: {} },
+    b: { opening: {}, middlegame: {}, endgame: {} }
+  };
+  const phaseMoves = {
+    w: { opening: 0, middlegame: 0, endgame: 0 },
+    b: { opening: 0, middlegame: 0, endgame: 0 }
+  };
   const oppLosses = [];
   for (let i = 0; i < verbose.length && i + 1 < evals.length; i++) {
     const move = verbose[i];
@@ -4021,6 +4051,11 @@ async function reviewGame(engine, options) {
     if (enginePlayed) entry.engine = true;
     allMoves.push(entry);
     if (enginePlayed) continue;
+    const phase = i < bookExit ? "opening" : i >= endgameStart ? "endgame" : "middlegame";
+    phaseOf.push(phase);
+    const phaseSide = mine ? "w" : "b";
+    phaseCounts[phaseSide][phase][label] = (phaseCounts[phaseSide][phase][label] ?? 0) + 1;
+    phaseMoves[phaseSide][phase] += 1;
     if (!mine) {
       oppCounts[label] = (oppCounts[label] ?? 0) + 1;
       oppLosses.push(loss);
@@ -4033,6 +4068,8 @@ async function reviewGame(engine, options) {
   if (!verbose.length) throw new Error("review: the PGN contains no moves");
   if (!allMoves.length) throw new Error("review: no move of this game could be evaluated");
   if (!moves.length) throw new Error("review: no move of the reviewed side could be evaluated");
+  if (!oppLosses.length) throw new Error("review: no move of the opponent could be evaluated");
+  if (moves.length < 3 || oppLosses.length < 3) throw new Error("review: too few moves to score this game");
   const errors = moves.map((m, index2) => ({ m, index: index2 })).filter((entry) => ["blunder", "mistake", "miss", "inaccuracy"].includes(entry.m.label)).sort((a, b) => b.m.loss - a.m.loss).map((entry) => entry.index);
   return {
     id: "rev-" + Date.now().toString(36),
@@ -4042,6 +4079,22 @@ async function reviewGame(engine, options) {
     result: "",
     opening: openingName(sans),
     accuracy: calibrateAccuracy(accuracyFromCounts(counts, moves.length), rating),
+    phases: {
+      w: {
+        opening: phaseMoves.w.opening ? calibrateAccuracy(accuracyFromCounts(phaseCounts.w.opening, phaseMoves.w.opening), rating) : null,
+        middlegame: phaseMoves.w.middlegame ? calibrateAccuracy(accuracyFromCounts(phaseCounts.w.middlegame, phaseMoves.w.middlegame), rating) : null,
+        endgame: phaseMoves.w.endgame ? calibrateAccuracy(accuracyFromCounts(phaseCounts.w.endgame, phaseMoves.w.endgame), rating) : null
+      },
+      b: {
+        opening: phaseMoves.b.opening ? calibrateAccuracy(accuracyFromCounts(phaseCounts.b.opening, phaseMoves.b.opening), rating) : null,
+        middlegame: phaseMoves.b.middlegame ? calibrateAccuracy(accuracyFromCounts(phaseCounts.b.middlegame, phaseMoves.b.middlegame), rating) : null,
+        endgame: phaseMoves.b.endgame ? calibrateAccuracy(accuracyFromCounts(phaseCounts.b.endgame, phaseMoves.b.endgame), rating) : null
+      }
+    },
+    ratings: {
+      w: Number((options.pgn.match(/\[WhiteElo\s+"(\d+)"\]/) || [])[1] || 0) || void 0,
+      b: Number((options.pgn.match(/\[BlackElo\s+"(\d+)"\]/) || [])[1] || 0) || void 0
+    },
     acpl: losses.length ? Math.round(losses.reduce((a, b) => a + b, 0) / losses.length * 10) / 10 : 0,
     counts,
     opponentCounts: oppCounts,
