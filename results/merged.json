@@ -1,14 +1,14 @@
 {
  "model": "book-v1",
  "note": "Calibration measurements, not evidence of model improvement. Rows are partitioned by buildId and codeGeneration; never average across builds. Only buildId mxwdb926 rows are frozen-build eligible (frozenBuildEligible=true). Kaggle/Colab rows are labelled gen-kaggle-old-review-* because they ran the OLD review code, whatever their file dates suggest; they are corpus, not frozen-build evidence.",
- "mergedAt": "2026-12-20T23:45:51.113Z",
+ "mergedAt": "2026-12-20T23:50:44.617Z",
  "totals": {
-  "rows": 6777,
-  "distinctGames": 6777,
+  "rows": 6897,
+  "distinctGames": 6897,
   "excludedRows": 135,
   "builds": {
    "build-unstamped": 5825,
-   "mxwdb926": 952
+   "mxwdb926": 1072
   }
  },
  "cohorts": [
@@ -60,12 +60,12 @@
    "cohort": "elite-b13",
    "buildId": "mxwdb926",
    "codeSha": "a0ccf94a5ba4524b",
-   "rows": 260,
+   "rows": 320,
    "excludedRows": 0,
-   "meanAbsErrorClean": 6.18,
-   "meanAbsErrorNoZeroSide": 6.18,
-   "meanAbsErrorWithBroken": 6.18,
-   "biasClean": 0.4
+   "meanAbsErrorClean": 5.95,
+   "meanAbsErrorNoZeroSide": 5.95,
+   "meanAbsErrorWithBroken": 5.95,
+   "biasClean": 0.18
   },
   {
    "cohort": "elite-b2",
@@ -181,12 +181,12 @@
    "cohort": "hik-b9",
    "buildId": "mxwdb926",
    "codeSha": "a0ccf94a5ba4524b",
-   "rows": 301,
+   "rows": 361,
    "excludedRows": 0,
-   "meanAbsErrorClean": 6.6,
-   "meanAbsErrorNoZeroSide": 6.6,
-   "meanAbsErrorWithBroken": 6.6,
-   "biasClean": 0.28
+   "meanAbsErrorClean": 6.56,
+   "meanAbsErrorNoZeroSide": 6.56,
+   "meanAbsErrorWithBroken": 6.56,
+   "biasClean": 0.35
   },
   {
    "cohort": "hikaru-b2",
@@ -95910,6 +95910,4213 @@
    "cohort": "elite-b13",
    "source": "c5-50692162778/results-12.json",
    "runShard": 12,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/37566593139",
+   "plies": 28,
+   "band": "elite",
+   "truth": {
+    "w": 99.85,
+    "b": 99.6
+   },
+   "ours": {
+    "w": 92,
+    "b": 95.1
+   },
+   "counts": {
+    "book": 5,
+    "best": 5,
+    "great": 2,
+    "excellent": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 9,
+    "great": 2
+   },
+   "seconds": 20,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 90.2,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 95.1,
+     "endgame": null
+    }
+   },
+   "opening": "Ruy Lopez",
+   "ratings": {
+    "w": 2925,
+    "b": 3213
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4486824755",
+   "plies": 35,
+   "band": "elite",
+   "truth": {
+    "w": 98.66,
+    "b": 78.92
+   },
+   "ours": {
+    "w": 90.1,
+    "b": 78.1
+   },
+   "counts": {
+    "book": 5,
+    "excellent": 4,
+    "best": 7,
+    "inaccuracy": 1,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "excellent": 3,
+    "good": 1,
+    "best": 4,
+    "great": 1,
+    "inaccuracy": 1,
+    "mistake": 1,
+    "blunder": 1
+   },
+   "seconds": 24,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 88.2,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 71,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 3291,
+    "b": 3068
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4688974664",
+   "plies": 42,
+   "band": "elite",
+   "truth": {
+    "w": 78.02,
+    "b": 90.83
+   },
+   "ours": {
+    "w": 84.9,
+    "b": 88.9
+   },
+   "counts": {
+    "book": 4,
+    "inaccuracy": 3,
+    "good": 3,
+    "tricky": 1,
+    "best": 7,
+    "excellent": 1,
+    "mistake": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "mistake": 1,
+    "good": 3,
+    "excellent": 2,
+    "inaccuracy": 1,
+    "best": 8,
+    "brilliant": 2
+   },
+   "seconds": 33,
+   "phases": {
+    "w": {
+     "opening": 94.7,
+     "middlegame": 81.9,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 87.5,
+     "endgame": null
+    }
+   },
+   "opening": "b3 e5 Bb2",
+   "ratings": {
+    "w": 2991,
+    "b": 3264
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4470171724",
+   "plies": 60,
+   "band": "elite",
+   "truth": {
+    "w": 87.39,
+    "b": 91.87
+   },
+   "ours": {
+    "w": 82.4,
+    "b": 87.2
+   },
+   "counts": {
+    "book": 2,
+    "excellent": 2,
+    "best": 14,
+    "inaccuracy": 2,
+    "good": 3,
+    "great": 2,
+    "brilliant": 2,
+    "mistake": 1,
+    "blunder": 2
+   },
+   "opponentCounts": {
+    "book": 2,
+    "excellent": 5,
+    "good": 4,
+    "best": 12,
+    "inaccuracy": 3,
+    "great": 1,
+    "brilliant": 2,
+    "miss": 1
+   },
+   "seconds": 62,
+   "phases": {
+    "w": {
+     "opening": 87.8,
+     "middlegame": 81.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 86.6,
+     "endgame": null
+    }
+   },
+   "opening": "Indian defence",
+   "ratings": {
+    "w": 2705,
+    "b": 2769
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/124578606971",
+   "plies": 68,
+   "band": "elite",
+   "truth": {
+    "w": 75.5,
+    "b": 85.18
+   },
+   "ours": {
+    "w": 75.5,
+    "b": 87.7
+   },
+   "counts": {
+    "book": 3,
+    "best": 11,
+    "good": 6,
+    "brilliant": 1,
+    "blunder": 3,
+    "tricky": 2,
+    "great": 4,
+    "mistake": 3,
+    "excellent": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 11,
+    "excellent": 1,
+    "inaccuracy": 3,
+    "great": 2,
+    "brilliant": 7,
+    "good": 4,
+    "miss": 1,
+    "mistake": 1
+   },
+   "seconds": 56,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 74.8,
+     "endgame": 35.6
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 85.8,
+     "endgame": 95.1
+    }
+   },
+   "opening": "Modern",
+   "ratings": {
+    "w": 2887,
+    "b": 3295
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5478953304",
+   "plies": 78,
+   "band": "elite",
+   "truth": {
+    "w": 87.64,
+    "b": 88.73
+   },
+   "ours": {
+    "w": 87.6,
+    "b": 86.7
+   },
+   "counts": {
+    "book": 4,
+    "good": 6,
+    "best": 15,
+    "excellent": 4,
+    "inaccuracy": 6,
+    "mistake": 1,
+    "great": 2,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 5,
+    "good": 6,
+    "best": 14,
+    "inaccuracy": 3,
+    "great": 1,
+    "brilliant": 5,
+    "mistake": 1,
+    "miss": 1
+   },
+   "seconds": 66,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 86.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 89.6,
+     "middlegame": 86.4,
+     "endgame": null
+    }
+   },
+   "opening": "French-style d4",
+   "ratings": {
+    "w": 3033,
+    "b": 3176
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4925744045",
+   "plies": 85,
+   "band": "elite",
+   "truth": {
+    "w": 94.87,
+    "b": 93.01
+   },
+   "ours": {
+    "w": 86.6,
+    "b": 88.7
+   },
+   "counts": {
+    "book": 4,
+    "best": 26,
+    "excellent": 4,
+    "good": 3,
+    "inaccuracy": 2,
+    "brilliant": 2,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "book": 1,
+    "best": 24,
+    "excellent": 3,
+    "great": 5,
+    "good": 5,
+    "inaccuracy": 2,
+    "mistake": 1,
+    "blunder": 1
+   },
+   "seconds": 76,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 85.5,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 88.1,
+     "endgame": null
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 3176,
+    "b": 2908
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4694909619",
+   "plies": 94,
+   "band": "elite",
+   "truth": {
+    "w": 96.51,
+    "b": 97.5
+   },
+   "ours": {
+    "w": 92.2,
+    "b": 94
+   },
+   "counts": {
+    "book": 5,
+    "best": 28,
+    "great": 6,
+    "good": 2,
+    "inaccuracy": 2,
+    "tricky": 1,
+    "excellent": 2,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 32,
+    "great": 2,
+    "excellent": 3,
+    "good": 3,
+    "brilliant": 2,
+    "inaccuracy": 2
+   },
+   "seconds": 76,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 91.2,
+     "endgame": 95.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 93.6,
+     "endgame": 95.1
+    }
+   },
+   "opening": "Ruy Lopez",
+   "ratings": {
+    "w": 3057,
+    "b": 3213
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/2027368904",
+   "plies": 105,
+   "band": "elite",
+   "truth": {
+    "w": 83.05,
+    "b": 82.5
+   },
+   "ours": {
+    "w": 82.3,
+    "b": 85.3
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 5,
+    "best": 27,
+    "inaccuracy": 5,
+    "miss": 3,
+    "blunder": 1,
+    "brilliant": 3,
+    "great": 4,
+    "good": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 15,
+    "inaccuracy": 4,
+    "excellent": 6,
+    "blunder": 2,
+    "good": 4,
+    "miss": 1,
+    "great": 12,
+    "brilliant": 4
+   },
+   "seconds": 73,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 80.4,
+     "endgame": 83.9
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 80.5,
+     "endgame": 95.1
+    }
+   },
+   "opening": "Nimzo/Queens Indian",
+   "ratings": {
+    "w": 2474,
+    "b": 2535
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/108831048209",
+   "plies": 122,
+   "band": "elite",
+   "truth": {
+    "w": 94.62,
+    "b": 94.99
+   },
+   "ours": {
+    "w": 91.4,
+    "b": 91.3
+   },
+   "counts": {
+    "book": 2,
+    "best": 36,
+    "mistake": 2,
+    "good": 8,
+    "inaccuracy": 2,
+    "tricky": 1,
+    "great": 7,
+    "excellent": 3
+   },
+   "opponentCounts": {
+    "book": 2,
+    "excellent": 5,
+    "good": 5,
+    "best": 42,
+    "great": 1,
+    "inaccuracy": 3,
+    "brilliant": 2,
+    "miss": 1
+   },
+   "seconds": 89,
+   "phases": {
+    "w": {
+     "opening": 74.7,
+     "middlegame": 92.3,
+     "endgame": 93.9
+    },
+    "b": {
+     "opening": 91.9,
+     "middlegame": 89.7,
+     "endgame": 94
+    }
+   },
+   "opening": "Scandinavian",
+   "ratings": {
+    "w": 2671,
+    "b": 2700
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/32809210395",
+   "plies": 129,
+   "band": "elite",
+   "truth": {
+    "w": 85.88,
+    "b": 80.74
+   },
+   "ours": {
+    "w": 88.4,
+    "b": 87
+   },
+   "counts": {
+    "book": 5,
+    "best": 29,
+    "excellent": 8,
+    "brilliant": 12,
+    "good": 6,
+    "miss": 2,
+    "inaccuracy": 2,
+    "great": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 5,
+    "best": 35,
+    "mistake": 2,
+    "inaccuracy": 3,
+    "good": 9,
+    "great": 4,
+    "blunder": 2
+   },
+   "seconds": 117,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 87.2,
+     "endgame": 95.1
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 86.2,
+     "endgame": 91.9
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 3121,
+    "b": 2943
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/17614948891",
+   "plies": 141,
+   "band": "elite",
+   "truth": {
+    "w": 89.55,
+    "b": 87.21
+   },
+   "ours": {
+    "w": 86,
+    "b": 84.6
+   },
+   "counts": {
+    "book": 5,
+    "good": 11,
+    "best": 29,
+    "inaccuracy": 5,
+    "excellent": 14,
+    "miss": 2,
+    "mistake": 1,
+    "great": 4
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 31,
+    "tricky": 2,
+    "good": 9,
+    "inaccuracy": 2,
+    "excellent": 12,
+    "blunder": 3,
+    "great": 4,
+    "brilliant": 2,
+    "miss": 1
+   },
+   "seconds": 132,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 85.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 83.8,
+     "endgame": null
+    }
+   },
+   "opening": "f4 g6 Nf3",
+   "ratings": {
+    "w": 2879,
+    "b": 3141
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/6227583511",
+   "plies": 155,
+   "band": "elite",
+   "truth": {
+    "w": 98.61,
+    "b": 98.67
+   },
+   "ours": {
+    "w": 88,
+    "b": 89.6
+   },
+   "counts": {
+    "book": 3,
+    "best": 48,
+    "good": 5,
+    "excellent": 10,
+    "inaccuracy": 4,
+    "tricky": 1,
+    "blunder": 2,
+    "mistake": 1,
+    "great": 4
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 43,
+    "excellent": 10,
+    "good": 8,
+    "great": 5,
+    "tricky": 1,
+    "brilliant": 2,
+    "miss": 1,
+    "inaccuracy": 2,
+    "mistake": 1
+   },
+   "seconds": 135,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 87.5,
+     "endgame": 87.8
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 89,
+     "endgame": 95.1
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 3182,
+    "b": 2904
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/97438184789",
+   "plies": 168,
+   "band": "elite",
+   "truth": {
+    "w": 76.39,
+    "b": 82.05
+   },
+   "ours": {
+    "w": 79.8,
+    "b": 80.1
+   },
+   "counts": {
+    "book": 5,
+    "good": 10,
+    "tricky": 2,
+    "great": 11,
+    "inaccuracy": 9,
+    "best": 23,
+    "excellent": 7,
+    "brilliant": 7,
+    "miss": 3,
+    "mistake": 6,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 2,
+    "best": 30,
+    "good": 8,
+    "mistake": 4,
+    "inaccuracy": 8,
+    "excellent": 9,
+    "blunder": 2,
+    "great": 9,
+    "brilliant": 9,
+    "miss": 3
+   },
+   "seconds": 152,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 78.2,
+     "endgame": 83.9
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 77.3,
+     "endgame": 95.1
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 2688,
+    "b": 3241
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/80659924349",
+   "plies": 211,
+   "band": "elite",
+   "truth": {
+    "w": 85.74,
+    "b": 85.53
+   },
+   "ours": {
+    "w": 82.4,
+    "b": 87.4
+   },
+   "counts": {
+    "book": 3,
+    "best": 59,
+    "excellent": 14,
+    "good": 5,
+    "inaccuracy": 3,
+    "tricky": 3,
+    "brilliant": 9,
+    "miss": 5,
+    "great": 2,
+    "mistake": 2,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 10,
+    "best": 48,
+    "inaccuracy": 9,
+    "excellent": 18,
+    "tricky": 1,
+    "mistake": 2,
+    "brilliant": 1,
+    "great": 11,
+    "blunder": 2
+   },
+   "seconds": 173,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 78.5,
+     "endgame": 88.4
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 85,
+     "endgame": 91.1
+    }
+   },
+   "opening": "Indian defence",
+   "ratings": {
+    "w": 3010,
+    "b": 3200
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/80397076619",
+   "plies": 36,
+   "band": "elite",
+   "truth": {
+    "w": 64.41,
+    "b": 76.37
+   },
+   "ours": {
+    "w": 74.6,
+    "b": 80.7
+   },
+   "counts": {
+    "book": 5,
+    "good": 2,
+    "best": 4,
+    "inaccuracy": 3,
+    "blunder": 3,
+    "great": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 1,
+    "best": 8,
+    "miss": 1,
+    "good": 2,
+    "mistake": 1,
+    "brilliant": 1,
+    "inaccuracy": 1
+   },
+   "seconds": 37,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 66.7,
+     "endgame": null
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 76.8,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 3044,
+    "b": 3332
+   },
+   "acpl": 0.1,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/54954336917",
+   "plies": 71,
+   "band": "elite",
+   "truth": {
+    "w": 86.2,
+    "b": 72.39
+   },
+   "ours": {
+    "w": 86.8,
+    "b": 82.8
+   },
+   "counts": {
+    "book": 5,
+    "good": 3,
+    "tricky": 1,
+    "excellent": 3,
+    "best": 12,
+    "inaccuracy": 2,
+    "mistake": 1,
+    "brilliant": 8,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 3,
+    "good": 8,
+    "best": 10,
+    "great": 3,
+    "inaccuracy": 3,
+    "mistake": 4
+   },
+   "seconds": 69,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 85.4,
+     "endgame": null
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 81.4,
+     "endgame": null
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 3345,
+    "b": 3037
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/2006014220",
+   "plies": 91,
+   "band": "elite",
+   "truth": {
+    "w": 58.91,
+    "b": 62.97
+   },
+   "ours": {
+    "w": 63.6,
+    "b": 65.3
+   },
+   "counts": {
+    "book": 5,
+    "best": 15,
+    "brilliant": 3,
+    "blunder": 4,
+    "inaccuracy": 2,
+    "mistake": 4,
+    "miss": 3,
+    "good": 2,
+    "great": 3,
+    "excellent": 5
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 3,
+    "excellent": 3,
+    "best": 15,
+    "miss": 5,
+    "mistake": 3,
+    "great": 4,
+    "inaccuracy": 3,
+    "brilliant": 3,
+    "blunder": 2
+   },
+   "seconds": 76,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 59.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 61.5,
+     "endgame": null
+    }
+   },
+   "opening": "English",
+   "ratings": {
+    "w": 2589,
+    "b": 2446
+   },
+   "acpl": 0.1,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/75228613337",
+   "plies": 129,
+   "band": "elite",
+   "truth": {
+    "w": 72.28,
+    "b": 72.79
+   },
+   "ours": {
+    "w": 74.5,
+    "b": 75.1
+   },
+   "counts": {
+    "book": 5,
+    "best": 30,
+    "excellent": 7,
+    "blunder": 5,
+    "inaccuracy": 2,
+    "good": 7,
+    "tricky": 2,
+    "brilliant": 1,
+    "miss": 2,
+    "mistake": 3,
+    "great": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 22,
+    "miss": 6,
+    "excellent": 9,
+    "blunder": 1,
+    "great": 5,
+    "inaccuracy": 4,
+    "good": 5,
+    "mistake": 1,
+    "brilliant": 7
+   },
+   "seconds": 107,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 61.5,
+     "endgame": 92.2
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 64.7,
+     "endgame": 89.3
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 2787,
+    "b": 2724
+   },
+   "acpl": 0,
+   "depthReached": 13,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/112047186239",
+   "plies": 174,
+   "band": "elite",
+   "truth": {
+    "w": 91.14,
+    "b": 91.64
+   },
+   "ours": {
+    "w": 85.6,
+    "b": 88.9
+   },
+   "counts": {
+    "book": 4,
+    "best": 52,
+    "good": 7,
+    "excellent": 9,
+    "brilliant": 5,
+    "mistake": 1,
+    "miss": 3,
+    "blunder": 1,
+    "great": 4,
+    "inaccuracy": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 7,
+    "best": 42,
+    "great": 14,
+    "inaccuracy": 6,
+    "excellent": 11,
+    "mistake": 2,
+    "blunder": 1
+   },
+   "seconds": 127,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 81.7,
+     "endgame": 87.3
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 87.8,
+     "endgame": 89.1
+    }
+   },
+   "opening": "Ruy Lopez",
+   "ratings": {
+    "w": 3248,
+    "b": 3245
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-13.json",
+   "runShard": 13,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/98041900131",
+   "plies": 28,
+   "band": "elite",
+   "truth": {
+    "w": 100,
+    "b": 100
+   },
+   "ours": {
+    "w": 93.5,
+    "b": 95.1
+   },
+   "counts": {
+    "book": 5,
+    "best": 6,
+    "great": 2,
+    "excellent": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 7,
+    "great": 4
+   },
+   "seconds": 18,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 92.7,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 95.1,
+     "endgame": null
+    }
+   },
+   "opening": "Ruy Lopez",
+   "ratings": {
+    "w": 3277,
+    "b": 3179
+   },
+   "acpl": 0,
+   "depthReached": 18,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/6049897582",
+   "plies": 35,
+   "band": "elite",
+   "truth": {
+    "w": 72.39,
+    "b": 59.6
+   },
+   "ours": {
+    "w": 95.1,
+    "b": 74.1
+   },
+   "counts": {
+    "book": 4,
+    "best": 7,
+    "good": 4,
+    "excellent": 1,
+    "tricky": 1,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "mistake": 2,
+    "best": 5,
+    "good": 3,
+    "excellent": 2,
+    "inaccuracy": 1,
+    "blunder": 1
+   },
+   "seconds": 27,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 95.1,
+     "endgame": null
+    },
+    "b": {
+     "opening": 69.6,
+     "middlegame": 75.5,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 2575,
+    "b": 2610
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4453109775",
+   "plies": 42,
+   "band": "elite",
+   "truth": {
+    "w": 86.56,
+    "b": 96.1
+   },
+   "ours": {
+    "w": 86.1,
+    "b": 92.5
+   },
+   "counts": {
+    "book": 5,
+    "excellent": 4,
+    "best": 7,
+    "good": 4,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 11,
+    "good": 2,
+    "excellent": 3,
+    "brilliant": 2
+   },
+   "seconds": 32,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 83.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 91.9,
+     "endgame": null
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 2622,
+    "b": 2720
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/187448925076",
+   "plies": 60,
+   "band": "elite",
+   "truth": {
+    "w": 79.56,
+    "b": 90.5
+   },
+   "ours": {
+    "w": 87.7,
+    "b": 83.1
+   },
+   "counts": {
+    "book": 5,
+    "best": 10,
+    "inaccuracy": 5,
+    "good": 6,
+    "excellent": 1,
+    "great": 1,
+    "blunder": 1,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 13,
+    "good": 2,
+    "great": 1,
+    "brilliant": 6,
+    "excellent": 1,
+    "mistake": 2,
+    "miss": 1
+   },
+   "seconds": 48,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 86.2,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 81.3,
+     "endgame": null
+    }
+   },
+   "opening": "Queens Gambit",
+   "ratings": {
+    "w": 3229,
+    "b": 3449
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5837360205",
+   "plies": 69,
+   "band": "elite",
+   "truth": {
+    "w": 92.7,
+    "b": 85.84
+   },
+   "ours": {
+    "w": 94.1,
+    "b": 90
+   },
+   "counts": {
+    "book": 4,
+    "best": 20,
+    "good": 2,
+    "excellent": 2,
+    "tricky": 1,
+    "inaccuracy": 2,
+    "brilliant": 4
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 18,
+    "excellent": 4,
+    "good": 4,
+    "inaccuracy": 3,
+    "mistake": 1
+   },
+   "seconds": 57,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 93.9,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 89.4,
+     "endgame": null
+    }
+   },
+   "opening": "Ruy Lopez",
+   "ratings": {
+    "w": 3189,
+    "b": 2915
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/106416545769",
+   "plies": 78,
+   "band": "elite",
+   "truth": {
+    "w": 73.66,
+    "b": 77.13
+   },
+   "ours": {
+    "w": 69.9,
+    "b": 78.3
+   },
+   "counts": {
+    "book": 5,
+    "excellent": 3,
+    "miss": 2,
+    "good": 3,
+    "mistake": 5,
+    "best": 12,
+    "inaccuracy": 3,
+    "great": 4,
+    "blunder": 1,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "inaccuracy": 5,
+    "mistake": 2,
+    "good": 7,
+    "excellent": 2,
+    "best": 6,
+    "brilliant": 7,
+    "miss": 3,
+    "great": 2,
+    "tricky": 1
+   },
+   "seconds": 64,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 66.2,
+     "endgame": null
+    },
+    "b": {
+     "opening": 94.7,
+     "middlegame": 75.9,
+     "endgame": null
+    }
+   },
+   "opening": "a3 a6 h3",
+   "ratings": {
+    "w": 2674,
+    "b": 2925
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/76176764993",
+   "plies": 85,
+   "band": "elite",
+   "truth": {
+    "w": 88.75,
+    "b": 85.57
+   },
+   "ours": {
+    "w": 88.1,
+    "b": 86.1
+   },
+   "counts": {
+    "book": 5,
+    "best": 16,
+    "brilliant": 12,
+    "tricky": 1,
+    "inaccuracy": 2,
+    "good": 3,
+    "excellent": 1,
+    "great": 1,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "book": 5,
+    "best": 22,
+    "good": 4,
+    "inaccuracy": 2,
+    "excellent": 2,
+    "tricky": 1,
+    "great": 3,
+    "mistake": 1,
+    "blunder": 2
+   },
+   "seconds": 70,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 87.2,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 84.9,
+     "endgame": null
+    }
+   },
+   "opening": "Indian defence",
+   "ratings": {
+    "w": 2955,
+    "b": 3168
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4588494947",
+   "plies": 95,
+   "band": "elite",
+   "truth": {
+    "w": 92.32,
+    "b": 65.91
+   },
+   "ours": {
+    "w": 88.2,
+    "b": 83.9
+   },
+   "counts": {
+    "book": 5,
+    "best": 26,
+    "good": 2,
+    "excellent": 2,
+    "brilliant": 7,
+    "inaccuracy": 4,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 5,
+    "best": 29,
+    "great": 2,
+    "blunder": 1,
+    "mistake": 4,
+    "tricky": 1,
+    "inaccuracy": 1,
+    "excellent": 1
+   },
+   "seconds": 78,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 83.6,
+     "endgame": 93.7
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 75.2,
+     "endgame": 94.1
+    }
+   },
+   "opening": "Nc3 Nf6 e4",
+   "ratings": {
+    "w": 2637,
+    "b": 2574
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3877391617",
+   "plies": 106,
+   "band": "elite",
+   "truth": {
+    "w": 83.42,
+    "b": 93.88
+   },
+   "ours": {
+    "w": 84.1,
+    "b": 86.4
+   },
+   "counts": {
+    "book": 4,
+    "best": 16,
+    "excellent": 11,
+    "good": 7,
+    "inaccuracy": 6,
+    "brilliant": 5,
+    "tricky": 1,
+    "mistake": 1,
+    "miss": 1,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 6,
+    "excellent": 6,
+    "inaccuracy": 7,
+    "best": 22,
+    "mistake": 2,
+    "great": 4,
+    "miss": 1,
+    "brilliant": 2
+   },
+   "seconds": 95,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 82.4,
+     "endgame": 85.6
+    },
+    "b": {
+     "opening": 91.9,
+     "middlegame": 84,
+     "endgame": 94
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2589,
+    "b": 3151
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/117834610821",
+   "plies": 122,
+   "band": "elite",
+   "truth": {
+    "w": 76.82,
+    "b": 81.02
+   },
+   "ours": {
+    "w": 78,
+    "b": 74.4
+   },
+   "counts": {
+    "book": 5,
+    "best": 16,
+    "brilliant": 3,
+    "inaccuracy": 11,
+    "excellent": 5,
+    "mistake": 8,
+    "good": 5,
+    "great": 7,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "inaccuracy": 6,
+    "excellent": 9,
+    "good": 5,
+    "best": 19,
+    "great": 4,
+    "miss": 6,
+    "mistake": 2,
+    "brilliant": 6
+   },
+   "seconds": 99,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 79.5,
+     "endgame": 45.5
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 73.7,
+     "endgame": 65.9
+    }
+   },
+   "opening": "Indian defence",
+   "ratings": {
+    "w": 2727,
+    "b": 3211
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/105205334917",
+   "plies": 130,
+   "band": "elite",
+   "truth": {
+    "w": 88.94,
+    "b": 88.66
+   },
+   "ours": {
+    "w": 86.1,
+    "b": 88.9
+   },
+   "counts": {
+    "book": 5,
+    "best": 25,
+    "tricky": 1,
+    "great": 9,
+    "good": 8,
+    "excellent": 4,
+    "mistake": 1,
+    "inaccuracy": 2,
+    "brilliant": 7,
+    "miss": 3
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 34,
+    "good": 10,
+    "excellent": 2,
+    "inaccuracy": 6,
+    "brilliant": 3,
+    "great": 3,
+    "mistake": 4
+   },
+   "seconds": 102,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 86.3,
+     "endgame": 80.5
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 87.2,
+     "endgame": 95.1
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 2846,
+    "b": 3267
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4902269704",
+   "plies": 141,
+   "band": "elite",
+   "truth": {
+    "w": 93.57,
+    "b": 91.39
+   },
+   "ours": {
+    "w": 79.9,
+    "b": 85.9
+   },
+   "counts": {
+    "book": 5,
+    "best": 34,
+    "excellent": 7,
+    "brilliant": 5,
+    "miss": 5,
+    "good": 7,
+    "inaccuracy": 5,
+    "mistake": 1,
+    "great": 1,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 9,
+    "best": 36,
+    "excellent": 6,
+    "blunder": 2,
+    "inaccuracy": 6,
+    "great": 5,
+    "mistake": 3
+   },
+   "seconds": 110,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 76.2,
+     "endgame": 86.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 82.6,
+     "endgame": 92.7
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 3010,
+    "b": 3209
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/88455641753",
+   "plies": 156,
+   "band": "elite",
+   "truth": {
+    "w": 86.44,
+    "b": 86.78
+   },
+   "ours": {
+    "w": 85.1,
+    "b": 86.5
+   },
+   "counts": {
+    "book": 5,
+    "good": 11,
+    "best": 41,
+    "mistake": 4,
+    "inaccuracy": 6,
+    "brilliant": 3,
+    "excellent": 6,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 36,
+    "inaccuracy": 8,
+    "excellent": 7,
+    "good": 6,
+    "tricky": 2,
+    "great": 11,
+    "mistake": 4,
+    "blunder": 1
+   },
+   "seconds": 112,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 82,
+     "endgame": 91.8
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 83.9,
+     "endgame": 93
+    }
+   },
+   "opening": "e3 e6 Nf3",
+   "ratings": {
+    "w": 3060,
+    "b": 3188
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/82129196739",
+   "plies": 169,
+   "band": "elite",
+   "truth": {
+    "w": 94.55,
+    "b": 91.3
+   },
+   "ours": {
+    "w": 92.1,
+    "b": 89.4
+   },
+   "counts": {
+    "book": 4,
+    "best": 47,
+    "excellent": 7,
+    "inaccuracy": 4,
+    "good": 9,
+    "brilliant": 8,
+    "miss": 1,
+    "great": 5
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 43,
+    "excellent": 9,
+    "good": 10,
+    "tricky": 1,
+    "inaccuracy": 6,
+    "great": 8,
+    "mistake": 2,
+    "brilliant": 1,
+    "blunder": 1
+   },
+   "seconds": 114,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 91.2,
+     "endgame": 94.3
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 88.1,
+     "endgame": 93.3
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 3209,
+    "b": 2881
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5077879293",
+   "plies": 212,
+   "band": "elite",
+   "truth": {
+    "w": 98.66,
+    "b": 98.77
+   },
+   "ours": {
+    "w": 92.7,
+    "b": 92.9
+   },
+   "counts": {
+    "book": 3,
+    "excellent": 13,
+    "great": 8,
+    "good": 6,
+    "best": 76
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 84,
+    "excellent": 11,
+    "great": 3,
+    "inaccuracy": 2,
+    "good": 2
+   },
+   "seconds": 111,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 90.1,
+     "endgame": 93.6
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 89.2,
+     "endgame": 93.8
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2941,
+    "b": 3254
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5598637354",
+   "plies": 36,
+   "band": "elite",
+   "truth": {
+    "w": 88.61,
+    "b": 97.51
+   },
+   "ours": {
+    "w": 93.8,
+    "b": 94.2
+   },
+   "counts": {
+    "book": 4,
+    "best": 6,
+    "inaccuracy": 2,
+    "good": 4,
+    "excellent": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 1,
+    "excellent": 1,
+    "best": 9,
+    "tricky": 1,
+    "great": 1,
+    "brilliant": 2
+   },
+   "seconds": 26,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 93.4,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 93.5,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 3215,
+    "b": 3372
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/188384299429",
+   "plies": 72,
+   "band": "elite",
+   "truth": {
+    "w": 69.41,
+    "b": 74.14
+   },
+   "ours": {
+    "w": 82,
+    "b": 85.9
+   },
+   "counts": {
+    "book": 5,
+    "excellent": 4,
+    "best": 13,
+    "good": 3,
+    "brilliant": 4,
+    "inaccuracy": 4,
+    "mistake": 1,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 5,
+    "best": 12,
+    "inaccuracy": 5,
+    "excellent": 1,
+    "mistake": 2,
+    "great": 6,
+    "blunder": 1
+   },
+   "seconds": 68,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 79.9,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 84.2,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2703,
+    "b": 3393
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/82497702087",
+   "plies": 92,
+   "band": "elite",
+   "truth": {
+    "w": 74.59,
+    "b": 82.19
+   },
+   "ours": {
+    "w": 82.3,
+    "b": 86.6
+   },
+   "counts": {
+    "book": 5,
+    "best": 16,
+    "excellent": 4,
+    "inaccuracy": 7,
+    "good": 8,
+    "tricky": 1,
+    "mistake": 4,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 11,
+    "excellent": 7,
+    "great": 4,
+    "best": 13,
+    "inaccuracy": 5,
+    "miss": 2
+   },
+   "seconds": 87,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 80.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 85.4,
+     "endgame": null
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 2656,
+    "b": 3259
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/190204098399",
+   "plies": 131,
+   "band": "elite",
+   "truth": {
+    "w": 86.1,
+    "b": 81.11
+   },
+   "ours": {
+    "w": 88.2,
+    "b": 88
+   },
+   "counts": {
+    "book": 3,
+    "best": 35,
+    "excellent": 9,
+    "good": 6,
+    "great": 1,
+    "brilliant": 8,
+    "inaccuracy": 1,
+    "miss": 2,
+    "tricky": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 41,
+    "good": 10,
+    "mistake": 2,
+    "blunder": 2,
+    "inaccuracy": 1,
+    "tricky": 1,
+    "great": 2,
+    "excellent": 3
+   },
+   "seconds": 109,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 88,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 87.5,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 3405,
+    "b": 3143
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/188386700021",
+   "plies": 180,
+   "band": "elite",
+   "truth": {
+    "w": 95.2,
+    "b": 95.04
+   },
+   "ours": {
+    "w": 91.2,
+    "b": 91
+   },
+   "counts": {
+    "book": 5,
+    "inaccuracy": 4,
+    "excellent": 12,
+    "best": 51,
+    "good": 8,
+    "great": 9,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "best": 56,
+    "inaccuracy": 3,
+    "good": 10,
+    "brilliant": 6,
+    "excellent": 8,
+    "miss": 1,
+    "mistake": 1
+   },
+   "seconds": 81,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 86.2,
+     "endgame": 92.9
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 82.6,
+     "endgame": 94
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 3418,
+    "b": 3218
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-14.json",
+   "runShard": 14,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/6440347329",
+   "plies": 29,
+   "band": "elite",
+   "truth": {
+    "w": 96.62,
+    "b": 47.08
+   },
+   "ours": {
+    "w": 89.1,
+    "b": 70.5
+   },
+   "counts": {
+    "book": 3,
+    "best": 5,
+    "good": 2,
+    "great": 1,
+    "brilliant": 3,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 1,
+    "best": 5,
+    "great": 1,
+    "good": 1,
+    "blunder": 1,
+    "mistake": 2
+   },
+   "seconds": 33,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 86.9,
+     "endgame": null
+    },
+    "b": {
+     "opening": 89.6,
+     "middlegame": 62.8,
+     "endgame": null
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 3180,
+    "b": 2974
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/2510405927",
+   "plies": 36,
+   "band": "elite",
+   "truth": {
+    "w": 82.27,
+    "b": 60.47
+   },
+   "ours": {
+    "w": 80.4,
+    "b": 81.8
+   },
+   "counts": {
+    "book": 3,
+    "good": 2,
+    "inaccuracy": 3,
+    "best": 3,
+    "excellent": 1,
+    "mistake": 1,
+    "brilliant": 4,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 2,
+    "best": 4,
+    "mistake": 2,
+    "excellent": 2,
+    "inaccuracy": 2,
+    "great": 2
+   },
+   "seconds": 28,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 74.5,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 76.2,
+     "endgame": null
+    }
+   },
+   "opening": "b3 e6 Bb2",
+   "ratings": {
+    "w": 2556,
+    "b": 2524
+   },
+   "acpl": 0.1,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4943370663",
+   "plies": 43,
+   "band": "elite",
+   "truth": {
+    "w": 98.33,
+    "b": 87.25
+   },
+   "ours": {
+    "w": 93.3,
+    "b": 86.8
+   },
+   "counts": {
+    "book": 4,
+    "good": 1,
+    "excellent": 2,
+    "best": 11,
+    "inaccuracy": 1,
+    "brilliant": 3
+   },
+   "opponentCounts": {
+    "book": 5,
+    "best": 7,
+    "good": 3,
+    "excellent": 3,
+    "inaccuracy": 1,
+    "great": 1,
+    "blunder": 1
+   },
+   "seconds": 32,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 92.4,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 84.2,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 2623,
+    "b": 2451
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5213077472",
+   "plies": 61,
+   "band": "elite",
+   "truth": {
+    "w": 90.41,
+    "b": 81.32
+   },
+   "ours": {
+    "w": 80.6,
+    "b": 76.1
+   },
+   "counts": {
+    "book": 4,
+    "good": 2,
+    "excellent": 7,
+    "best": 12,
+    "inaccuracy": 1,
+    "mistake": 3,
+    "brilliant": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "great": 2,
+    "best": 11,
+    "good": 3,
+    "excellent": 3,
+    "tricky": 1,
+    "brilliant": 1,
+    "miss": 2,
+    "mistake": 1,
+    "blunder": 1,
+    "inaccuracy": 1
+   },
+   "seconds": 56,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 77.6,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 73.2,
+     "endgame": null
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 3258,
+    "b": 2905
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/15361458253",
+   "plies": 69,
+   "band": "elite",
+   "truth": {
+    "w": 97,
+    "b": 92.25
+   },
+   "ours": {
+    "w": 93.1,
+    "b": 87
+   },
+   "counts": {
+    "book": 5,
+    "inaccuracy": 5,
+    "excellent": 3,
+    "best": 14,
+    "good": 1,
+    "great": 3,
+    "brilliant": 4
+   },
+   "opponentCounts": {
+    "book": 4,
+    "inaccuracy": 4,
+    "good": 4,
+    "great": 4,
+    "best": 10,
+    "excellent": 4,
+    "mistake": 2,
+    "tricky": 2
+   },
+   "seconds": 55,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 92.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 94.7,
+     "middlegame": 85.7,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 3157,
+    "b": 2755
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/17173336565",
+   "plies": 78,
+   "band": "elite",
+   "truth": {
+    "w": 81.92,
+    "b": 97.32
+   },
+   "ours": {
+    "w": 81.4,
+    "b": 81.3
+   },
+   "counts": {
+    "book": 4,
+    "best": 13,
+    "excellent": 2,
+    "good": 9,
+    "mistake": 4,
+    "inaccuracy": 5,
+    "blunder": 1,
+    "great": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 6,
+    "inaccuracy": 3,
+    "excellent": 6,
+    "best": 11,
+    "brilliant": 6,
+    "miss": 3
+   },
+   "seconds": 63,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 79.4,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 79,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2892,
+    "b": 3184
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4377404475",
+   "plies": 85,
+   "band": "elite",
+   "truth": {
+    "w": 81.11,
+    "b": 87.77
+   },
+   "ours": {
+    "w": 79.7,
+    "b": 87.1
+   },
+   "counts": {
+    "book": 4,
+    "best": 15,
+    "good": 4,
+    "excellent": 7,
+    "mistake": 4,
+    "great": 7,
+    "blunder": 1,
+    "tricky": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 5,
+    "best": 11,
+    "good": 5,
+    "inaccuracy": 4,
+    "brilliant": 12,
+    "miss": 1,
+    "mistake": 1
+   },
+   "seconds": 71,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 73.4,
+     "endgame": 89.7
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 82.8,
+     "endgame": 95.1
+    }
+   },
+   "opening": "Queens Gambit",
+   "ratings": {
+    "w": 2620,
+    "b": 2591
+   },
+   "acpl": 0,
+   "depthReached": 13,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3764342160",
+   "plies": 95,
+   "band": "elite",
+   "truth": {
+    "w": 96.89,
+    "b": 93.96
+   },
+   "ours": {
+    "w": 91.5,
+    "b": 86.4
+   },
+   "counts": {
+    "book": 4,
+    "good": 7,
+    "excellent": 5,
+    "best": 23,
+    "great": 3,
+    "inaccuracy": 2,
+    "brilliant": 3,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 20,
+    "good": 6,
+    "great": 5,
+    "inaccuracy": 2,
+    "excellent": 5,
+    "mistake": 2,
+    "brilliant": 2,
+    "blunder": 1
+   },
+   "seconds": 75,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 91,
+     "endgame": 90.8
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 81.2,
+     "endgame": 94.8
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 3214,
+    "b": 3022
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5773636277",
+   "plies": 106,
+   "band": "elite",
+   "truth": {
+    "w": 91.04,
+    "b": 95.2
+   },
+   "ours": {
+    "w": 84.3,
+    "b": 90.3
+   },
+   "counts": {
+    "book": 4,
+    "best": 18,
+    "excellent": 7,
+    "brilliant": 1,
+    "inaccuracy": 4,
+    "tricky": 1,
+    "mistake": 3,
+    "great": 11,
+    "good": 3,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 6,
+    "good": 6,
+    "best": 20,
+    "inaccuracy": 7,
+    "brilliant": 5,
+    "great": 4,
+    "miss": 1
+   },
+   "seconds": 81,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 87.9,
+     "endgame": 68.9
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 90.3,
+     "endgame": 90
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 2914,
+    "b": 3223
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5097394299",
+   "plies": 123,
+   "band": "elite",
+   "truth": {
+    "w": 96.41,
+    "b": 93.58
+   },
+   "ours": {
+    "w": 92.1,
+    "b": 89.7
+   },
+   "counts": {
+    "book": 2,
+    "excellent": 10,
+    "best": 26,
+    "good": 7,
+    "great": 7,
+    "inaccuracy": 5,
+    "tricky": 2,
+    "brilliant": 3
+   },
+   "opponentCounts": {
+    "book": 3,
+    "great": 10,
+    "excellent": 5,
+    "good": 4,
+    "best": 28,
+    "inaccuracy": 9,
+    "mistake": 1,
+    "blunder": 1
+   },
+   "seconds": 91,
+   "phases": {
+    "w": {
+     "opening": 91.9,
+     "middlegame": 92,
+     "endgame": 95.1
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 89.8,
+     "endgame": 84.1
+    }
+   },
+   "opening": "Indian defence",
+   "ratings": {
+    "w": 3198,
+    "b": 3108
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3992132348",
+   "plies": 130,
+   "band": "elite",
+   "truth": {
+    "w": 90.05,
+    "b": 93.64
+   },
+   "ours": {
+    "w": 86.3,
+    "b": 90.5
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 11,
+    "best": 31,
+    "good": 5,
+    "brilliant": 2,
+    "miss": 1,
+    "great": 3,
+    "inaccuracy": 6,
+    "mistake": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 33,
+    "good": 5,
+    "excellent": 10,
+    "inaccuracy": 5,
+    "great": 1,
+    "brilliant": 5,
+    "mistake": 1,
+    "tricky": 1
+   },
+   "seconds": 103,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 82.1,
+     "endgame": 92.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 88.4,
+     "endgame": 92.8
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 3000,
+    "b": 3181
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3943712445",
+   "plies": 141,
+   "band": "elite",
+   "truth": {
+    "w": 96.84,
+    "b": 86.72
+   },
+   "ours": {
+    "w": 85.5,
+    "b": 86.4
+   },
+   "counts": {
+    "book": 5,
+    "excellent": 10,
+    "best": 21,
+    "good": 7,
+    "mistake": 2,
+    "brilliant": 10,
+    "tricky": 2,
+    "inaccuracy": 4,
+    "great": 8,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 15,
+    "best": 23,
+    "excellent": 6,
+    "great": 10,
+    "inaccuracy": 5,
+    "mistake": 3,
+    "brilliant": 2,
+    "blunder": 2
+   },
+   "seconds": 116,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 88.9,
+     "endgame": 69.5
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 85.6,
+     "endgame": 86
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 3166,
+    "b": 2957
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/185931745402",
+   "plies": 159,
+   "band": "elite",
+   "truth": {
+    "w": 85.11,
+    "b": 80.99
+   },
+   "ours": {
+    "w": 85.2,
+    "b": 82.6
+   },
+   "counts": {
+    "book": 5,
+    "best": 43,
+    "good": 7,
+    "great": 5,
+    "inaccuracy": 8,
+    "miss": 5,
+    "excellent": 4,
+    "brilliant": 3
+   },
+   "opponentCounts": {
+    "book": 4,
+    "great": 7,
+    "best": 43,
+    "excellent": 6,
+    "inaccuracy": 5,
+    "good": 6,
+    "mistake": 5,
+    "blunder": 3
+   },
+   "seconds": 104,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 81.2,
+     "endgame": 94.3
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 77.7,
+     "endgame": 95.1
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 3464,
+    "b": 3150
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/93806448903",
+   "plies": 169,
+   "band": "elite",
+   "truth": {
+    "w": 93.89,
+    "b": 91.89
+   },
+   "ours": {
+    "w": 92.4,
+    "b": 90.2
+   },
+   "counts": {
+    "book": 4,
+    "best": 62,
+    "good": 5,
+    "excellent": 5,
+    "tricky": 2,
+    "inaccuracy": 2,
+    "brilliant": 2,
+    "miss": 1,
+    "great": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 55,
+    "good": 4,
+    "excellent": 9,
+    "inaccuracy": 5,
+    "mistake": 1,
+    "great": 5,
+    "blunder": 1
+   },
+   "seconds": 83,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 89.6,
+     "endgame": 93.8
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 88.1,
+     "endgame": 91
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 3272,
+    "b": 3059
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/144509964855",
+   "plies": 219,
+   "band": "elite",
+   "truth": {
+    "w": 83.64,
+    "b": 79.53
+   },
+   "ours": {
+    "w": 85.5,
+    "b": 83.8
+   },
+   "counts": {
+    "book": 5,
+    "excellent": 11,
+    "best": 61,
+    "brilliant": 13,
+    "inaccuracy": 7,
+    "mistake": 1,
+    "good": 5,
+    "great": 2,
+    "miss": 5
+   },
+   "opponentCounts": {
+    "book": 5,
+    "best": 66,
+    "great": 6,
+    "excellent": 12,
+    "good": 5,
+    "inaccuracy": 5,
+    "brilliant": 1,
+    "mistake": 6,
+    "blunder": 3
+   },
+   "seconds": 132,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 88.2,
+     "endgame": 83.9
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 87.9,
+     "endgame": 81.7
+    }
+   },
+   "opening": "Italian Game",
+   "ratings": {
+    "w": 3278,
+    "b": 3302
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/2021271910",
+   "plies": 37,
+   "band": "elite",
+   "truth": {
+    "w": 97.22,
+    "b": 87.9
+   },
+   "ours": {
+    "w": 83.3,
+    "b": 78.8
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 4,
+    "best": 5,
+    "good": 2,
+    "brilliant": 1,
+    "tricky": 1,
+    "inaccuracy": 1,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 4,
+    "excellent": 3,
+    "best": 4,
+    "inaccuracy": 1,
+    "blunder": 2
+   },
+   "seconds": 28,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 80.7,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 72,
+     "endgame": null
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 2710,
+    "b": 2610
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/83184394117",
+   "plies": 72,
+   "band": "elite",
+   "truth": {
+    "w": 69.87,
+    "b": 83.83
+   },
+   "ours": {
+    "w": 78.7,
+    "b": 81.4
+   },
+   "counts": {
+    "book": 4,
+    "best": 15,
+    "mistake": 3,
+    "inaccuracy": 2,
+    "excellent": 3,
+    "good": 6,
+    "blunder": 2,
+    "great": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 6,
+    "inaccuracy": 1,
+    "best": 13,
+    "excellent": 4,
+    "brilliant": 6,
+    "miss": 3
+   },
+   "seconds": 61,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 76.1,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 79.1,
+     "endgame": null
+    }
+   },
+   "opening": "Modern",
+   "ratings": {
+    "w": 2641,
+    "b": 3319
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/127938592433",
+   "plies": 92,
+   "band": "elite",
+   "truth": {
+    "w": 86.13,
+    "b": 91.25
+   },
+   "ours": {
+    "w": 84.1,
+    "b": 88.9
+   },
+   "counts": {
+    "book": 5,
+    "good": 8,
+    "best": 12,
+    "excellent": 7,
+    "inaccuracy": 2,
+    "great": 6,
+    "tricky": 2,
+    "brilliant": 1,
+    "miss": 1,
+    "blunder": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 4,
+    "best": 22,
+    "good": 9,
+    "great": 2,
+    "mistake": 1,
+    "brilliant": 2,
+    "miss": 1,
+    "inaccuracy": 2
+   },
+   "seconds": 85,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 82.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 88.7,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2624,
+    "b": 3244
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/185361389045",
+   "plies": 133,
+   "band": "elite",
+   "truth": {
+    "w": 89.98,
+    "b": 90.38
+   },
+   "ours": {
+    "w": 86.9,
+    "b": 87.5
+   },
+   "counts": {
+    "book": 3,
+    "good": 9,
+    "best": 21,
+    "brilliant": 12,
+    "great": 4,
+    "inaccuracy": 6,
+    "miss": 2,
+    "excellent": 9,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "best": 35,
+    "great": 5,
+    "inaccuracy": 7,
+    "mistake": 4,
+    "good": 5,
+    "excellent": 5
+   },
+   "seconds": 97,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 85.2,
+     "endgame": 89.2
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 85.2,
+     "endgame": 92.4
+    }
+   },
+   "opening": "Indian defence",
+   "ratings": {
+    "w": 3113,
+    "b": 3347
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
+   "runSet": "./elite-b13-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5951115650",
+   "plies": 181,
+   "band": "elite",
+   "truth": {
+    "w": 87.14,
+    "b": 83.03
+   },
+   "ours": {
+    "w": 88.8,
+    "b": 83.6
+   },
+   "counts": {
+    "book": 4,
+    "good": 9,
+    "best": 52,
+    "inaccuracy": 9,
+    "excellent": 5,
+    "great": 5,
+    "brilliant": 3,
+    "mistake": 2,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 10,
+    "good": 6,
+    "best": 42,
+    "great": 13,
+    "inaccuracy": 7,
+    "mistake": 7,
+    "blunder": 1
+   },
+   "seconds": 122,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 88.4,
+     "endgame": null
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 83.2,
+     "endgame": null
+    }
+   },
+   "opening": "Indian defence",
+   "ratings": {
+    "w": 3364,
+    "b": 3191
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "c87c270c03efd843",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "elite-b13",
+   "source": "c5-50693966010/results-15.json",
+   "runShard": 15,
    "runSet": "./elite-b13-set.json",
    "flags": [],
    "excludedFromAggregate": false,
@@ -323846,6 +328053,4228 @@
    "cohort": "hik-b9",
    "source": "oldhk-50689447667/results-14.json",
    "runShard": 14,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/71862721557",
+   "plies": 31,
+   "band": "hikaru",
+   "truth": {
+    "w": 88.57,
+    "b": 70.59
+   },
+   "ours": {
+    "w": 87.2,
+    "b": 77.3
+   },
+   "counts": {
+    "book": 5,
+    "best": 4,
+    "inaccuracy": 1,
+    "excellent": 1,
+    "brilliant": 4,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 2,
+    "great": 2,
+    "good": 1,
+    "inaccuracy": 1,
+    "mistake": 1,
+    "best": 3,
+    "blunder": 1
+   },
+   "seconds": 21,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 83.6,
+     "endgame": null
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 70.6,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 3195,
+    "b": 2930
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5160713462",
+   "plies": 39,
+   "band": "hikaru",
+   "truth": {
+    "w": 98.99,
+    "b": 98.8
+   },
+   "ours": {
+    "w": 94.1,
+    "b": 95.1
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 1,
+    "best": 11,
+    "great": 1,
+    "inaccuracy": 2,
+    "good": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 2,
+    "great": 1,
+    "best": 10,
+    "inaccuracy": 2
+   },
+   "seconds": 29,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 93.9,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 95.1,
+     "endgame": null
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 3240,
+    "b": 3145
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5135343547",
+   "plies": 53,
+   "band": "hikaru",
+   "truth": {
+    "w": 94.54,
+    "b": 76.61
+   },
+   "ours": {
+    "w": 88.5,
+    "b": 82.1
+   },
+   "counts": {
+    "book": 4,
+    "good": 5,
+    "brilliant": 10,
+    "mistake": 2,
+    "best": 4,
+    "inaccuracy": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "inaccuracy": 3,
+    "excellent": 2,
+    "great": 4,
+    "best": 7,
+    "good": 3,
+    "mistake": 3
+   },
+   "seconds": 42,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 86.7,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 79.7,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 3201,
+    "b": 2989
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/79461544715",
+   "plies": 61,
+   "band": "hikaru",
+   "truth": {
+    "w": 95.8,
+    "b": 87.61
+   },
+   "ours": {
+    "w": 93.6,
+    "b": 88.2
+   },
+   "counts": {
+    "book": 4,
+    "best": 12,
+    "excellent": 3,
+    "inaccuracy": 2,
+    "great": 1,
+    "good": 4,
+    "brilliant": 5
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 14,
+    "good": 5,
+    "excellent": 5,
+    "inaccuracy": 1,
+    "blunder": 1
+   },
+   "seconds": 49,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 93.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 86.8,
+     "endgame": null
+    }
+   },
+   "opening": "Queens Gambit",
+   "ratings": {
+    "w": 3215,
+    "b": 2831
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/1635218303",
+   "plies": 67,
+   "band": "hikaru",
+   "truth": {
+    "w": 98.48,
+    "b": 91.9
+   },
+   "ours": {
+    "w": 92.2,
+    "b": 84.6
+   },
+   "counts": {
+    "book": 3,
+    "best": 18,
+    "good": 2,
+    "excellent": 5,
+    "brilliant": 6
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 17,
+    "excellent": 5,
+    "great": 3,
+    "good": 2,
+    "blunder": 2
+   },
+   "seconds": 51,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 91.5,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 82.7,
+     "endgame": null
+    }
+   },
+   "opening": "Indian defence",
+   "ratings": {
+    "w": 2952,
+    "b": 2660
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4503322111",
+   "plies": 77,
+   "band": "hikaru",
+   "truth": {
+    "w": 85.43,
+    "b": 77.34
+   },
+   "ours": {
+    "w": 89.2,
+    "b": 85.7
+   },
+   "counts": {
+    "book": 5,
+    "excellent": 5,
+    "best": 15,
+    "inaccuracy": 3,
+    "great": 1,
+    "good": 5,
+    "miss": 1,
+    "brilliant": 4
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 4,
+    "great": 7,
+    "inaccuracy": 5,
+    "best": 13,
+    "mistake": 2,
+    "excellent": 2,
+    "blunder": 1
+   },
+   "seconds": 62,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 88.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 84.5,
+     "endgame": null
+    }
+   },
+   "opening": "e4",
+   "ratings": {
+    "w": 3282,
+    "b": 2973
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/6265577888",
+   "plies": 88,
+   "band": "hikaru",
+   "truth": {
+    "w": 92.6,
+    "b": 97.97
+   },
+   "ours": {
+    "w": 88.2,
+    "b": 93.4
+   },
+   "counts": {
+    "book": 3,
+    "inaccuracy": 4,
+    "best": 25,
+    "great": 2,
+    "good": 3,
+    "blunder": 1,
+    "excellent": 4,
+    "mistake": 1,
+    "tricky": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "inaccuracy": 3,
+    "excellent": 4,
+    "best": 20,
+    "good": 3,
+    "great": 2,
+    "brilliant": 8
+   },
+   "seconds": 72,
+   "phases": {
+    "w": {
+     "opening": 94.7,
+     "middlegame": 87.1,
+     "endgame": 95.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 93.2,
+     "endgame": 95.1
+    }
+   },
+   "opening": "Scandinavian",
+   "ratings": {
+    "w": 2896,
+    "b": 3174
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5134461596",
+   "plies": 96,
+   "band": "hikaru",
+   "truth": {
+    "w": 95.68,
+    "b": 97.93
+   },
+   "ours": {
+    "w": 83,
+    "b": 88.5
+   },
+   "counts": {
+    "book": 5,
+    "best": 28,
+    "excellent": 6,
+    "good": 4,
+    "brilliant": 1,
+    "mistake": 2,
+    "miss": 1,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "best": 25,
+    "excellent": 4,
+    "good": 4,
+    "great": 4,
+    "inaccuracy": 2,
+    "mistake": 1,
+    "brilliant": 2,
+    "miss": 1
+   },
+   "seconds": 78,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 81.5,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 87.8,
+     "endgame": null
+    }
+   },
+   "opening": "Nimzo/Queens Indian",
+   "ratings": {
+    "w": 2998,
+    "b": 3213
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/25908058357",
+   "plies": 103,
+   "band": "hikaru",
+   "truth": {
+    "w": 93.18,
+    "b": 91.83
+   },
+   "ours": {
+    "w": 85,
+    "b": 83.8
+   },
+   "counts": {
+    "book": 5,
+    "excellent": 2,
+    "best": 22,
+    "good": 6,
+    "tricky": 1,
+    "mistake": 5,
+    "brilliant": 2,
+    "inaccuracy": 4,
+    "great": 5
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 3,
+    "best": 18,
+    "good": 6,
+    "great": 5,
+    "blunder": 2,
+    "brilliant": 8,
+    "inaccuracy": 3,
+    "miss": 2
+   },
+   "seconds": 78,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 82,
+     "endgame": 95.1
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 84,
+     "endgame": 77.2
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 3202,
+    "b": 3031
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/43605056331",
+   "plies": 119,
+   "band": "hikaru",
+   "truth": {
+    "w": 83.99,
+    "b": 77.98
+   },
+   "ours": {
+    "w": 87.1,
+    "b": 88.5
+   },
+   "counts": {
+    "book": 5,
+    "best": 23,
+    "good": 6,
+    "inaccuracy": 7,
+    "excellent": 7,
+    "mistake": 2,
+    "great": 2,
+    "brilliant": 7,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 2,
+    "inaccuracy": 10,
+    "best": 30,
+    "good": 8,
+    "excellent": 2,
+    "brilliant": 2,
+    "mistake": 1,
+    "great": 2,
+    "miss": 1,
+    "blunder": 1
+   },
+   "seconds": 101,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 86.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 94.6,
+     "middlegame": 88.1,
+     "endgame": null
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 2747,
+    "b": 3180
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3312908750",
+   "plies": 127,
+   "band": "hikaru",
+   "truth": {
+    "w": 87.64,
+    "b": 81.33
+   },
+   "ours": {
+    "w": 88.1,
+    "b": 87.7
+   },
+   "counts": {
+    "book": 5,
+    "best": 28,
+    "good": 5,
+    "excellent": 8,
+    "inaccuracy": 4,
+    "tricky": 1,
+    "brilliant": 11,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 28,
+    "good": 12,
+    "excellent": 8,
+    "inaccuracy": 4,
+    "great": 4,
+    "blunder": 2,
+    "mistake": 1
+   },
+   "seconds": 112,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 86.7,
+     "endgame": 90.4
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 87.2,
+     "endgame": 87.4
+    }
+   },
+   "opening": "Ruy Lopez",
+   "ratings": {
+    "w": 2778,
+    "b": 3015
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4478882682",
+   "plies": 136,
+   "band": "hikaru",
+   "truth": {
+    "w": 89.95,
+    "b": 89.82
+   },
+   "ours": {
+    "w": 87.8,
+    "b": 87.5
+   },
+   "counts": {
+    "book": 5,
+    "best": 39,
+    "excellent": 5,
+    "inaccuracy": 4,
+    "mistake": 1,
+    "good": 3,
+    "brilliant": 7,
+    "tricky": 1,
+    "miss": 2,
+    "great": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 10,
+    "best": 34,
+    "inaccuracy": 2,
+    "mistake": 5,
+    "tricky": 1,
+    "excellent": 3,
+    "great": 10
+   },
+   "seconds": 95,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 86.3,
+     "endgame": 95.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 85.9,
+     "endgame": 95.1
+    }
+   },
+   "opening": "Modern",
+   "ratings": {
+    "w": 3062,
+    "b": 3262
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/1627468145",
+   "plies": 146,
+   "band": "hikaru",
+   "truth": {
+    "w": 89.8,
+    "b": 90
+   },
+   "ours": {
+    "w": 88.8,
+    "b": 87.7
+   },
+   "counts": {
+    "book": 4,
+    "good": 8,
+    "best": 35,
+    "excellent": 4,
+    "brilliant": 1,
+    "miss": 2,
+    "inaccuracy": 3,
+    "great": 15,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 2,
+    "good": 8,
+    "best": 43,
+    "excellent": 3,
+    "inaccuracy": 3,
+    "great": 7,
+    "blunder": 1,
+    "mistake": 1,
+    "brilliant": 3,
+    "miss": 2
+   },
+   "seconds": 86,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 81.4,
+     "endgame": 95.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 84.4,
+     "endgame": 89.7
+    }
+   },
+   "opening": "Alekhine",
+   "ratings": {
+    "w": 2681,
+    "b": 2961
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/37226994019",
+   "plies": 160,
+   "band": "hikaru",
+   "truth": {
+    "w": 76.01,
+    "b": 81.61
+   },
+   "ours": {
+    "w": 86.4,
+    "b": 84.8
+   },
+   "counts": {
+    "book": 4,
+    "best": 27,
+    "excellent": 12,
+    "good": 11,
+    "inaccuracy": 10,
+    "brilliant": 11,
+    "mistake": 2,
+    "tricky": 1,
+    "miss": 1,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 33,
+    "excellent": 9,
+    "good": 8,
+    "tricky": 1,
+    "inaccuracy": 8,
+    "mistake": 5,
+    "great": 6,
+    "brilliant": 5,
+    "miss": 1
+   },
+   "seconds": 137,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 89,
+     "endgame": 68.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 84.6,
+     "endgame": 82.4
+    }
+   },
+   "opening": "Queens Gambit",
+   "ratings": {
+    "w": 3070,
+    "b": 3205
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/67635733131",
+   "plies": 183,
+   "band": "hikaru",
+   "truth": {
+    "w": 77.77,
+    "b": 73.26
+   },
+   "ours": {
+    "w": 84.8,
+    "b": 83.5
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 8,
+    "best": 46,
+    "good": 7,
+    "great": 8,
+    "brilliant": 7,
+    "miss": 1,
+    "blunder": 2,
+    "inaccuracy": 5,
+    "mistake": 4
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 49,
+    "excellent": 6,
+    "good": 8,
+    "great": 5,
+    "inaccuracy": 6,
+    "brilliant": 7,
+    "miss": 5,
+    "mistake": 1,
+    "blunder": 1
+   },
+   "seconds": 133,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 78.6,
+     "endgame": 93.6
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 75.3,
+     "endgame": 95
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 3206,
+    "b": 2889
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/120071386745",
+   "plies": 32,
+   "band": "hikaru",
+   "truth": {
+    "w": 75.08,
+    "b": 94.68
+   },
+   "ours": {
+    "w": 78.9,
+    "b": 92.9
+   },
+   "counts": {
+    "book": 4,
+    "best": 3,
+    "miss": 1,
+    "good": 3,
+    "great": 1,
+    "blunder": 1,
+    "inaccuracy": 3
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 2,
+    "inaccuracy": 2,
+    "great": 1,
+    "best": 6,
+    "good": 2
+   },
+   "seconds": 24,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 71.6,
+     "endgame": null
+    },
+    "b": {
+     "opening": 86.3,
+     "middlegame": 95.1,
+     "endgame": null
+    }
+   },
+   "opening": "Scandinavian",
+   "ratings": {
+    "w": 2294,
+    "b": 3226
+   },
+   "acpl": 0.1,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/1026584367",
+   "plies": 54,
+   "band": "hikaru",
+   "truth": {
+    "w": 68.5,
+    "b": 79.28
+   },
+   "ours": {
+    "w": 74.7,
+    "b": 86
+   },
+   "counts": {
+    "book": 5,
+    "excellent": 2,
+    "good": 3,
+    "best": 3,
+    "great": 1,
+    "inaccuracy": 3,
+    "miss": 2,
+    "brilliant": 6,
+    "mistake": 1,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 1,
+    "good": 5,
+    "tricky": 1,
+    "best": 10,
+    "blunder": 2,
+    "great": 2,
+    "inaccuracy": 2,
+    "brilliant": 1
+   },
+   "seconds": 42,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 70.1,
+     "endgame": null
+    },
+    "b": {
+     "opening": 89.6,
+     "middlegame": 85.4,
+     "endgame": null
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 2535,
+    "b": 3126
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5728236282",
+   "plies": 95,
+   "band": "hikaru",
+   "truth": {
+    "w": 80.46,
+    "b": 72.08
+   },
+   "ours": {
+    "w": 87.5,
+    "b": 86
+   },
+   "counts": {
+    "book": 4,
+    "good": 7,
+    "best": 18,
+    "excellent": 7,
+    "brilliant": 7,
+    "tricky": 1,
+    "inaccuracy": 2,
+    "mistake": 1,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "great": 1,
+    "best": 22,
+    "good": 7,
+    "excellent": 6,
+    "inaccuracy": 5,
+    "mistake": 2,
+    "blunder": 1
+   },
+   "seconds": 92,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 86.5,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 85.1,
+     "endgame": null
+    }
+   },
+   "opening": "b3 d5 Bb2",
+   "ratings": {
+    "w": 3570,
+    "b": 3298
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/185356589785",
+   "plies": 135,
+   "band": "hikaru",
+   "truth": {
+    "w": 90.87,
+    "b": 86.24
+   },
+   "ours": {
+    "w": 88.7,
+    "b": 85.1
+   },
+   "counts": {
+    "book": 5,
+    "good": 5,
+    "great": 5,
+    "excellent": 4,
+    "best": 44,
+    "miss": 1,
+    "mistake": 1,
+    "inaccuracy": 2,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 35,
+    "great": 6,
+    "brilliant": 7,
+    "blunder": 2,
+    "excellent": 2,
+    "miss": 2,
+    "good": 4,
+    "inaccuracy": 4,
+    "mistake": 1
+   },
+   "seconds": 86,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 79.8,
+     "endgame": 94.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 74.4,
+     "endgame": 91.5
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 3395,
+    "b": 2795
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/51131997781",
+   "plies": 28,
+   "band": "hikaru",
+   "truth": {
+    "w": 98.81,
+    "b": 97.93
+   },
+   "ours": {
+    "w": 93.5,
+    "b": 95.1
+   },
+   "counts": {
+    "book": 5,
+    "best": 6,
+    "great": 2,
+    "excellent": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 7,
+    "great": 4
+   },
+   "seconds": 18,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 92.7,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 95.1,
+     "endgame": null
+    }
+   },
+   "opening": "Ruy Lopez",
+   "ratings": {
+    "w": 2739,
+    "b": 2817
+   },
+   "acpl": 0,
+   "depthReached": 18,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 15,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-15.json",
+   "runShard": 15,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5336256477",
+   "plies": 31,
+   "band": "hikaru",
+   "truth": {
+    "w": 98.13,
+    "b": 44.02
+   },
+   "ours": {
+    "w": 94,
+    "b": 82
+   },
+   "counts": {
+    "book": 5,
+    "best": 4,
+    "brilliant": 4,
+    "excellent": 1,
+    "inaccuracy": 1,
+    "good": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 4,
+    "good": 2,
+    "inaccuracy": 2,
+    "mistake": 2,
+    "great": 1
+   },
+   "seconds": 21,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 93.5,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 77.3,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 3234,
+    "b": 2145
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4930118517",
+   "plies": 39,
+   "band": "hikaru",
+   "truth": {
+    "w": 95.14,
+    "b": 30.76
+   },
+   "ours": {
+    "w": 94.4,
+    "b": 81.3
+   },
+   "counts": {
+    "book": 4,
+    "good": 2,
+    "best": 10,
+    "excellent": 1,
+    "inaccuracy": 2,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "good": 3,
+    "best": 6,
+    "inaccuracy": 2,
+    "blunder": 1,
+    "excellent": 2
+   },
+   "seconds": 38,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 93.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 89.5,
+     "middlegame": 78.4,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 3212,
+    "b": 751
+   },
+   "acpl": 0,
+   "depthReached": 13,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/42405023581",
+   "plies": 53,
+   "band": "hikaru",
+   "truth": {
+    "w": 91.79,
+    "b": 82.98
+   },
+   "ours": {
+    "w": 93,
+    "b": 90.3
+   },
+   "counts": {
+    "book": 4,
+    "good": 2,
+    "best": 13,
+    "excellent": 3,
+    "brilliant": 3,
+    "inaccuracy": 1,
+    "tricky": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "excellent": 3,
+    "inaccuracy": 2,
+    "good": 8,
+    "best": 7,
+    "mistake": 1
+   },
+   "seconds": 42,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 92.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 89.2,
+     "endgame": null
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 3197,
+    "b": 2839
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/2113147508",
+   "plies": 61,
+   "band": "hikaru",
+   "truth": {
+    "w": 89.02,
+    "b": 78.22
+   },
+   "ours": {
+    "w": 87,
+    "b": 84.4
+   },
+   "counts": {
+    "book": 3,
+    "inaccuracy": 1,
+    "best": 8,
+    "good": 7,
+    "tricky": 1,
+    "excellent": 2,
+    "great": 1,
+    "brilliant": 6,
+    "mistake": 1,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "good": 6,
+    "best": 12,
+    "brilliant": 1,
+    "inaccuracy": 3,
+    "blunder": 2,
+    "mistake": 1
+   },
+   "seconds": 49,
+   "phases": {
+    "w": {
+     "opening": 94.7,
+     "middlegame": 84.2,
+     "endgame": 95.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 80.3,
+     "endgame": 95.1
+    }
+   },
+   "opening": "b3 e5 Bb2",
+   "ratings": {
+    "w": 2916,
+    "b": 2740
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4610257062",
+   "plies": 68,
+   "band": "hikaru",
+   "truth": {
+    "w": 89.02,
+    "b": 98.55
+   },
+   "ours": {
+    "w": 83.7,
+    "b": 87.2
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 5,
+    "best": 11,
+    "good": 5,
+    "mistake": 3,
+    "great": 5,
+    "inaccuracy": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 9,
+    "excellent": 6,
+    "good": 2,
+    "great": 1,
+    "brilliant": 10,
+    "miss": 1,
+    "inaccuracy": 1
+   },
+   "seconds": 57,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 82.2,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 86.2,
+     "endgame": null
+    }
+   },
+   "opening": "Ruy Lopez",
+   "ratings": {
+    "w": 3131,
+    "b": 3262
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/1343270142",
+   "plies": 78,
+   "band": "hikaru",
+   "truth": {
+    "w": 73.94,
+    "b": 83.13
+   },
+   "ours": {
+    "w": 77.6,
+    "b": 83.5
+   },
+   "counts": {
+    "book": 5,
+    "good": 6,
+    "best": 13,
+    "brilliant": 3,
+    "excellent": 3,
+    "miss": 2,
+    "inaccuracy": 4,
+    "mistake": 1,
+    "blunder": 2
+   },
+   "opponentCounts": {
+    "good": 6,
+    "book": 3,
+    "excellent": 5,
+    "best": 16,
+    "inaccuracy": 2,
+    "mistake": 1,
+    "blunder": 1,
+    "great": 1,
+    "brilliant": 3,
+    "miss": 1
+   },
+   "seconds": 65,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 75,
+     "endgame": null
+    },
+    "b": {
+     "opening": 91.9,
+     "middlegame": 82.3,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2702,
+    "b": 2931
+   },
+   "acpl": 0,
+   "depthReached": 12,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/115676915759",
+   "plies": 88,
+   "band": "hikaru",
+   "truth": {
+    "w": 73.77,
+    "b": 79.63
+   },
+   "ours": {
+    "w": 72.6,
+    "b": 80.3
+   },
+   "counts": {
+    "book": 4,
+    "best": 14,
+    "excellent": 7,
+    "good": 6,
+    "brilliant": 2,
+    "miss": 3,
+    "mistake": 3,
+    "inaccuracy": 2,
+    "great": 2,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 2,
+    "best": 17,
+    "good": 4,
+    "tricky": 2,
+    "inaccuracy": 5,
+    "mistake": 2,
+    "great": 3,
+    "blunder": 1,
+    "brilliant": 3,
+    "miss": 2
+   },
+   "seconds": 74,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 69.7,
+     "endgame": null
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 79,
+     "endgame": null
+    }
+   },
+   "opening": "Scandinavian",
+   "ratings": {
+    "w": 3067,
+    "b": 3254
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/18129742247",
+   "plies": 96,
+   "band": "hikaru",
+   "truth": {
+    "w": 95.54,
+    "b": 93.45
+   },
+   "ours": {
+    "w": 85.6,
+    "b": 84.1
+   },
+   "counts": {
+    "book": 5,
+    "best": 18,
+    "brilliant": 3,
+    "inaccuracy": 7,
+    "mistake": 2,
+    "excellent": 5,
+    "miss": 1,
+    "good": 3,
+    "great": 4
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 6,
+    "excellent": 7,
+    "inaccuracy": 2,
+    "best": 15,
+    "mistake": 4,
+    "great": 6,
+    "brilliant": 3,
+    "tricky": 1
+   },
+   "seconds": 68,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 83.7,
+     "endgame": 95.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 81.7,
+     "endgame": 95.1
+    }
+   },
+   "opening": "Indian defence",
+   "ratings": {
+    "w": 3002,
+    "b": 3161
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/70151655449",
+   "plies": 104,
+   "band": "hikaru",
+   "truth": {
+    "w": 88.15,
+    "b": 93.56
+   },
+   "ours": {
+    "w": 89,
+    "b": 93.8
+   },
+   "counts": {
+    "book": 4,
+    "best": 29,
+    "good": 8,
+    "mistake": 1,
+    "inaccuracy": 2,
+    "great": 1,
+    "blunder": 1,
+    "excellent": 6
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 26,
+    "good": 10,
+    "inaccuracy": 1,
+    "tricky": 1,
+    "great": 2,
+    "mistake": 1,
+    "brilliant": 6,
+    "excellent": 1
+   },
+   "seconds": 89,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 88.4,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 93.7,
+     "endgame": null
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 3188,
+    "b": 2698
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/692702800",
+   "plies": 120,
+   "band": "hikaru",
+   "truth": {
+    "w": 84.43,
+    "b": 85.94
+   },
+   "ours": {
+    "w": 83.1,
+    "b": 84.9
+   },
+   "counts": {
+    "book": 3,
+    "good": 7,
+    "mistake": 4,
+    "excellent": 9,
+    "great": 5,
+    "inaccuracy": 4,
+    "best": 19,
+    "brilliant": 8,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "great": 6,
+    "best": 27,
+    "good": 4,
+    "inaccuracy": 5,
+    "brilliant": 2,
+    "miss": 2,
+    "excellent": 6,
+    "mistake": 2,
+    "tricky": 2
+   },
+   "seconds": 91,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 83.6,
+     "endgame": 78.9
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 78.2,
+     "endgame": 93.3
+    }
+   },
+   "opening": "English",
+   "ratings": {
+    "w": 2263,
+    "b": 2556
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/61669243541",
+   "plies": 127,
+   "band": "hikaru",
+   "truth": {
+    "w": 87.9,
+    "b": 81.88
+   },
+   "ours": {
+    "w": 80.9,
+    "b": 83.5
+   },
+   "counts": {
+    "book": 5,
+    "excellent": 12,
+    "best": 28,
+    "mistake": 1,
+    "good": 4,
+    "great": 4,
+    "blunder": 1,
+    "brilliant": 5,
+    "miss": 3,
+    "inaccuracy": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 5,
+    "best": 31,
+    "excellent": 8,
+    "brilliant": 2,
+    "inaccuracy": 4,
+    "miss": 1,
+    "mistake": 3,
+    "great": 4,
+    "blunder": 1
+   },
+   "seconds": 105,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 82.5,
+     "endgame": 77.4
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 87.6,
+     "endgame": 78.1
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2987,
+    "b": 3232
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/42311992307",
+   "plies": 137,
+   "band": "hikaru",
+   "truth": {
+    "w": 92.05,
+    "b": 87.89
+   },
+   "ours": {
+    "w": 90.3,
+    "b": 91.9
+   },
+   "counts": {
+    "book": 5,
+    "best": 30,
+    "great": 1,
+    "inaccuracy": 6,
+    "good": 10,
+    "excellent": 6,
+    "brilliant": 9,
+    "mistake": 1,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 18,
+    "best": 27,
+    "excellent": 5,
+    "great": 5,
+    "inaccuracy": 7,
+    "tricky": 1,
+    "mistake": 2
+   },
+   "seconds": 121,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 89.9,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 91.6,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 3221,
+    "b": 3008
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/30310827127",
+   "plies": 149,
+   "band": "hikaru",
+   "truth": {
+    "w": 88.21,
+    "b": 81.81
+   },
+   "ours": {
+    "w": 89.7,
+    "b": 88.2
+   },
+   "counts": {
+    "book": 5,
+    "best": 43,
+    "inaccuracy": 5,
+    "excellent": 7,
+    "good": 8,
+    "brilliant": 5,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 9,
+    "best": 44,
+    "good": 5,
+    "mistake": 2,
+    "great": 2,
+    "inaccuracy": 6,
+    "tricky": 1,
+    "blunder": 1
+   },
+   "seconds": 89,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 83.9,
+     "endgame": 93.1
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 79.8,
+     "endgame": 93.7
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 3260,
+    "b": 2451
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/102821456375",
+   "plies": 161,
+   "band": "hikaru",
+   "truth": {
+    "w": 78.22,
+    "b": 80.37
+   },
+   "ours": {
+    "w": 81.9,
+    "b": 87.6
+   },
+   "counts": {
+    "book": 3,
+    "best": 36,
+    "good": 6,
+    "great": 5,
+    "inaccuracy": 6,
+    "excellent": 15,
+    "brilliant": 3,
+    "miss": 3,
+    "mistake": 2,
+    "tricky": 1,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 42,
+    "good": 11,
+    "inaccuracy": 7,
+    "excellent": 8,
+    "mistake": 1,
+    "great": 4,
+    "blunder": 3
+   },
+   "seconds": 142,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 81,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 87.1,
+     "endgame": null
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 3268,
+    "b": 3134
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/59245770091",
+   "plies": 184,
+   "band": "hikaru",
+   "truth": {
+    "w": 98.64,
+    "b": 98.49
+   },
+   "ours": {
+    "w": 93.7,
+    "b": 93.6
+   },
+   "counts": {
+    "book": 5,
+    "best": 74,
+    "great": 4,
+    "inaccuracy": 1,
+    "good": 1,
+    "excellent": 6,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "best": 71,
+    "excellent": 7,
+    "good": 3,
+    "great": 5,
+    "brilliant": 1
+   },
+   "seconds": 145,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 95.1,
+     "endgame": 92.9
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 95,
+     "endgame": 92.9
+    }
+   },
+   "opening": "Nimzo/Queens Indian",
+   "ratings": {
+    "w": 3087,
+    "b": 3225
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/6275514261",
+   "plies": 32,
+   "band": "hikaru",
+   "truth": {
+    "w": 69.94,
+    "b": 92.61
+   },
+   "ours": {
+    "w": 86.3,
+    "b": 87
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 1,
+    "best": 5,
+    "good": 2,
+    "inaccuracy": 3,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 3,
+    "inaccuracy": 1,
+    "best": 4,
+    "mistake": 1,
+    "brilliant": 1,
+    "excellent": 2
+   },
+   "seconds": 23,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 84.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 82.7,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2993,
+    "b": 3499
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/892573332",
+   "plies": 58,
+   "band": "hikaru",
+   "truth": {
+    "w": 87.98,
+    "b": 85.77
+   },
+   "ours": {
+    "w": 81.8,
+    "b": 80.9
+   },
+   "counts": {
+    "book": 4,
+    "good": 2,
+    "excellent": 1,
+    "great": 8,
+    "best": 10,
+    "inaccuracy": 1,
+    "blunder": 1,
+    "mistake": 1,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 1,
+    "excellent": 2,
+    "best": 15,
+    "inaccuracy": 1,
+    "miss": 1,
+    "great": 3,
+    "mistake": 1,
+    "blunder": 1
+   },
+   "seconds": 39,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 78.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 77.6,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2725,
+    "b": 3098
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3596254275",
+   "plies": 95,
+   "band": "hikaru",
+   "truth": {
+    "w": 97.72,
+    "b": 87.51
+   },
+   "ours": {
+    "w": 85.9,
+    "b": 83.3
+   },
+   "counts": {
+    "book": 4,
+    "good": 4,
+    "excellent": 8,
+    "best": 22,
+    "miss": 2,
+    "great": 3,
+    "tricky": 2,
+    "brilliant": 3
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 9,
+    "best": 25,
+    "blunder": 3,
+    "good": 3,
+    "tricky": 2,
+    "great": 1
+   },
+   "seconds": 87,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 84.6,
+     "endgame": null
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 82.4,
+     "endgame": null
+    }
+   },
+   "opening": "b3 Nf6 Bb2",
+   "ratings": {
+    "w": 3253,
+    "b": 3040
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/188385499355",
+   "plies": 137,
+   "band": "hikaru",
+   "truth": {
+    "w": 76.46,
+    "b": 70.97
+   },
+   "ours": {
+    "w": 76.5,
+    "b": 78.2
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 3,
+    "best": 25,
+    "good": 3,
+    "inaccuracy": 6,
+    "brilliant": 13,
+    "miss": 7,
+    "great": 5,
+    "tricky": 1,
+    "mistake": 2
+   },
+   "opponentCounts": {
+    "book": 5,
+    "good": 7,
+    "inaccuracy": 8,
+    "best": 28,
+    "mistake": 7,
+    "great": 5,
+    "brilliant": 1,
+    "blunder": 3,
+    "excellent": 4
+   },
+   "seconds": 111,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 70.7,
+     "endgame": 95.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 72.4,
+     "endgame": 95.1
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 3401,
+    "b": 3309
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/2662996814",
+   "plies": 55,
+   "band": "hikaru",
+   "truth": {
+    "w": 90.52,
+    "b": 85.17
+   },
+   "ours": {
+    "w": 87.7,
+    "b": 84.5
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 6,
+    "inaccuracy": 2,
+    "good": 5,
+    "best": 5,
+    "great": 4,
+    "mistake": 1,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "great": 1,
+    "inaccuracy": 3,
+    "good": 2,
+    "best": 10,
+    "excellent": 1,
+    "brilliant": 3,
+    "tricky": 1,
+    "miss": 1,
+    "blunder": 1
+   },
+   "seconds": 45,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 87,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 82.6,
+     "endgame": null
+    }
+   },
+   "opening": "Indian defence",
+   "ratings": {
+    "w": 2781,
+    "b": 2553
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 16,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-16.json",
+   "runShard": 16,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3622846511",
+   "plies": 31,
+   "band": "hikaru",
+   "truth": {
+    "w": 97,
+    "b": 76.46
+   },
+   "ours": {
+    "w": 94.1,
+    "b": 79.6
+   },
+   "counts": {
+    "book": 5,
+    "best": 5,
+    "tricky": 1,
+    "excellent": 1,
+    "brilliant": 3,
+    "good": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 3,
+    "tricky": 1,
+    "best": 4,
+    "mistake": 1,
+    "blunder": 1,
+    "excellent": 1,
+    "inaccuracy": 1
+   },
+   "seconds": 22,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 93.6,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 73.4,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 3116,
+    "b": 2803
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/1996451441",
+   "plies": 39,
+   "band": "hikaru",
+   "truth": {
+    "w": 95.05,
+    "b": 84.09
+   },
+   "ours": {
+    "w": 90.1,
+    "b": 76.8
+   },
+   "counts": {
+    "book": 4,
+    "good": 4,
+    "best": 9,
+    "great": 1,
+    "mistake": 1,
+    "excellent": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "good": 2,
+    "excellent": 6,
+    "mistake": 1,
+    "great": 3,
+    "best": 1,
+    "blunder": 1
+   },
+   "seconds": 39,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 88,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 70.3,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 2943,
+    "b": 2772
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3135055359",
+   "plies": 53,
+   "band": "hikaru",
+   "truth": {
+    "w": 97.97,
+    "b": 87.7
+   },
+   "ours": {
+    "w": 94.5,
+    "b": 95.1
+   },
+   "counts": {
+    "book": 4,
+    "best": 15,
+    "excellent": 1,
+    "good": 1,
+    "great": 2,
+    "brilliant": 4
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 17,
+    "good": 2,
+    "inaccuracy": 4
+   },
+   "seconds": 43,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 94.4,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 95.1,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 3062,
+    "b": 2899
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/2397157451",
+   "plies": 62,
+   "band": "hikaru",
+   "truth": {
+    "w": 73.5,
+    "b": 85.55
+   },
+   "ours": {
+    "w": 81.8,
+    "b": 93.2
+   },
+   "counts": {
+    "book": 3,
+    "inaccuracy": 7,
+    "best": 10,
+    "excellent": 4,
+    "good": 3,
+    "brilliant": 1,
+    "mistake": 2,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "inaccuracy": 6,
+    "best": 12,
+    "good": 3,
+    "excellent": 3,
+    "great": 2,
+    "brilliant": 2
+   },
+   "seconds": 53,
+   "phases": {
+    "w": {
+     "opening": 94.6,
+     "middlegame": 79.9,
+     "endgame": null
+    },
+    "b": {
+     "opening": 94.6,
+     "middlegame": 93,
+     "endgame": null
+    }
+   },
+   "opening": "e4",
+   "ratings": {
+    "w": 2478,
+    "b": 3036
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/29534422467",
+   "plies": 68,
+   "band": "hikaru",
+   "truth": {
+    "w": 73.83,
+    "b": 80
+   },
+   "ours": {
+    "w": 70.2,
+    "b": 85
+   },
+   "counts": {
+    "book": 5,
+    "best": 13,
+    "good": 4,
+    "brilliant": 2,
+    "mistake": 3,
+    "great": 1,
+    "miss": 2,
+    "excellent": 1,
+    "inaccuracy": 1,
+    "blunder": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 6,
+    "best": 10,
+    "great": 4,
+    "excellent": 1,
+    "inaccuracy": 3,
+    "brilliant": 4,
+    "mistake": 2,
+    "miss": 1
+   },
+   "seconds": 55,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 65.9,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 83.5,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2825,
+    "b": 3267
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/20621978167",
+   "plies": 80,
+   "band": "hikaru",
+   "truth": {
+    "w": 82.08,
+    "b": 89.15
+   },
+   "ours": {
+    "w": 79.7,
+    "b": 83.4
+   },
+   "counts": {
+    "best": 15,
+    "mistake": 3,
+    "great": 3,
+    "good": 9,
+    "miss": 1,
+    "inaccuracy": 3,
+    "blunder": 1,
+    "excellent": 4,
+    "tricky": 1
+   },
+   "opponentCounts": {
+    "book": 1,
+    "best": 16,
+    "excellent": 10,
+    "great": 2,
+    "mistake": 1,
+    "inaccuracy": 4,
+    "good": 1,
+    "brilliant": 4,
+    "miss": 1
+   },
+   "seconds": 70,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 78,
+     "endgame": 84.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 83.8,
+     "endgame": 80.4
+    }
+   },
+   "opening": "Qg4 g6 bxa6",
+   "ratings": {
+    "w": 2481,
+    "b": 3258
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/1628511023",
+   "plies": 88,
+   "band": "hikaru",
+   "truth": {
+    "w": 87.82,
+    "b": 95.65
+   },
+   "ours": {
+    "w": 81.3,
+    "b": 84.1
+   },
+   "counts": {
+    "book": 5,
+    "best": 24,
+    "excellent": 3,
+    "brilliant": 3,
+    "miss": 2,
+    "blunder": 2,
+    "good": 1,
+    "great": 2,
+    "inaccuracy": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 6,
+    "best": 21,
+    "great": 3,
+    "mistake": 2,
+    "excellent": 2,
+    "blunder": 1,
+    "brilliant": 5,
+    "miss": 1
+   },
+   "seconds": 84,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 79.6,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 82.9,
+     "endgame": null
+    }
+   },
+   "opening": "Modern",
+   "ratings": {
+    "w": 2655,
+    "b": 2943
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/10014106187",
+   "plies": 97,
+   "band": "hikaru",
+   "truth": {
+    "w": 89.71,
+    "b": 89.4
+   },
+   "ours": {
+    "w": 80,
+    "b": 79.5
+   },
+   "counts": {
+    "book": 5,
+    "best": 24,
+    "good": 5,
+    "mistake": 2,
+    "excellent": 3,
+    "great": 5,
+    "brilliant": 1,
+    "blunder": 4
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 19,
+    "excellent": 4,
+    "good": 5,
+    "inaccuracy": 2,
+    "tricky": 2,
+    "great": 7,
+    "mistake": 1,
+    "miss": 4
+   },
+   "seconds": 78,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 78.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 77.7,
+     "endgame": null
+    }
+   },
+   "opening": "e3 d5 c4",
+   "ratings": {
+    "w": 3197,
+    "b": 3003
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/1366525043",
+   "plies": 104,
+   "band": "hikaru",
+   "truth": {
+    "w": 93.95,
+    "b": 98.08
+   },
+   "ours": {
+    "w": 86.3,
+    "b": 90.3
+   },
+   "counts": {
+    "book": 4,
+    "inaccuracy": 5,
+    "mistake": 3,
+    "best": 28,
+    "great": 1,
+    "good": 2,
+    "excellent": 7,
+    "tricky": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "inaccuracy": 2,
+    "best": 31,
+    "brilliant": 6,
+    "miss": 1,
+    "excellent": 5,
+    "good": 2,
+    "tricky": 1
+   },
+   "seconds": 85,
+   "phases": {
+    "w": {
+     "opening": 94.7,
+     "middlegame": 79.9,
+     "endgame": 94.2
+    },
+    "b": {
+     "opening": 94.7,
+     "middlegame": 87.9,
+     "endgame": 92.8
+    }
+   },
+   "opening": "b3 e5 c4",
+   "ratings": {
+    "w": 2920,
+    "b": 2555
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/32121723007",
+   "plies": 120,
+   "band": "hikaru",
+   "truth": {
+    "w": 76.13,
+    "b": 73.74
+   },
+   "ours": {
+    "w": 82.5,
+    "b": 82.9
+   },
+   "counts": {
+    "book": 4,
+    "best": 19,
+    "great": 3,
+    "good": 5,
+    "excellent": 2,
+    "inaccuracy": 5,
+    "brilliant": 17,
+    "miss": 5
+   },
+   "opponentCounts": {
+    "book": 4,
+    "great": 6,
+    "best": 28,
+    "excellent": 2,
+    "good": 6,
+    "mistake": 7,
+    "inaccuracy": 6,
+    "brilliant": 1
+   },
+   "seconds": 103,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 81.3,
+     "endgame": 81.8
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 80.3,
+     "endgame": 87.1
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 3223,
+    "b": 3098
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/2010668919",
+   "plies": 127,
+   "band": "hikaru",
+   "truth": {
+    "w": 81.31,
+    "b": 74.01
+   },
+   "ours": {
+    "w": 84.5,
+    "b": 80.3
+   },
+   "counts": {
+    "book": 4,
+    "good": 7,
+    "excellent": 5,
+    "best": 19,
+    "mistake": 3,
+    "inaccuracy": 6,
+    "great": 2,
+    "brilliant": 14,
+    "tricky": 2,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "book": 2,
+    "excellent": 4,
+    "best": 25,
+    "good": 3,
+    "inaccuracy": 13,
+    "great": 7,
+    "brilliant": 1,
+    "mistake": 7,
+    "blunder": 1
+   },
+   "seconds": 119,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 83.5,
+     "endgame": null
+    },
+    "b": {
+     "opening": 84.1,
+     "middlegame": 80,
+     "endgame": null
+    }
+   },
+   "opening": "Indian defence",
+   "ratings": {
+    "w": 2986,
+    "b": 2784
+   },
+   "acpl": 0,
+   "depthReached": 13,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4552685303",
+   "plies": 137,
+   "band": "hikaru",
+   "truth": {
+    "w": 97.15,
+    "b": 89.27
+   },
+   "ours": {
+    "w": 86,
+    "b": 86.8
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 6,
+    "best": 27,
+    "good": 8,
+    "inaccuracy": 3,
+    "great": 5,
+    "brilliant": 12,
+    "miss": 3,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 11,
+    "best": 30,
+    "good": 6,
+    "tricky": 2,
+    "great": 6,
+    "brilliant": 3,
+    "inaccuracy": 4,
+    "mistake": 1,
+    "blunder": 2
+   },
+   "seconds": 112,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 84.4,
+     "endgame": 95.1
+    },
+    "b": {
+     "opening": 89.6,
+     "middlegame": 86.1,
+     "endgame": 91.1
+    }
+   },
+   "opening": "Indian defence",
+   "ratings": {
+    "w": 3056,
+    "b": 3249
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3231776985",
+   "plies": 149,
+   "band": "hikaru",
+   "truth": {
+    "w": 88.77,
+    "b": 87.25
+   },
+   "ours": {
+    "w": 93.3,
+    "b": 90.1
+   },
+   "counts": {
+    "book": 3,
+    "good": 11,
+    "best": 29,
+    "excellent": 4,
+    "inaccuracy": 6,
+    "great": 21,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 29,
+    "inaccuracy": 4,
+    "good": 11,
+    "excellent": 7,
+    "great": 7,
+    "brilliant": 9,
+    "tricky": 1,
+    "miss": 1,
+    "blunder": 1
+   },
+   "seconds": 112,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 92.4,
+     "endgame": 95
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 90.3,
+     "endgame": 88.4
+    }
+   },
+   "opening": "Indian defence",
+   "ratings": {
+    "w": 3013,
+    "b": 2889
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3246769796",
+   "plies": 162,
+   "band": "hikaru",
+   "truth": {
+    "w": 69.79,
+    "b": 70.22
+   },
+   "ours": {
+    "w": 70.9,
+    "b": 77.7
+   },
+   "counts": {
+    "book": 5,
+    "excellent": 9,
+    "best": 26,
+    "good": 5,
+    "tricky": 2,
+    "mistake": 8,
+    "brilliant": 5,
+    "inaccuracy": 8,
+    "miss": 4,
+    "great": 6,
+    "blunder": 3
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 9,
+    "excellent": 10,
+    "great": 9,
+    "best": 28,
+    "tricky": 1,
+    "inaccuracy": 7,
+    "mistake": 1,
+    "miss": 6,
+    "blunder": 2,
+    "brilliant": 4
+   },
+   "seconds": 146,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 69.7,
+     "endgame": 61.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 79.5,
+     "endgame": 22.1
+    }
+   },
+   "opening": "Ruy Lopez",
+   "ratings": {
+    "w": 2890,
+    "b": 3096
+   },
+   "acpl": 0.1,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/98217984085",
+   "plies": 185,
+   "band": "hikaru",
+   "truth": {
+    "w": 81.13,
+    "b": 77.15
+   },
+   "ours": {
+    "w": 85.2,
+    "b": 83.7
+   },
+   "counts": {
+    "book": 5,
+    "best": 54,
+    "brilliant": 7,
+    "good": 9,
+    "tricky": 1,
+    "blunder": 1,
+    "mistake": 5,
+    "great": 4,
+    "inaccuracy": 3,
+    "miss": 2,
+    "excellent": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 13,
+    "best": 52,
+    "excellent": 4,
+    "great": 5,
+    "mistake": 5,
+    "brilliant": 3,
+    "inaccuracy": 2,
+    "miss": 1,
+    "blunder": 3
+   },
+   "seconds": 131,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 80.9,
+     "endgame": 95.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 78.9,
+     "endgame": 95.1
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 3001,
+    "b": 3235
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3598817156",
+   "plies": 33,
+   "band": "hikaru",
+   "truth": {
+    "w": 95.06,
+    "b": 82.51
+   },
+   "ours": {
+    "w": 90.2,
+    "b": 87.3
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 4,
+    "best": 5,
+    "good": 1,
+    "great": 1,
+    "inaccuracy": 1,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 4,
+    "tricky": 1,
+    "good": 4,
+    "inaccuracy": 1,
+    "blunder": 1,
+    "excellent": 1
+   },
+   "seconds": 24,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 89.9,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 83.7,
+     "endgame": null
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 3265,
+    "b": 2987
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3595741262",
+   "plies": 59,
+   "band": "hikaru",
+   "truth": {
+    "w": 94.11,
+    "b": 31.67
+   },
+   "ours": {
+    "w": 89.4,
+    "b": 80.4
+   },
+   "counts": {
+    "book": 4,
+    "good": 4,
+    "best": 15,
+    "tricky": 1,
+    "inaccuracy": 2,
+    "miss": 1,
+    "excellent": 2,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 5,
+    "best": 11,
+    "good": 3,
+    "inaccuracy": 3,
+    "mistake": 2,
+    "blunder": 1
+   },
+   "seconds": 49,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 88.1,
+     "endgame": null
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 78.2,
+     "endgame": null
+    }
+   },
+   "opening": "b3 Nf6 Bb2",
+   "ratings": {
+    "w": 3200,
+    "b": 3136
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3649591376",
+   "plies": 97,
+   "band": "hikaru",
+   "truth": {
+    "w": 95.71,
+    "b": 94.29
+   },
+   "ours": {
+    "w": 80.6,
+    "b": 85.8
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 5,
+    "best": 24,
+    "good": 4,
+    "blunder": 1,
+    "brilliant": 6,
+    "miss": 2,
+    "mistake": 2,
+    "inaccuracy": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "best": 20,
+    "good": 8,
+    "great": 2,
+    "excellent": 4,
+    "miss": 1,
+    "inaccuracy": 6,
+    "blunder": 2
+   },
+   "seconds": 79,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 76.5,
+     "endgame": 95.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 83.6,
+     "endgame": 91.1
+    }
+   },
+   "opening": "b3 c5 Bb2",
+   "ratings": {
+    "w": 3316,
+    "b": 2971
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3362453440",
+   "plies": 139,
+   "band": "hikaru",
+   "truth": {
+    "w": 86.99,
+    "b": 83.34
+   },
+   "ours": {
+    "w": 83.6,
+    "b": 78.2
+   },
+   "counts": {
+    "book": 3,
+    "best": 37,
+    "excellent": 3,
+    "good": 7,
+    "brilliant": 5,
+    "mistake": 2,
+    "inaccuracy": 7,
+    "miss": 3,
+    "tricky": 1,
+    "great": 1,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 8,
+    "best": 30,
+    "good": 8,
+    "tricky": 1,
+    "inaccuracy": 3,
+    "great": 7,
+    "mistake": 5,
+    "blunder": 3,
+    "miss": 1
+   },
+   "seconds": 125,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 81.1,
+     "endgame": 87.4
+    },
+    "b": {
+     "opening": 89.6,
+     "middlegame": 77,
+     "endgame": 78.8
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 3177,
+    "b": 3109
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
+   "runSet": "./hik-b9-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5664277259",
+   "plies": 81,
+   "band": "hikaru",
+   "truth": {
+    "w": 85.84,
+    "b": 75.52
+   },
+   "ours": {
+    "w": 93.1,
+    "b": 85.7
+   },
+   "counts": {
+    "book": 4,
+    "good": 2,
+    "best": 23,
+    "inaccuracy": 4,
+    "excellent": 4,
+    "brilliant": 3,
+    "great": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 6,
+    "good": 11,
+    "best": 17,
+    "great": 1,
+    "blunder": 1,
+    "mistake": 1
+   },
+   "seconds": 71,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 92.6,
+     "endgame": null
+    },
+    "b": {
+     "opening": 89.8,
+     "middlegame": 85.1,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 2460,
+    "b": 1778
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "39af0683b1c93fbe",
+   "shard": 17,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "hik-b9",
+   "source": "oldhk-50693858797/results-17.json",
+   "runShard": 17,
    "runSet": "./hik-b9-set.json",
    "flags": [],
    "excludedFromAggregate": false,
