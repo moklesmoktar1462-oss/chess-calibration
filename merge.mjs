@@ -10,7 +10,7 @@ for (const name of readdirSync(dir)) {
     let parsed;
     try { parsed = JSON.parse(readFileSync(join(dir, name), 'utf8')); } catch (error) { continue; }
     for (const row of parsed.results || []) {
-        if (row && row.url && row.ours) byUrl.set(row.url, row);
+        if (row && row.url && row.ours) byUrl.set(row.url, { codeSha: 'unknown', ...row });
     }
 }
 const rows = [...byUrl.values()];
