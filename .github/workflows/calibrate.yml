@@ -18,6 +18,9 @@ on:
       movetime:
         description: 'engine milliseconds per position'
         default: '700'
+      set:
+        description: 'path to the calibration set file'
+        default: './calibration-set.json'
 
 jobs:
   review:
@@ -37,6 +40,7 @@ jobs:
         run: |
           node run.mjs --shard ${{ matrix.shard }} --shards ${{ inputs.shards }} \
             --limit ${{ inputs.limit }} --depth ${{ inputs.depth }} --movetime ${{ inputs.movetime }} \
+            --set ${{ inputs.set }} \
             --out results-${{ matrix.shard }}.json
       - uses: actions/upload-artifact@v4
         if: always()
