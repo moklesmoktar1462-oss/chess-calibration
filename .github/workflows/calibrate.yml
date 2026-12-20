@@ -3,8 +3,11 @@ name: calibrate
 on:
   workflow_dispatch:
     inputs:
+      shard_list:
+        description: 'JSON array of shard indices to run in this dispatch'
+        default: '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]'
       shards:
-        description: 'number of shards (each runs on its own runner)'
+        description: 'total number of shards the set is divided into'
         default: '20'
       limit:
         description: 'max games per shard, 0 means all of its shard'
@@ -14,10 +17,7 @@ on:
         default: '18'
       movetime:
         description: 'engine milliseconds per position'
-        default: '900'
-
-permissions:
-  contents: write
+        default: '700'
 
 jobs:
   review:
@@ -27,7 +27,7 @@ jobs:
       fail-fast: false
       max-parallel: 20
       matrix:
-        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+        shard: ${{ fromJSON(inputs.shard_list) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -65,10 +65,3 @@ jobs:
         with:
           name: calibration-results
           path: calibration-results.json
-      - name: Publish results into the repo
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f calibration-results.json
-          git commit -m "calibration results $(date -u +%Y-%m-%dT%H:%M:%SZ)" || echo "nothing to commit"
-          git push
