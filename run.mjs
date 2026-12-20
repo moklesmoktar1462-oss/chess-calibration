@@ -16,14 +16,29 @@ const movetime = Number(arg('movetime', '900'));
 
 const setBytes = readFileSync(setPath);
 const set = JSON.parse(setBytes.toString('utf8'));
-const codeSha = createHash('sha256').update(readFileSync(new URL('./review.bundle.mjs', import.meta.url))).digest('hex').slice(0, 16);
+const bundleText = readFileSync(new URL('./review.bundle.mjs', import.meta.url), 'utf8');
+const codeSha = createHash('sha256').update(bundleText).digest('hex').slice(0, 16);
+const buildId = (() => {
+    const patterns = [
+        /BUILD_ID\s*=\s*['"]([A-Za-z0-9._-]+)['"]/,
+        /buildId\s*=\s*['"]([A-Za-z0-9._-]+)['"]/,
+        /siteBuild\s*=\s*['"]([A-Za-z0-9._-]+)['"]/,
+        /\bbuild[:=]\s*['"]?([A-Za-z0-9._-]{4,})['"]?/i,
+        /\b(mxwc[A-Za-z0-9]+)\b/,
+    ];
+    for (const re of patterns) {
+        const hit = bundleText.match(re);
+        if (hit) return hit[1];
+    }
+    return 'build-unstamped';
+})();
 const engineSha = createHash('sha256').update(readFileSync(new URL('./engine.mjs', import.meta.url))).digest('hex').slice(0, 16);
 const setSha = createHash('sha256').update(setBytes).digest('hex').slice(0, 16);
-const stamp = { codeSha, engineSha, setSha, shard, shards, depth, movetime };
+const stamp = { codeSha, buildId, engineSha, setSha, shard, shards, depth, movetime };
 const mine = set.games.filter((game, index) => index % shards === shard).slice(0, limit > 0 ? limit : undefined);
 const engine = await createEngine();
 const results = [];
-const write = () => writeFileSync(outPath, JSON.stringify({ shard, shards, model: 'book-v1', depth, movetime, set: setPath, codeSha, engineSha, setSha, count: results.length, results }, null, 1));
+const write = () => writeFileSync(outPath, JSON.stringify({ shard, shards, model: 'book-v1', depth, movetime, set: setPath, codeSha, buildId, engineSha, setSha, count: results.length, results }, null, 1));
 
 for (const game of mine) {
     const started = Date.now();
