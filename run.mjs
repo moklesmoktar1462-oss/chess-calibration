@@ -34,6 +34,11 @@ for (const game of mine) {
             ours: { w: review.accuracy, b: review.opponentAccuracy },
             counts: review.counts, opponentCounts: review.opponentCounts,
             seconds: Math.round((Date.now() - started) / 1000),
+            phases: review.phases,
+            opening: review.opening,
+            ratings: review.ratings,
+            acpl: review.acpl,
+            depthReached: review.depth,
             ...stamp,
         });
     } catch (error) {
