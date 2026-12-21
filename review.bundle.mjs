@@ -1,5 +1,4 @@
-export const BUNDLE_BUILD = "mxwdb926";
-// src/reviewcli.ts
+export const BUNDLE_BUILD = "mxx3ghku";
 import { readFileSync } from "node:fs";
 
 // src/vendor/chess.js
@@ -3493,7 +3492,7 @@ function gradeMove(input) {
   if (book && loss < 0.05) return "book";
   const lenient = rating <= 1200;
   const onlyGoodMove = onlyMove && isBest && epAfter >= 0.55 && epBefore <= 0.9;
-  if ((isBest || loss < 0.02) && sacrifice && epAfter >= (lenient ? 0.4 : 0.45) && epBefore <= (lenient ? 0.95 : 0.9) || onlyGoodMove) {
+  if (isBest && sacrifice && epAfter >= 0.55 && epBefore <= 0.9 || onlyGoodMove) {
     return "brilliant";
   }
   const turnedItAround = epBefore < 0.5 && epAfter >= 0.5;
@@ -3507,9 +3506,9 @@ function gradeMove(input) {
   const winningBefore = epBefore >= 0.7;
   const lostTheChance = winningBefore && epAfter < 0.5;
   const missedWin = epBefore >= 0.65 && epBefore - epAfter >= 0.12;
-  if (loss < 0.02) return "excellent";
+  if (loss < 0.035) return "excellent";
   if (loss < 0.05) return trap ? "tricky" : "good";
-  if (loss < 0.1) return lostTheChance || missedWin ? "miss" : trap ? "tricky" : "inaccuracy";
+  if (loss < 0.08) return lostTheChance || missedWin ? "miss" : trap ? "tricky" : "inaccuracy";
   if (loss < 0.2) return lostTheChance || missedWin ? "miss" : "mistake";
   if (lostTheChance || missedWin) return "miss";
   return "blunder";
