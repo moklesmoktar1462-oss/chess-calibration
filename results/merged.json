@@ -1,14 +1,14 @@
 {
  "model": "book-v1",
  "note": "Calibration measurements, not evidence of model improvement. Rows are partitioned by buildId and codeGeneration; never average across builds. Only buildId mxwdb926 rows are frozen-build eligible (frozenBuildEligible=true). Kaggle/Colab rows are labelled gen-kaggle-old-review-* because they ran the OLD review code, whatever their file dates suggest; they are corpus, not frozen-build evidence.",
- "mergedAt": "2026-12-21T11:33:51.258Z",
+ "mergedAt": "2026-12-21T11:42:00.873Z",
  "totals": {
-  "rows": 14468,
-  "distinctGames": 14468,
+  "rows": 14558,
+  "distinctGames": 14558,
   "excludedRows": 156,
   "builds": {
    "build-unstamped": 5825,
-   "mxwdb926": 8543,
+   "mxwdb926": 8633,
    "mxwdb926-provenance": 100
   }
  },
@@ -501,12 +501,12 @@
    "cohort": "wittyalien",
    "buildId": "mxwdb926",
    "codeSha": "a0ccf94a5ba4524b",
-   "rows": 135,
+   "rows": 225,
    "excludedRows": 0,
-   "meanAbsErrorClean": 8.57,
-   "meanAbsErrorNoZeroSide": 8.57,
-   "meanAbsErrorWithBroken": 8.57,
-   "biasClean": 6.93
+   "meanAbsErrorClean": 8.2,
+   "meanAbsErrorNoZeroSide": 8.2,
+   "meanAbsErrorWithBroken": 8.2,
+   "biasClean": 6.58
   }
  ],
  "results": [
@@ -365453,6 +365453,6184 @@
    "cohort": "wittyalien",
    "source": "c5-50788559353/results-8.json",
    "runShard": 8,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/184205734122",
+   "plies": 236,
+   "band": "wittyalien",
+   "truth": {
+    "w": 74.14,
+    "b": 68.1
+   },
+   "ours": {
+    "w": 72.3,
+    "b": 67
+   },
+   "counts": {
+    "book": 4,
+    "best": 6,
+    "good": 5,
+    "excellent": 5,
+    "inaccuracy": 3,
+    "mistake": 2,
+    "brilliant": 3,
+    "miss": 2,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 9,
+    "good": 2,
+    "inaccuracy": 4,
+    "excellent": 2,
+    "mistake": 4,
+    "blunder": 2,
+    "brilliant": 2,
+    "miss": 1
+   },
+   "seconds": 50,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 67.9,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 61.3,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 2744,
+    "b": 2695
+   },
+   "acpl": 0,
+   "depthReached": 13,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 10,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-10.json",
+   "runShard": 10,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/186530622650",
+   "plies": 152,
+   "band": "wittyalien",
+   "truth": {
+    "w": 87.26,
+    "b": 66.79
+   },
+   "ours": {
+    "w": 85.5,
+    "b": 85.9
+   },
+   "counts": {
+    "book": 4,
+    "best": 12,
+    "excellent": 2,
+    "miss": 1,
+    "inaccuracy": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 2,
+    "excellent": 3,
+    "best": 7,
+    "inaccuracy": 3,
+    "great": 1,
+    "blunder": 1
+   },
+   "seconds": 42,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 83.1,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 83.2,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 2607,
+    "b": 2589
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 10,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-10.json",
+   "runShard": 10,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/184811576352",
+   "plies": 184,
+   "band": "wittyalien",
+   "truth": {
+    "w": 69.99,
+    "b": 71.56
+   },
+   "ours": {
+    "w": 79.8,
+    "b": 80.7
+   },
+   "counts": {
+    "book": 3,
+    "best": 8,
+    "inaccuracy": 3,
+    "good": 3,
+    "mistake": 2,
+    "blunder": 1,
+    "excellent": 3,
+    "brilliant": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 8,
+    "good": 5,
+    "inaccuracy": 2,
+    "great": 1,
+    "mistake": 2,
+    "miss": 1,
+    "excellent": 1
+   },
+   "seconds": 51,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 76,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 76.9,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2631,
+    "b": 2592
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 10,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-10.json",
+   "runShard": 10,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/165054663936",
+   "plies": 218,
+   "band": "wittyalien",
+   "truth": {
+    "w": 61.26,
+    "b": 81.15
+   },
+   "ours": {
+    "w": 78.9,
+    "b": 93.9
+   },
+   "counts": {
+    "book": 2,
+    "best": 14,
+    "brilliant": 2,
+    "excellent": 1,
+    "inaccuracy": 4,
+    "good": 1,
+    "mistake": 3,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 2,
+    "best": 12,
+    "great": 2,
+    "inaccuracy": 4,
+    "good": 3,
+    "brilliant": 2
+   },
+   "seconds": 54,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 76.9,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 93.7,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2491,
+    "b": 2518
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 10,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-10.json",
+   "runShard": 10,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/169840240288",
+   "plies": 256,
+   "band": "wittyalien",
+   "truth": {
+    "w": 56.88,
+    "b": 74.65
+   },
+   "ours": {
+    "w": 71.1,
+    "b": 74.1
+   },
+   "counts": {
+    "book": 4,
+    "best": 13,
+    "excellent": 2,
+    "good": 3,
+    "brilliant": 1,
+    "inaccuracy": 3,
+    "mistake": 5,
+    "blunder": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "great": 2,
+    "excellent": 3,
+    "good": 3,
+    "best": 13,
+    "tricky": 1,
+    "mistake": 2,
+    "brilliant": 2,
+    "miss": 3,
+    "inaccuracy": 1
+   },
+   "seconds": 61,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 66.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 71.2,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2420,
+    "b": 2543
+   },
+   "acpl": 0.1,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 10,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-10.json",
+   "runShard": 10,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/172608192614",
+   "plies": 346,
+   "band": "wittyalien",
+   "truth": {
+    "w": 57.46,
+    "b": 69.23
+   },
+   "ours": {
+    "w": 76.7,
+    "b": 78.9
+   },
+   "counts": {
+    "book": 2,
+    "best": 22,
+    "good": 4,
+    "inaccuracy": 2,
+    "blunder": 2,
+    "great": 7,
+    "mistake": 3,
+    "brilliant": 1,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "mistake": 1,
+    "book": 3,
+    "tricky": 1,
+    "excellent": 3,
+    "great": 6,
+    "inaccuracy": 2,
+    "best": 21,
+    "miss": 3,
+    "brilliant": 3,
+    "good": 1,
+    "blunder": 1
+   },
+   "seconds": 63,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 74.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 69.6,
+     "middlegame": 79.8,
+     "endgame": null
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 2571,
+    "b": 2711
+   },
+   "acpl": 0.1,
+   "depthReached": 13,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 10,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-10.json",
+   "runShard": 10,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/174512275552",
+   "plies": 108,
+   "band": "wittyalien",
+   "truth": {
+    "w": 58.35,
+    "b": 78.27
+   },
+   "ours": {
+    "w": 42.1,
+    "b": 80.7
+   },
+   "counts": {
+    "book": 3,
+    "best": 2,
+    "mistake": 2,
+    "brilliant": 1,
+    "miss": 2,
+    "good": 1,
+    "inaccuracy": 1,
+    "blunder": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 1,
+    "mistake": 2,
+    "inaccuracy": 2,
+    "great": 2,
+    "best": 3,
+    "brilliant": 1
+   },
+   "seconds": 20,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 20.9,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 76.7,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2563,
+    "b": 2717
+   },
+   "acpl": 0.1,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 10,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-10.json",
+   "runShard": 10,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/185321772360",
+   "plies": 126,
+   "band": "wittyalien",
+   "truth": {
+    "w": 85.63,
+    "b": 76.06
+   },
+   "ours": {
+    "w": 80.4,
+    "b": 81.7
+   },
+   "counts": {
+    "book": 3,
+    "best": 9,
+    "inaccuracy": 1,
+    "mistake": 1,
+    "brilliant": 2,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "great": 2,
+    "best": 5,
+    "good": 1,
+    "inaccuracy": 3,
+    "mistake": 1,
+    "blunder": 1
+   },
+   "seconds": 34,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 74.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 77.6,
+     "endgame": null
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2647,
+    "b": 2683
+   },
+   "acpl": 0.1,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 10,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-10.json",
+   "runShard": 10,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/168076927452",
+   "plies": 136,
+   "band": "wittyalien",
+   "truth": {
+    "w": 74.27,
+    "b": 92.16
+   },
+   "ours": {
+    "w": 88.2,
+    "b": 92.1
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 1,
+    "good": 4,
+    "best": 4,
+    "inaccuracy": 1,
+    "great": 3,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 7,
+    "excellent": 3,
+    "good": 2,
+    "brilliant": 3
+   },
+   "seconds": 38,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 87.2,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 91.2,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 2567,
+    "b": 2589
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 10,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-10.json",
+   "runShard": 10,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/170176374448",
+   "plies": 144,
+   "band": "wittyalien",
+   "truth": {
+    "w": 88.49,
+    "b": 72.54
+   },
+   "ours": {
+    "w": 80.5,
+    "b": 78.8
+   },
+   "counts": {
+    "book": 4,
+    "best": 10,
+    "excellent": 2,
+    "miss": 1,
+    "brilliant": 1,
+    "mistake": 1,
+    "great": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 3,
+    "best": 9,
+    "blunder": 2,
+    "good": 1
+   },
+   "seconds": 35,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 75.6,
+     "endgame": null
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 74.5,
+     "endgame": null
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2595,
+    "b": 2595
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 10,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-10.json",
+   "runShard": 10,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/170650736076",
+   "plies": 150,
+   "band": "wittyalien",
+   "truth": {
+    "w": 59.87,
+    "b": 78.92
+   },
+   "ours": {
+    "w": 75.2,
+    "b": 89
+   },
+   "counts": {
+    "book": 4,
+    "best": 7,
+    "brilliant": 5,
+    "inaccuracy": 1,
+    "miss": 1,
+    "blunder": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "mistake": 1,
+    "great": 3,
+    "inaccuracy": 2,
+    "good": 1,
+    "best": 8,
+    "excellent": 1,
+    "brilliant": 1
+   },
+   "seconds": 38,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 68.6,
+     "endgame": null
+    },
+    "b": {
+     "opening": 74.7,
+     "middlegame": 93.8,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 2564,
+    "b": 2581
+   },
+   "acpl": 0.1,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 10,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-10.json",
+   "runShard": 10,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/166276853276",
+   "plies": 156,
+   "band": "wittyalien",
+   "truth": {
+    "w": 66.31,
+    "b": 80.65
+   },
+   "ours": {
+    "w": 69.7,
+    "b": 82.5
+   },
+   "counts": {
+    "book": 4,
+    "best": 6,
+    "brilliant": 2,
+    "tricky": 1,
+    "excellent": 1,
+    "miss": 1,
+    "mistake": 1,
+    "blunder": 2,
+    "good": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 10,
+    "great": 2,
+    "mistake": 1,
+    "inaccuracy": 2,
+    "miss": 1
+   },
+   "seconds": 28,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 61.2,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 79.4,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 2429,
+    "b": 2585
+   },
+   "acpl": 0.1,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 10,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-10.json",
+   "runShard": 10,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/146992815058",
+   "plies": 162,
+   "band": "wittyalien",
+   "truth": {
+    "w": 32,
+    "b": 53.31
+   },
+   "ours": {
+    "w": 50.5,
+    "b": 68.5
+   },
+   "counts": {
+    "book": 4,
+    "good": 3,
+    "excellent": 1,
+    "best": 3,
+    "mistake": 4,
+    "miss": 1,
+    "blunder": 3,
+    "inaccuracy": 2
+   },
+   "opponentCounts": {
+    "excellent": 1,
+    "best": 5,
+    "book": 2,
+    "inaccuracy": 4,
+    "good": 2,
+    "miss": 3,
+    "great": 2,
+    "mistake": 1,
+    "brilliant": 1
+   },
+   "seconds": 43,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 36.2,
+     "endgame": null
+    },
+    "b": {
+     "opening": 89.6,
+     "middlegame": 63.6,
+     "endgame": null
+    }
+   },
+   "opening": "g3 h5 Bg2",
+   "ratings": {
+    "w": 2424,
+    "b": 2423
+   },
+   "acpl": 0.1,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 10,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-10.json",
+   "runShard": 10,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/156937049085",
+   "plies": 170,
+   "band": "wittyalien",
+   "truth": {
+    "w": 90.38,
+    "b": 71.26
+   },
+   "ours": {
+    "w": 90.2,
+    "b": 87
+   },
+   "counts": {
+    "book": 4,
+    "best": 12,
+    "blunder": 1,
+    "good": 2,
+    "great": 2,
+    "brilliant": 2
+   },
+   "opponentCounts": {
+    "book": 2,
+    "inaccuracy": 5,
+    "excellent": 2,
+    "best": 12,
+    "blunder": 1
+   },
+   "seconds": 39,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 89.2,
+     "endgame": null
+    },
+    "b": {
+     "opening": 94.4,
+     "middlegame": 85.8,
+     "endgame": null
+    }
+   },
+   "opening": "Alekhine",
+   "ratings": {
+    "w": 2725,
+    "b": 2602
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 10,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-10.json",
+   "runShard": 10,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/165409213403",
+   "plies": 172,
+   "band": "wittyalien",
+   "truth": {
+    "w": 85.43,
+    "b": 65.97
+   },
+   "ours": {
+    "w": 95.1,
+    "b": 84.3
+   },
+   "counts": {
+    "book": 2,
+    "best": 12,
+    "good": 5,
+    "inaccuracy": 1,
+    "excellent": 1,
+    "brilliant": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 9,
+    "inaccuracy": 3,
+    "good": 3,
+    "excellent": 1,
+    "mistake": 1,
+    "blunder": 1
+   },
+   "seconds": 43,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 95.1,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 81.2,
+     "endgame": null
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 2558,
+    "b": 2729
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 10,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-10.json",
+   "runShard": 10,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/145862710402",
+   "plies": 244,
+   "band": "wittyalien",
+   "truth": {
+    "w": 78.23,
+    "b": 90.17
+   },
+   "ours": {
+    "w": 82.5,
+    "b": 90.8
+   },
+   "counts": {
+    "book": 3,
+    "best": 18,
+    "mistake": 1,
+    "excellent": 3,
+    "good": 3,
+    "blunder": 2,
+    "great": 1,
+    "inaccuracy": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 18,
+    "good": 2,
+    "great": 1,
+    "excellent": 2,
+    "inaccuracy": 2,
+    "mistake": 1,
+    "brilliant": 2
+   },
+   "seconds": 44,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 79.6,
+     "endgame": 95.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 89.8,
+     "endgame": 95.1
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2459,
+    "b": 2560
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 11,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-11.json",
+   "runShard": 11,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/146139577148",
+   "plies": 154,
+   "band": "wittyalien",
+   "truth": {
+    "w": 62.52,
+    "b": 87.42
+   },
+   "ours": {
+    "w": 81.3,
+    "b": 88.4
+   },
+   "counts": {
+    "book": 3,
+    "inaccuracy": 4,
+    "great": 1,
+    "best": 6,
+    "mistake": 3,
+    "good": 4
+   },
+   "opponentCounts": {
+    "book": 4,
+    "great": 2,
+    "best": 8,
+    "brilliant": 5,
+    "miss": 1,
+    "good": 1
+   },
+   "seconds": 41,
+   "phases": {
+    "w": {
+     "opening": 94.6,
+     "middlegame": 78.2,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 86.9,
+     "endgame": null
+    }
+   },
+   "opening": "d3 e5 Nf3",
+   "ratings": {
+    "w": 2481,
+    "b": 2506
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 11,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-11.json",
+   "runShard": 11,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/159099448541",
+   "plies": 186,
+   "band": "wittyalien",
+   "truth": {
+    "w": 94.62,
+    "b": 73.79
+   },
+   "ours": {
+    "w": 94.3,
+    "b": 89.4
+   },
+   "counts": {
+    "book": 4,
+    "best": 16,
+    "good": 1,
+    "inaccuracy": 2,
+    "excellent": 1,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 6,
+    "best": 6,
+    "excellent": 3,
+    "inaccuracy": 3,
+    "mistake": 1,
+    "tricky": 1
+   },
+   "seconds": 44,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 94.1,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 87.5,
+     "endgame": null
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2545,
+    "b": 2215
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 11,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-11.json",
+   "runShard": 11,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/170513409736",
+   "plies": 228,
+   "band": "wittyalien",
+   "truth": {
+    "w": 68.22,
+    "b": 70.77
+   },
+   "ours": {
+    "w": 79.3,
+    "b": 70.6
+   },
+   "counts": {
+    "book": 4,
+    "good": 4,
+    "mistake": 1,
+    "best": 7,
+    "inaccuracy": 5,
+    "great": 5,
+    "brilliant": 1,
+    "miss": 1,
+    "blunder": 2,
+    "tricky": 1,
+    "excellent": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 10,
+    "good": 3,
+    "excellent": 3,
+    "brilliant": 2,
+    "inaccuracy": 2,
+    "miss": 4,
+    "blunder": 1,
+    "great": 2
+   },
+   "seconds": 52,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 76.1,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 65.8,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2410,
+    "b": 2505
+   },
+   "acpl": 0.1,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 11,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-11.json",
+   "runShard": 11,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/174103381304",
+   "plies": 258,
+   "band": "wittyalien",
+   "truth": {
+    "w": 72.67,
+    "b": 74.11
+   },
+   "ours": {
+    "w": 78.2,
+    "b": 75.8
+   },
+   "counts": {
+    "book": 2,
+    "best": 14,
+    "brilliant": 4,
+    "mistake": 3,
+    "good": 5,
+    "inaccuracy": 3,
+    "miss": 1,
+    "excellent": 1,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 11,
+    "inaccuracy": 2,
+    "good": 5,
+    "great": 3,
+    "mistake": 2,
+    "brilliant": 3,
+    "excellent": 1,
+    "miss": 3
+   },
+   "seconds": 58,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 76.6,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 73.8,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 3135,
+    "b": 2885
+   },
+   "acpl": 0.1,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 11,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-11.json",
+   "runShard": 11,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/184163432904",
+   "plies": 346,
+   "band": "wittyalien",
+   "truth": {
+    "w": 28.88,
+    "b": 33.85
+   },
+   "ours": {
+    "w": 53.2,
+    "b": 46.9
+   },
+   "counts": {
+    "book": 3,
+    "best": 10,
+    "inaccuracy": 10,
+    "excellent": 2,
+    "great": 2,
+    "miss": 10,
+    "brilliant": 3,
+    "good": 2,
+    "blunder": 3
+   },
+   "opponentCounts": {
+    "book": 1,
+    "best": 12,
+    "inaccuracy": 6,
+    "excellent": 5,
+    "great": 3,
+    "good": 2,
+    "blunder": 2,
+    "mistake": 2,
+    "miss": 11,
+    "brilliant": 1
+   },
+   "seconds": 87,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 49.1,
+     "endgame": null
+    },
+    "b": {
+     "opening": 94.4,
+     "middlegame": 43.5,
+     "endgame": null
+    }
+   },
+   "opening": "Scandinavian",
+   "ratings": {
+    "w": 2731,
+    "b": 2684
+   },
+   "acpl": 0.2,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 11,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-11.json",
+   "runShard": 11,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/169499537290",
+   "plies": 110,
+   "band": "wittyalien",
+   "truth": {
+    "w": 38.81,
+    "b": 76.88
+   },
+   "ours": {
+    "w": 53.4,
+    "b": 84.6
+   },
+   "counts": {
+    "book": 3,
+    "best": 3,
+    "inaccuracy": 1,
+    "mistake": 5,
+    "blunder": 1,
+    "good": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 5,
+    "good": 2,
+    "brilliant": 1,
+    "inaccuracy": 1,
+    "miss": 1,
+    "excellent": 1
+   },
+   "seconds": 30,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 32.6,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 79.3,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2575,
+    "b": 2545
+   },
+   "acpl": 0.1,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 11,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-11.json",
+   "runShard": 11,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/168506046802",
+   "plies": 128,
+   "band": "wittyalien",
+   "truth": {
+    "w": 74.32,
+    "b": 63.51
+   },
+   "ours": {
+    "w": 73.3,
+    "b": 69.2
+   },
+   "counts": {
+    "book": 2,
+    "best": 6,
+    "mistake": 1,
+    "inaccuracy": 2,
+    "good": 1,
+    "brilliant": 4,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 3,
+    "mistake": 2,
+    "blunder": 2,
+    "best": 4,
+    "inaccuracy": 2
+   },
+   "seconds": 27,
+   "phases": {
+    "w": {
+     "opening": 74.7,
+     "middlegame": 72.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 57.9,
+     "endgame": null
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2557,
+    "b": 2504
+   },
+   "acpl": 0.1,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 11,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-11.json",
+   "runShard": 11,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/171829248144",
+   "plies": 136,
+   "band": "wittyalien",
+   "truth": {
+    "w": 87.95,
+    "b": 71.57
+   },
+   "ours": {
+    "w": 88.4,
+    "b": 80.4
+   },
+   "counts": {
+    "book": 2,
+    "best": 10,
+    "good": 1,
+    "mistake": 1,
+    "inaccuracy": 1,
+    "excellent": 1,
+    "great": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 8,
+    "inaccuracy": 1,
+    "brilliant": 2,
+    "miss": 1,
+    "mistake": 1
+   },
+   "seconds": 31,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 85.4,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 74.3,
+     "endgame": null
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 2609,
+    "b": 2576
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 11,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-11.json",
+   "runShard": 11,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/186537419966",
+   "plies": 146,
+   "band": "wittyalien",
+   "truth": {
+    "w": 44.72,
+    "b": 61.59
+   },
+   "ours": {
+    "w": 55.8,
+    "b": 65.3
+   },
+   "counts": {
+    "book": 3,
+    "best": 4,
+    "inaccuracy": 5,
+    "blunder": 3,
+    "mistake": 3,
+    "great": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 5,
+    "good": 3,
+    "miss": 4,
+    "brilliant": 2,
+    "great": 1
+   },
+   "seconds": 40,
+   "phases": {
+    "w": {
+     "opening": 91.8,
+     "middlegame": 43,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 54.7,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 1077,
+    "b": 2553
+   },
+   "acpl": 0.1,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 11,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-11.json",
+   "runShard": 11,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/171607484780",
+   "plies": 150,
+   "band": "wittyalien",
+   "truth": {
+    "w": 75.34,
+    "b": 88.01
+   },
+   "ours": {
+    "w": 80.4,
+    "b": 95.1
+   },
+   "counts": {
+    "book": 3,
+    "best": 4,
+    "great": 2,
+    "excellent": 3,
+    "inaccuracy": 4,
+    "good": 1,
+    "mistake": 1,
+    "blunder": 1,
+    "tricky": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "great": 1,
+    "best": 5,
+    "good": 6,
+    "inaccuracy": 1,
+    "brilliant": 3
+   },
+   "seconds": 31,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 75.4,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 95.1,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2696,
+    "b": 2556
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 11,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-11.json",
+   "runShard": 11,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/167853815012",
+   "plies": 156,
+   "band": "wittyalien",
+   "truth": {
+    "w": 76.91,
+    "b": 96.35
+   },
+   "ours": {
+    "w": 83.6,
+    "b": 95.1
+   },
+   "counts": {
+    "book": 4,
+    "good": 3,
+    "best": 10,
+    "excellent": 1,
+    "mistake": 1,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "good": 3,
+    "book": 3,
+    "best": 10,
+    "brilliant": 4
+   },
+   "seconds": 32,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 79.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 95.1,
+     "endgame": null
+    }
+   },
+   "opening": "e3 f5 b3",
+   "ratings": {
+    "w": 2433,
+    "b": 2580
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 11,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-11.json",
+   "runShard": 11,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/167854474840",
+   "plies": 162,
+   "band": "wittyalien",
+   "truth": {
+    "w": 80.77,
+    "b": 64.77
+   },
+   "ours": {
+    "w": 75.1,
+    "b": 67.9
+   },
+   "counts": {
+    "book": 4,
+    "best": 6,
+    "good": 2,
+    "mistake": 3,
+    "blunder": 1,
+    "brilliant": 4,
+    "inaccuracy": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 2,
+    "best": 5,
+    "tricky": 1,
+    "mistake": 4,
+    "brilliant": 1,
+    "inaccuracy": 1,
+    "miss": 1,
+    "great": 1
+   },
+   "seconds": 40,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 68.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 58.4,
+     "endgame": null
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2584,
+    "b": 2523
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 11,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-11.json",
+   "runShard": 11,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/146139485242",
+   "plies": 170,
+   "band": "wittyalien",
+   "truth": {
+    "w": 76.13,
+    "b": 58.04
+   },
+   "ours": {
+    "w": 81.3,
+    "b": 65.1
+   },
+   "counts": {
+    "book": 4,
+    "best": 7,
+    "inaccuracy": 3,
+    "good": 3,
+    "great": 2,
+    "mistake": 2,
+    "blunder": 1,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 5,
+    "great": 2,
+    "brilliant": 4,
+    "good": 1,
+    "excellent": 1,
+    "inaccuracy": 1,
+    "miss": 3,
+    "mistake": 2
+   },
+   "seconds": 41,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 77.5,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 56.3,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 2498,
+    "b": 2373
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 11,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-11.json",
+   "runShard": 11,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/165714124622",
+   "plies": 172,
+   "band": "wittyalien",
+   "truth": {
+    "w": 84.54,
+    "b": 68.49
+   },
+   "ours": {
+    "w": 87.3,
+    "b": 79.1
+   },
+   "counts": {
+    "book": 1,
+    "excellent": 4,
+    "tricky": 1,
+    "inaccuracy": 1,
+    "best": 10,
+    "mistake": 1,
+    "great": 1,
+    "brilliant": 2,
+    "good": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 4,
+    "best": 8,
+    "brilliant": 1,
+    "mistake": 2,
+    "blunder": 1,
+    "excellent": 2,
+    "inaccuracy": 1
+   },
+   "seconds": 49,
+   "phases": {
+    "w": {
+     "opening": 90.3,
+     "middlegame": 86.4,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 74.1,
+     "endgame": null
+    }
+   },
+   "opening": "Modern",
+   "ratings": {
+    "w": 2545,
+    "b": 2557
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 11,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-11.json",
+   "runShard": 11,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/159782849127",
+   "plies": 308,
+   "band": "wittyalien",
+   "truth": {
+    "w": 72.5,
+    "b": 81.65
+   },
+   "ours": {
+    "w": 77.4,
+    "b": 79.4
+   },
+   "counts": {
+    "book": 4,
+    "best": 18,
+    "excellent": 3,
+    "inaccuracy": 3,
+    "brilliant": 4,
+    "great": 2,
+    "miss": 2,
+    "mistake": 1,
+    "good": 1,
+    "blunder": 2
+   },
+   "opponentCounts": {
+    "book": 2,
+    "best": 20,
+    "great": 3,
+    "inaccuracy": 2,
+    "excellent": 4,
+    "mistake": 4,
+    "good": 3,
+    "brilliant": 1,
+    "miss": 1
+   },
+   "seconds": 75,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 74.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 77.7,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 2489,
+    "b": 2696
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 12,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-12.json",
+   "runShard": 12,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/165713958756",
+   "plies": 156,
+   "band": "wittyalien",
+   "truth": {
+    "w": 52.9,
+    "b": 72.62
+   },
+   "ours": {
+    "w": 67.1,
+    "b": 84.6
+   },
+   "counts": {
+    "book": 3,
+    "best": 6,
+    "excellent": 4,
+    "inaccuracy": 2,
+    "miss": 1,
+    "mistake": 2,
+    "blunder": 1,
+    "good": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 7,
+    "good": 3,
+    "inaccuracy": 1,
+    "great": 2,
+    "mistake": 2,
+    "excellent": 1
+   },
+   "seconds": 37,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 59.2,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 81.1,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2486,
+    "b": 2527
+   },
+   "acpl": 0.1,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 12,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-12.json",
+   "runShard": 12,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/171609691120",
+   "plies": 186,
+   "band": "wittyalien",
+   "truth": {
+    "w": 87.09,
+    "b": 67.14
+   },
+   "ours": {
+    "w": 88.1,
+    "b": 80.9
+   },
+   "counts": {
+    "book": 4,
+    "best": 9,
+    "inaccuracy": 2,
+    "great": 1,
+    "good": 3,
+    "brilliant": 3,
+    "miss": 1,
+    "excellent": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 5,
+    "great": 2,
+    "inaccuracy": 5,
+    "good": 3,
+    "excellent": 2,
+    "mistake": 3
+   },
+   "seconds": 48,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 86.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 77.1,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 2573,
+    "b": 2574
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 12,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-12.json",
+   "runShard": 12,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/172562820536",
+   "plies": 228,
+   "band": "wittyalien",
+   "truth": {
+    "w": 91.11,
+    "b": 77.55
+   },
+   "ours": {
+    "w": 93.9,
+    "b": 87.2
+   },
+   "counts": {
+    "book": 5,
+    "best": 15,
+    "inaccuracy": 2,
+    "brilliant": 3,
+    "excellent": 2,
+    "tricky": 2,
+    "good": 2
+   },
+   "opponentCounts": {
+    "book": 2,
+    "good": 6,
+    "best": 15,
+    "mistake": 2,
+    "excellent": 3,
+    "inaccuracy": 1,
+    "tricky": 1
+   },
+   "seconds": 58,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 93.7,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 85.8,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 2635,
+    "b": 2496
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 12,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-12.json",
+   "runShard": 12,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/184263229188",
+   "plies": 262,
+   "band": "wittyalien",
+   "truth": {
+    "w": 68.84,
+    "b": 65.39
+   },
+   "ours": {
+    "w": 78.4,
+    "b": 79.8
+   },
+   "counts": {
+    "book": 2,
+    "best": 19,
+    "excellent": 1,
+    "inaccuracy": 2,
+    "brilliant": 2,
+    "good": 4,
+    "tricky": 1,
+    "miss": 4
+   },
+   "opponentCounts": {
+    "book": 2,
+    "best": 15,
+    "excellent": 4,
+    "inaccuracy": 4,
+    "good": 6,
+    "blunder": 3,
+    "mistake": 1
+   },
+   "seconds": 57,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 77.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 78.8,
+     "endgame": null
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 2643,
+    "b": 2600
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 12,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-12.json",
+   "runShard": 12,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/186330677814",
+   "plies": 352,
+   "band": "wittyalien",
+   "truth": {
+    "w": 79.43,
+    "b": 76.32
+   },
+   "ours": {
+    "w": 83.2,
+    "b": 76
+   },
+   "counts": {
+    "book": 4,
+    "best": 24,
+    "excellent": 2,
+    "inaccuracy": 2,
+    "good": 5,
+    "mistake": 1,
+    "brilliant": 6,
+    "miss": 3
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 23,
+    "great": 6,
+    "excellent": 5,
+    "mistake": 4,
+    "blunder": 2,
+    "good": 3,
+    "miss": 1
+   },
+   "seconds": 75,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 77.8,
+     "endgame": 95.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 68.4,
+     "endgame": 93.3
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 2832,
+    "b": 2743
+   },
+   "acpl": 0.1,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 12,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-12.json",
+   "runShard": 12,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/145582434680",
+   "plies": 112,
+   "band": "wittyalien",
+   "truth": {
+    "w": 77.83,
+    "b": 65.28
+   },
+   "ours": {
+    "w": 77.4,
+    "b": 64
+   },
+   "counts": {
+    "book": 4,
+    "best": 5,
+    "blunder": 1,
+    "great": 1,
+    "good": 1,
+    "brilliant": 2,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 2,
+    "inaccuracy": 1,
+    "excellent": 2,
+    "best": 5,
+    "good": 1,
+    "miss": 1,
+    "blunder": 2
+   },
+   "seconds": 33,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 71,
+     "endgame": null
+    },
+    "b": {
+     "opening": 94.4,
+     "middlegame": 55.6,
+     "endgame": null
+    }
+   },
+   "opening": "Alekhine",
+   "ratings": {
+    "w": 2607,
+    "b": 2611
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 12,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-12.json",
+   "runShard": 12,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/178963072275",
+   "plies": 128,
+   "band": "wittyalien",
+   "truth": {
+    "w": 85.28,
+    "b": 67.97
+   },
+   "ours": {
+    "w": 79.5,
+    "b": 71.2
+   },
+   "counts": {
+    "book": 4,
+    "best": 7,
+    "excellent": 2,
+    "good": 1,
+    "blunder": 1,
+    "mistake": 1,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 6,
+    "good": 2,
+    "excellent": 1,
+    "miss": 1,
+    "mistake": 1,
+    "great": 1,
+    "blunder": 1
+   },
+   "seconds": 35,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 73,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 60.3,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 2608,
+    "b": 2426
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 12,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-12.json",
+   "runShard": 12,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/172428943816",
+   "plies": 136,
+   "band": "wittyalien",
+   "truth": {
+    "w": 83.64,
+    "b": 61.28
+   },
+   "ours": {
+    "w": 89.1,
+    "b": 69.5
+   },
+   "counts": {
+    "book": 3,
+    "best": 8,
+    "good": 3,
+    "excellent": 1,
+    "inaccuracy": 1,
+    "mistake": 1,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 6,
+    "excellent": 1,
+    "inaccuracy": 3,
+    "mistake": 4
+   },
+   "seconds": 38,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 86.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 61.6,
+     "endgame": null
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 2662,
+    "b": 2589
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 12,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-12.json",
+   "runShard": 12,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/148168375172",
+   "plies": 146,
+   "band": "wittyalien",
+   "truth": {
+    "w": 72.08,
+    "b": 53.58
+   },
+   "ours": {
+    "w": 72.4,
+    "b": 68.8
+   },
+   "counts": {
+    "book": 3,
+    "best": 7,
+    "excellent": 2,
+    "mistake": 1,
+    "good": 1,
+    "brilliant": 2,
+    "miss": 2,
+    "tricky": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 2,
+    "best": 3,
+    "good": 4,
+    "mistake": 2,
+    "blunder": 2,
+    "great": 1,
+    "tricky": 1
+   },
+   "seconds": 37,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 66.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 89.6,
+     "middlegame": 62.8,
+     "endgame": null
+    }
+   },
+   "opening": "e4 e5",
+   "ratings": {
+    "w": 2548,
+    "b": 2382
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 12,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-12.json",
+   "runShard": 12,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/182159901961",
+   "plies": 150,
+   "band": "wittyalien",
+   "truth": {
+    "w": 77.01,
+    "b": 94.61
+   },
+   "ours": {
+    "w": 77.3,
+    "b": 94.9
+   },
+   "counts": {
+    "book": 4,
+    "best": 5,
+    "good": 3,
+    "inaccuracy": 1,
+    "excellent": 2,
+    "brilliant": 1,
+    "blunder": 1,
+    "great": 1,
+    "mistake": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 12,
+    "great": 1,
+    "inaccuracy": 2,
+    "brilliant": 1
+   },
+   "seconds": 31,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 71.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 94.9,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 2755,
+    "b": 2623
+   },
+   "acpl": 0,
+   "depthReached": 13,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 12,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-12.json",
+   "runShard": 12,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/169215794098",
+   "plies": 156,
+   "band": "wittyalien",
+   "truth": {
+    "w": 72.34,
+    "b": 51.38
+   },
+   "ours": {
+    "w": 69.4,
+    "b": 62.5
+   },
+   "counts": {
+    "book": 2,
+    "best": 10,
+    "mistake": 1,
+    "inaccuracy": 2,
+    "blunder": 1,
+    "miss": 2,
+    "brilliant": 1,
+    "good": 1,
+    "excellent": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 3,
+    "mistake": 2,
+    "best": 3,
+    "miss": 1,
+    "excellent": 3,
+    "blunder": 2,
+    "inaccuracy": 2
+   },
+   "seconds": 42,
+   "phases": {
+    "w": {
+     "opening": 74.7,
+     "middlegame": 67.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 51.2,
+     "endgame": null
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2596,
+    "b": 2534
+   },
+   "acpl": 0.1,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 12,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-12.json",
+   "runShard": 12,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/170836782816",
+   "plies": 162,
+   "band": "wittyalien",
+   "truth": {
+    "w": 75.3,
+    "b": 52.15
+   },
+   "ours": {
+    "w": 74.4,
+    "b": 75.9
+   },
+   "counts": {
+    "book": 4,
+    "best": 11,
+    "good": 1,
+    "excellent": 1,
+    "miss": 3,
+    "great": 1,
+    "inaccuracy": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "mistake": 1,
+    "excellent": 2,
+    "best": 4,
+    "inaccuracy": 2,
+    "good": 3,
+    "great": 1,
+    "tricky": 1,
+    "miss": 1,
+    "brilliant": 1,
+    "blunder": 1
+   },
+   "seconds": 41,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 68.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 74.7,
+     "middlegame": 76.3,
+     "endgame": null
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2591,
+    "b": 2470
+   },
+   "acpl": 0.1,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 12,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-12.json",
+   "runShard": 12,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/146702274504",
+   "plies": 170,
+   "band": "wittyalien",
+   "truth": {
+    "w": 66.65,
+    "b": 81.83
+   },
+   "ours": {
+    "w": 77.3,
+    "b": 88.4
+   },
+   "counts": {
+    "book": 4,
+    "best": 10,
+    "mistake": 1,
+    "brilliant": 2,
+    "inaccuracy": 2,
+    "miss": 2,
+    "good": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "good": 4,
+    "best": 9,
+    "excellent": 1,
+    "inaccuracy": 2,
+    "miss": 1
+   },
+   "seconds": 41,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 72,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 86.4,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 2607,
+    "b": 2625
+   },
+   "acpl": 0.1,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 12,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-12.json",
+   "runShard": 12,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/169835796928",
+   "plies": 172,
+   "band": "wittyalien",
+   "truth": {
+    "w": 82.43,
+    "b": 61.68
+   },
+   "ours": {
+    "w": 94.6,
+    "b": 78.4
+   },
+   "counts": {
+    "book": 5,
+    "best": 13,
+    "great": 1,
+    "excellent": 1,
+    "good": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "great": 1,
+    "inaccuracy": 2,
+    "excellent": 4,
+    "miss": 1,
+    "blunder": 1,
+    "best": 6,
+    "good": 2
+   },
+   "seconds": 40,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 94.5,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 73.2,
+     "endgame": null
+    }
+   },
+   "opening": "Scandinavian",
+   "ratings": {
+    "w": 2535,
+    "b": 2519
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 12,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-12.json",
+   "runShard": 12,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/167527400520",
+   "plies": 314,
+   "band": "wittyalien",
+   "truth": {
+    "w": 57.75,
+    "b": 59.81
+   },
+   "ours": {
+    "w": 65.7,
+    "b": 74.9
+   },
+   "counts": {
+    "book": 4,
+    "inaccuracy": 2,
+    "blunder": 1,
+    "great": 2,
+    "good": 4,
+    "brilliant": 2,
+    "excellent": 1,
+    "miss": 6,
+    "best": 17,
+    "mistake": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "inaccuracy": 7,
+    "tricky": 2,
+    "good": 3,
+    "miss": 2,
+    "excellent": 2,
+    "mistake": 1,
+    "best": 14,
+    "blunder": 3,
+    "brilliant": 2,
+    "great": 1
+   },
+   "seconds": 67,
+   "phases": {
+    "w": {
+     "opening": 94.7,
+     "middlegame": 61.6,
+     "endgame": null
+    },
+    "b": {
+     "opening": 94.7,
+     "middlegame": 72,
+     "endgame": null
+    }
+   },
+   "opening": "English",
+   "ratings": {
+    "w": 2627,
+    "b": 2624
+   },
+   "acpl": 0.1,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-13.json",
+   "runShard": 13,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/180174471351",
+   "plies": 156,
+   "band": "wittyalien",
+   "truth": {
+    "w": 90.88,
+    "b": 72.6
+   },
+   "ours": {
+    "w": 88.1,
+    "b": 86.1
+   },
+   "counts": {
+    "book": 4,
+    "best": 11,
+    "brilliant": 4,
+    "inaccuracy": 1,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 7,
+    "great": 1,
+    "excellent": 2,
+    "inaccuracy": 6,
+    "blunder": 1
+   },
+   "seconds": 32,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 85.9,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 83,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 2649,
+    "b": 2786
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-13.json",
+   "runShard": 13,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/170177683252",
+   "plies": 190,
+   "band": "wittyalien",
+   "truth": {
+    "w": 59.74,
+    "b": 71.7
+   },
+   "ours": {
+    "w": 84.5,
+    "b": 88
+   },
+   "counts": {
+    "book": 4,
+    "mistake": 1,
+    "great": 3,
+    "inaccuracy": 3,
+    "good": 2,
+    "best": 9,
+    "brilliant": 1,
+    "miss": 1,
+    "excellent": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 5,
+    "best": 11,
+    "inaccuracy": 2,
+    "mistake": 2,
+    "great": 1
+   },
+   "seconds": 44,
+   "phases": {
+    "w": {
+     "opening": 74.7,
+     "middlegame": 87,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 85.9,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2530,
+    "b": 2592
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-13.json",
+   "runShard": 13,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/185213750700",
+   "plies": 228,
+   "band": "wittyalien",
+   "truth": {
+    "w": 70.47,
+    "b": 56.49
+   },
+   "ours": {
+    "w": 72.6,
+    "b": 70.6
+   },
+   "counts": {
+    "book": 4,
+    "best": 8,
+    "tricky": 2,
+    "great": 1,
+    "inaccuracy": 3,
+    "good": 3,
+    "brilliant": 4,
+    "miss": 4,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "good": 5,
+    "inaccuracy": 2,
+    "best": 9,
+    "mistake": 5,
+    "blunder": 2,
+    "great": 1,
+    "tricky": 1
+   },
+   "seconds": 51,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 68.1,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 65.7,
+     "endgame": null
+    }
+   },
+   "opening": "Scandinavian",
+   "ratings": {
+    "w": 2562,
+    "b": 2510
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-13.json",
+   "runShard": 13,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/167990167774",
+   "plies": 266,
+   "band": "wittyalien",
+   "truth": {
+    "w": 76.72,
+    "b": 68.9
+   },
+   "ours": {
+    "w": 71.4,
+    "b": 72.5
+   },
+   "counts": {
+    "book": 4,
+    "best": 9,
+    "great": 4,
+    "mistake": 5,
+    "excellent": 2,
+    "good": 3,
+    "brilliant": 6,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 6,
+    "best": 13,
+    "tricky": 1,
+    "mistake": 4,
+    "brilliant": 1,
+    "great": 2,
+    "blunder": 2,
+    "excellent": 1,
+    "miss": 1
+   },
+   "seconds": 52,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 67.5,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 68.6,
+     "endgame": null
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2544,
+    "b": 2550
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-13.json",
+   "runShard": 13,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/166404096136",
+   "plies": 364,
+   "band": "wittyalien",
+   "truth": {
+    "w": 87.31,
+    "b": 76.94
+   },
+   "ours": {
+    "w": 92.8,
+    "b": 87.1
+   },
+   "counts": {
+    "book": 3,
+    "best": 32,
+    "inaccuracy": 2,
+    "brilliant": 3,
+    "tricky": 1,
+    "excellent": 5,
+    "good": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 3,
+    "inaccuracy": 1,
+    "best": 30,
+    "blunder": 2,
+    "great": 1,
+    "excellent": 6
+   },
+   "seconds": 73,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 92,
+     "endgame": 95.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 84.5,
+     "endgame": 95.1
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2535,
+    "b": 2496
+   },
+   "acpl": 0,
+   "depthReached": 13,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-13.json",
+   "runShard": 13,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/148471634506",
+   "plies": 112,
+   "band": "wittyalien",
+   "truth": {
+    "w": 87.5,
+    "b": 69.05
+   },
+   "ours": {
+    "w": 82.2,
+    "b": 71.5
+   },
+   "counts": {
+    "book": 2,
+    "best": 8,
+    "good": 2,
+    "inaccuracy": 1,
+    "mistake": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 7,
+    "mistake": 2,
+    "inaccuracy": 1,
+    "blunder": 1
+   },
+   "seconds": 22,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 77.5,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 62,
+     "endgame": null
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 2559,
+    "b": 2547
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-13.json",
+   "runShard": 13,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/185539355240",
+   "plies": 128,
+   "band": "wittyalien",
+   "truth": {
+    "w": 64.41,
+    "b": 84.31
+   },
+   "ours": {
+    "w": 88,
+    "b": 94
+   },
+   "counts": {
+    "book": 3,
+    "great": 4,
+    "best": 7,
+    "blunder": 1,
+    "inaccuracy": 1,
+    "good": 1
+   },
+   "opponentCounts": {
+    "book": 2,
+    "great": 5,
+    "inaccuracy": 1,
+    "brilliant": 1,
+    "best": 6,
+    "good": 1,
+    "excellent": 1
+   },
+   "seconds": 35,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 86.5,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 93.9,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 2476,
+    "b": 2623
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-13.json",
+   "runShard": 13,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/173403884608",
+   "plies": 136,
+   "band": "wittyalien",
+   "truth": {
+    "w": 87.56,
+    "b": 74.91
+   },
+   "ours": {
+    "w": 88.7,
+    "b": 87.1
+   },
+   "counts": {
+    "book": 2,
+    "best": 12,
+    "good": 1,
+    "blunder": 1,
+    "inaccuracy": 1,
+    "great": 1,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 8,
+    "brilliant": 2,
+    "inaccuracy": 2,
+    "miss": 1,
+    "good": 1
+   },
+   "seconds": 36,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 86,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 84,
+     "endgame": null
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 2781,
+    "b": 2971
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-13.json",
+   "runShard": 13,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/148168569814",
+   "plies": 146,
+   "band": "wittyalien",
+   "truth": {
+    "w": 63.32,
+    "b": 66.25
+   },
+   "ours": {
+    "w": 67.8,
+    "b": 66
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 2,
+    "good": 3,
+    "blunder": 3,
+    "best": 1,
+    "brilliant": 4,
+    "miss": 1,
+    "great": 2
+   },
+   "opponentCounts": {
+    "good": 3,
+    "book": 3,
+    "best": 7,
+    "mistake": 3,
+    "miss": 2,
+    "inaccuracy": 1,
+    "great": 1
+   },
+   "seconds": 40,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 60.1,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 58.4,
+     "endgame": null
+    }
+   },
+   "opening": "e3 f5 b3",
+   "ratings": {
+    "w": 2510,
+    "b": 2553
+   },
+   "acpl": 0.1,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-13.json",
+   "runShard": 13,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/185166667988",
+   "plies": 150,
+   "band": "wittyalien",
+   "truth": {
+    "w": 76.19,
+    "b": 76.42
+   },
+   "ours": {
+    "w": 77.9,
+    "b": 87.1
+   },
+   "counts": {
+    "book": 4,
+    "best": 8,
+    "good": 1,
+    "brilliant": 2,
+    "tricky": 1,
+    "miss": 1,
+    "great": 1,
+    "mistake": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 6,
+    "excellent": 1,
+    "good": 3,
+    "inaccuracy": 1,
+    "great": 1,
+    "brilliant": 2,
+    "miss": 1
+   },
+   "seconds": 36,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 72.2,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 84.2,
+     "endgame": null
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2641,
+    "b": 2605
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-13.json",
+   "runShard": 13,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/170500754148",
+   "plies": 156,
+   "band": "wittyalien",
+   "truth": {
+    "w": 82.49,
+    "b": 56.72
+   },
+   "ours": {
+    "w": 86.1,
+    "b": 78.3
+   },
+   "counts": {
+    "book": 3,
+    "excellent": 2,
+    "best": 12,
+    "miss": 1,
+    "inaccuracy": 2,
+    "good": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "best": 6,
+    "good": 3,
+    "mistake": 2,
+    "inaccuracy": 2,
+    "blunder": 1,
+    "excellent": 1
+   },
+   "seconds": 34,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 84.7,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 72.6,
+     "endgame": null
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2553,
+    "b": 2515
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-13.json",
+   "runShard": 13,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/174103428144",
+   "plies": 162,
+   "band": "wittyalien",
+   "truth": {
+    "w": 76.76,
+    "b": 85.26
+   },
+   "ours": {
+    "w": 75.4,
+    "b": 84
+   },
+   "counts": {
+    "book": 4,
+    "best": 8,
+    "excellent": 3,
+    "good": 1,
+    "mistake": 1,
+    "inaccuracy": 1,
+    "blunder": 2,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 7,
+    "great": 3,
+    "good": 3,
+    "inaccuracy": 2,
+    "mistake": 1,
+    "miss": 1,
+    "brilliant": 1
+   },
+   "seconds": 33,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 69.2,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 80.5,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 2882,
+    "b": 3138
+   },
+   "acpl": 0.1,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-13.json",
+   "runShard": 13,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/166958416995",
+   "plies": 170,
+   "band": "wittyalien",
+   "truth": {
+    "w": 67.65,
+    "b": 83.4
+   },
+   "ours": {
+    "w": 88.7,
+    "b": 86.3
+   },
+   "counts": {
+    "book": 4,
+    "good": 5,
+    "excellent": 2,
+    "great": 1,
+    "best": 6,
+    "inaccuracy": 4,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 12,
+    "great": 2,
+    "mistake": 2,
+    "inaccuracy": 2,
+    "good": 1,
+    "brilliant": 1
+   },
+   "seconds": 46,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 86.6,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 84.5,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 2461,
+    "b": 2494
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-13.json",
+   "runShard": 13,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/170742441400",
+   "plies": 172,
+   "band": "wittyalien",
+   "truth": {
+    "w": 81.73,
+    "b": 66.22
+   },
+   "ours": {
+    "w": 83.6,
+    "b": 77.6
+   },
+   "counts": {
+    "book": 2,
+    "best": 13,
+    "good": 2,
+    "blunder": 1,
+    "inaccuracy": 3,
+    "miss": 1,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 12,
+    "good": 2,
+    "miss": 2,
+    "inaccuracy": 1,
+    "mistake": 1
+   },
+   "seconds": 40,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 80,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 72.5,
+     "endgame": null
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 2656,
+    "b": 2696
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 13,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-13.json",
+   "runShard": 13,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/172915254447",
+   "plies": 388,
+   "band": "wittyalien",
+   "truth": {
+    "w": 86.97,
+    "b": 79.04
+   },
+   "ours": {
+    "w": 91.2,
+    "b": 87.2
+   },
+   "counts": {
+    "book": 2,
+    "excellent": 5,
+    "best": 34,
+    "brilliant": 6,
+    "inaccuracy": 1,
+    "tricky": 1,
+    "good": 2,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 33,
+    "excellent": 5,
+    "inaccuracy": 3,
+    "good": 3,
+    "mistake": 3
+   },
+   "seconds": 90,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 89.5,
+     "endgame": 95.1
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 82.8,
+     "endgame": 93.6
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2452,
+    "b": 2750
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-14.json",
+   "runShard": 14,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/184264452768",
+   "plies": 158,
+   "band": "wittyalien",
+   "truth": {
+    "w": 46.93,
+    "b": 69.85
+   },
+   "ours": {
+    "w": 58.4,
+    "b": 76.8
+   },
+   "counts": {
+    "book": 3,
+    "best": 10,
+    "inaccuracy": 2,
+    "miss": 1,
+    "mistake": 4,
+    "blunder": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 8,
+    "inaccuracy": 4,
+    "excellent": 2,
+    "mistake": 2,
+    "great": 1,
+    "miss": 1
+   },
+   "seconds": 44,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 47.6,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 71.5,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2657,
+    "b": 2690
+   },
+   "acpl": 0.1,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-14.json",
+   "runShard": 14,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/172795199862",
+   "plies": 190,
+   "band": "wittyalien",
+   "truth": {
+    "w": 70.46,
+    "b": 68.99
+   },
+   "ours": {
+    "w": 71.6,
+    "b": 65.8
+   },
+   "counts": {
+    "book": 4,
+    "best": 9,
+    "brilliant": 6,
+    "inaccuracy": 1,
+    "miss": 3,
+    "blunder": 1,
+    "excellent": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 10,
+    "great": 3,
+    "excellent": 4,
+    "blunder": 2,
+    "mistake": 1,
+    "miss": 2
+   },
+   "seconds": 50,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 65.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 58.5,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 2661,
+    "b": 2594
+   },
+   "acpl": 0.1,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-14.json",
+   "runShard": 14,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/166189770152",
+   "plies": 230,
+   "band": "wittyalien",
+   "truth": {
+    "w": 68,
+    "b": 81.08
+   },
+   "ours": {
+    "w": 81.7,
+    "b": 89.5
+   },
+   "counts": {
+    "book": 3,
+    "mistake": 2,
+    "inaccuracy": 6,
+    "best": 13,
+    "great": 1,
+    "excellent": 3,
+    "good": 2,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "brilliant": 9,
+    "excellent": 2,
+    "inaccuracy": 1,
+    "good": 4,
+    "best": 8,
+    "tricky": 1,
+    "miss": 1
+   },
+   "seconds": 59,
+   "phases": {
+    "w": {
+     "opening": 74.3,
+     "middlegame": 83.1,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 88.4,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 2478,
+    "b": 2504
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-14.json",
+   "runShard": 14,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/166581377278",
+   "plies": 268,
+   "band": "wittyalien",
+   "truth": {
+    "w": 77.63,
+    "b": 67.21
+   },
+   "ours": {
+    "w": 79.1,
+    "b": 73.5
+   },
+   "counts": {
+    "book": 3,
+    "best": 16,
+    "inaccuracy": 2,
+    "excellent": 3,
+    "mistake": 2,
+    "good": 1,
+    "great": 3,
+    "tricky": 1,
+    "brilliant": 2,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 13,
+    "excellent": 3,
+    "miss": 1,
+    "good": 3,
+    "inaccuracy": 3,
+    "brilliant": 1,
+    "mistake": 4,
+    "great": 1,
+    "blunder": 1
+   },
+   "seconds": 52,
+   "phases": {
+    "w": {
+     "opening": 94.7,
+     "middlegame": 76.5,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 69.8,
+     "endgame": null
+    }
+   },
+   "opening": "Scandinavian",
+   "ratings": {
+    "w": 2604,
+    "b": 2603
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-14.json",
+   "runShard": 14,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/184403911711",
+   "plies": 398,
+   "band": "wittyalien",
+   "truth": {
+    "w": 85.27,
+    "b": 78.71
+   },
+   "ours": {
+    "w": 89.1,
+    "b": 85.5
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 2,
+    "best": 29,
+    "inaccuracy": 4,
+    "good": 5,
+    "miss": 2,
+    "brilliant": 5,
+    "great": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 4,
+    "best": 30,
+    "good": 5,
+    "mistake": 3,
+    "great": 3,
+    "blunder": 1,
+    "inaccuracy": 1
+   },
+   "seconds": 79,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 88.9,
+     "endgame": null
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 84.9,
+     "endgame": null
+    }
+   },
+   "opening": "Pirc",
+   "ratings": {
+    "w": 2668,
+    "b": 2461
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-14.json",
+   "runShard": 14,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/167430086278",
+   "plies": 112,
+   "band": "wittyalien",
+   "truth": {
+    "w": 64.03,
+    "b": 86.03
+   },
+   "ours": {
+    "w": 87.6,
+    "b": 93.5
+   },
+   "counts": {
+    "book": 3,
+    "best": 4,
+    "good": 4,
+    "blunder": 1,
+    "inaccuracy": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 8,
+    "excellent": 1,
+    "brilliant": 1
+   },
+   "seconds": 21,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 83.4,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 92.7,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 2539,
+    "b": 2567
+   },
+   "acpl": 0,
+   "depthReached": 13,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-14.json",
+   "runShard": 14,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/169544451860",
+   "plies": 130,
+   "band": "wittyalien",
+   "truth": {
+    "w": 94.56,
+    "b": 82.37
+   },
+   "ours": {
+    "w": 95.1,
+    "b": 87.9
+   },
+   "counts": {
+    "book": 3,
+    "excellent": 1,
+    "best": 7,
+    "good": 4,
+    "inaccuracy": 1,
+    "brilliant": 1,
+    "great": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 8,
+    "great": 1,
+    "inaccuracy": 2,
+    "good": 1,
+    "blunder": 1
+   },
+   "seconds": 38,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 95.1,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 85.6,
+     "endgame": null
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2485,
+    "b": 2497
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-14.json",
+   "runShard": 14,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/146138562358",
+   "plies": 138,
+   "band": "wittyalien",
+   "truth": {
+    "w": 61.5,
+    "b": 82.75
+   },
+   "ours": {
+    "w": 56.5,
+    "b": 88.4
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 1,
+    "good": 1,
+    "best": 6,
+    "mistake": 4,
+    "miss": 1,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "excellent": 1,
+    "tricky": 1,
+    "book": 3,
+    "good": 2,
+    "mistake": 1,
+    "inaccuracy": 4,
+    "brilliant": 2,
+    "best": 4
+   },
+   "seconds": 33,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 43.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 87.6,
+     "endgame": null
+    }
+   },
+   "opening": "b3 a5 Bb2",
+   "ratings": {
+    "w": 2518,
+    "b": 2479
+   },
+   "acpl": 0.1,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-14.json",
+   "runShard": 14,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/166611616465",
+   "plies": 146,
+   "band": "wittyalien",
+   "truth": {
+    "w": 66.05,
+    "b": 90.34
+   },
+   "ours": {
+    "w": 89.5,
+    "b": 92.3
+   },
+   "counts": {
+    "book": 5,
+    "good": 4,
+    "inaccuracy": 3,
+    "great": 3,
+    "best": 3,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 3,
+    "great": 1,
+    "best": 9,
+    "brilliant": 1,
+    "good": 2
+   },
+   "seconds": 40,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 87.5,
+     "endgame": null
+    },
+    "b": {
+     "opening": 90.7,
+     "middlegame": 92.8,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 2674,
+    "b": 2534
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-14.json",
+   "runShard": 14,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/186345471608",
+   "plies": 150,
+   "band": "wittyalien",
+   "truth": {
+    "w": 63.06,
+    "b": 49.76
+   },
+   "ours": {
+    "w": 73.9,
+    "b": 63.7
+   },
+   "counts": {
+    "book": 3,
+    "best": 7,
+    "inaccuracy": 2,
+    "good": 3,
+    "great": 1,
+    "brilliant": 1,
+    "miss": 3
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 3,
+    "inaccuracy": 4,
+    "excellent": 1,
+    "mistake": 2,
+    "blunder": 3,
+    "good": 2
+   },
+   "seconds": 39,
+   "phases": {
+    "w": {
+     "opening": 94.7,
+     "middlegame": 67,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 52.5,
+     "endgame": null
+    }
+   },
+   "opening": "Scandinavian",
+   "ratings": {
+    "w": 2635,
+    "b": 2630
+   },
+   "acpl": 0.1,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-14.json",
+   "runShard": 14,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/180264471281",
+   "plies": 156,
+   "band": "wittyalien",
+   "truth": {
+    "w": 86.71,
+    "b": 75
+   },
+   "ours": {
+    "w": 88.3,
+    "b": 69
+   },
+   "counts": {
+    "book": 2,
+    "excellent": 2,
+    "best": 6,
+    "good": 2,
+    "great": 2,
+    "inaccuracy": 4,
+    "mistake": 1,
+    "brilliant": 2
+   },
+   "opponentCounts": {
+    "book": 2,
+    "good": 2,
+    "best": 7,
+    "mistake": 5,
+    "great": 2,
+    "excellent": 1,
+    "inaccuracy": 1
+   },
+   "seconds": 34,
+   "phases": {
+    "w": {
+     "opening": 86.3,
+     "middlegame": 89,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 62.1,
+     "endgame": null
+    }
+   },
+   "opening": "Modern",
+   "ratings": {
+    "w": 2609,
+    "b": 2731
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-14.json",
+   "runShard": 14,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/174469932488",
+   "plies": 162,
+   "band": "wittyalien",
+   "truth": {
+    "w": 51.94,
+    "b": 74.19
+   },
+   "ours": {
+    "w": 68.2,
+    "b": 73.7
+   },
+   "counts": {
+    "book": 3,
+    "best": 6,
+    "inaccuracy": 4,
+    "excellent": 2,
+    "good": 1,
+    "miss": 2,
+    "brilliant": 1,
+    "blunder": 1,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "mistake": 3,
+    "book": 4,
+    "best": 8,
+    "blunder": 1,
+    "inaccuracy": 1,
+    "good": 1,
+    "great": 1,
+    "brilliant": 1,
+    "excellent": 1
+   },
+   "seconds": 39,
+   "phases": {
+    "w": {
+     "opening": 94.7,
+     "middlegame": 59.9,
+     "endgame": null
+    },
+    "b": {
+     "opening": 74.7,
+     "middlegame": 73.4,
+     "endgame": null
+    }
+   },
+   "opening": "Réti",
+   "ratings": {
+    "w": 2718,
+    "b": 2745
+   },
+   "acpl": 0.1,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-14.json",
+   "runShard": 14,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/165578691348",
+   "plies": 170,
+   "band": "wittyalien",
+   "truth": {
+    "w": 88.2,
+    "b": 72.63
+   },
+   "ours": {
+    "w": 83.1,
+    "b": 64.1
+   },
+   "counts": {
+    "book": 2,
+    "best": 10,
+    "good": 2,
+    "inaccuracy": 2,
+    "blunder": 1,
+    "great": 3,
+    "brilliant": 1,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 8,
+    "mistake": 5,
+    "good": 1,
+    "brilliant": 1,
+    "miss": 1,
+    "inaccuracy": 1
+   },
+   "seconds": 39,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 79.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 54.4,
+     "endgame": null
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 2539,
+    "b": 2535
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-14.json",
+   "runShard": 14,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/171916568456",
+   "plies": 172,
+   "band": "wittyalien",
+   "truth": {
+    "w": 65.75,
+    "b": 76.64
+   },
+   "ours": {
+    "w": 72.6,
+    "b": 77.4
+   },
+   "counts": {
+    "book": 3,
+    "best": 10,
+    "great": 1,
+    "inaccuracy": 2,
+    "excellent": 1,
+    "good": 1,
+    "mistake": 1,
+    "brilliant": 1,
+    "miss": 1,
+    "blunder": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "great": 3,
+    "best": 8,
+    "inaccuracy": 1,
+    "good": 2,
+    "tricky": 1,
+    "blunder": 1,
+    "brilliant": 1,
+    "miss": 2
+   },
+   "seconds": 46,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 66.3,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 72.5,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2772,
+    "b": 2702
+   },
+   "acpl": 0.1,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 14,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-14.json",
+   "runShard": 14,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/167569665600",
+   "plies": 214,
+   "band": "wittyalien",
+   "truth": {
+    "w": 74.37,
+    "b": 84.73
+   },
+   "ours": {
+    "w": 75.1,
+    "b": 77.6
+   },
+   "counts": {
+    "book": 5,
+    "good": 4,
+    "excellent": 4,
+    "best": 9,
+    "miss": 2,
+    "brilliant": 2,
+    "mistake": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 8,
+    "excellent": 6,
+    "good": 3,
+    "tricky": 1,
+    "mistake": 1,
+    "great": 2,
+    "blunder": 1,
+    "inaccuracy": 1,
+    "brilliant": 1,
+    "miss": 1
+   },
+   "seconds": 56,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 70.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 74.7,
+     "endgame": null
+    }
+   },
+   "opening": "Indian defence",
+   "ratings": {
+    "w": 2538,
+    "b": 2578
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 9,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-9.json",
+   "runShard": 9,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/168980824260",
+   "plies": 152,
+   "band": "wittyalien",
+   "truth": {
+    "w": 58.19,
+    "b": 62.91
+   },
+   "ours": {
+    "w": 59.7,
+    "b": 73.7
+   },
+   "counts": {
+    "book": 4,
+    "mistake": 2,
+    "best": 5,
+    "inaccuracy": 2,
+    "brilliant": 3,
+    "miss": 2,
+    "good": 1,
+    "blunder": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "mistake": 2,
+    "inaccuracy": 4,
+    "blunder": 2,
+    "best": 4,
+    "good": 2,
+    "great": 1,
+    "brilliant": 2
+   },
+   "seconds": 41,
+   "phases": {
+    "w": {
+     "opening": 74.7,
+     "middlegame": 55,
+     "endgame": null
+    },
+    "b": {
+     "opening": 74.7,
+     "middlegame": 73.4,
+     "endgame": null
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2601,
+    "b": 2569
+   },
+   "acpl": 0.1,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 9,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-9.json",
+   "runShard": 9,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/172337836086",
+   "plies": 182,
+   "band": "wittyalien",
+   "truth": {
+    "w": 81.68,
+    "b": 62.03
+   },
+   "ours": {
+    "w": 85.2,
+    "b": 73.6
+   },
+   "counts": {
+    "book": 3,
+    "best": 14,
+    "brilliant": 2,
+    "inaccuracy": 3,
+    "good": 1,
+    "mistake": 1,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 12,
+    "mistake": 4,
+    "good": 3,
+    "blunder": 1
+   },
+   "seconds": 42,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 82.7,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 68,
+     "endgame": null
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 2659,
+    "b": 2659
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 9,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-9.json",
+   "runShard": 9,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/169284642975",
+   "plies": 214,
+   "band": "wittyalien",
+   "truth": {
+    "w": 92.8,
+    "b": 80.81
+   },
+   "ours": {
+    "w": 90.9,
+    "b": 77.8
+   },
+   "counts": {
+    "book": 4,
+    "best": 11,
+    "tricky": 1,
+    "great": 2,
+    "blunder": 1,
+    "brilliant": 5,
+    "good": 4,
+    "excellent": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 15,
+    "great": 2,
+    "good": 2,
+    "miss": 1,
+    "mistake": 3,
+    "excellent": 2
+   },
+   "seconds": 47,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 90,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 74.1,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 2652,
+    "b": 2479
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 9,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-9.json",
+   "runShard": 9,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/174413355102",
+   "plies": 252,
+   "band": "wittyalien",
+   "truth": {
+    "w": 67.84,
+    "b": 80
+   },
+   "ours": {
+    "w": 79.9,
+    "b": 86.3
+   },
+   "counts": {
+    "book": 4,
+    "best": 16,
+    "inaccuracy": 2,
+    "mistake": 1,
+    "blunder": 3,
+    "great": 1,
+    "good": 4,
+    "excellent": 2
+   },
+   "opponentCounts": {
+    "book": 5,
+    "good": 4,
+    "best": 19,
+    "miss": 2,
+    "brilliant": 1,
+    "tricky": 1,
+    "excellent": 1
+   },
+   "seconds": 52,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 77.2,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 84.7,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 2619,
+    "b": 2684
+   },
+   "acpl": 0,
+   "depthReached": 13,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 9,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-9.json",
+   "runShard": 9,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/184206717650",
+   "plies": 340,
+   "band": "wittyalien",
+   "truth": {
+    "w": 81.2,
+    "b": 75.42
+   },
+   "ours": {
+    "w": 89.7,
+    "b": 86.7
+   },
+   "counts": {
+    "book": 4,
+    "inaccuracy": 5,
+    "good": 6,
+    "best": 24,
+    "excellent": 3,
+    "mistake": 2,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 16,
+    "excellent": 10,
+    "good": 2,
+    "inaccuracy": 7,
+    "brilliant": 4,
+    "miss": 1
+   },
+   "seconds": 75,
+   "phases": {
+    "w": {
+     "opening": 94.7,
+     "middlegame": 89.1,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 85.9,
+     "endgame": null
+    }
+   },
+   "opening": "d4",
+   "ratings": {
+    "w": 2717,
+    "b": 2752
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 9,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-9.json",
+   "runShard": 9,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/146986813742",
+   "plies": 106,
+   "band": "wittyalien",
+   "truth": {
+    "w": 97.41,
+    "b": 67.76
+   },
+   "ours": {
+    "w": 95,
+    "b": 77.9
+   },
+   "counts": {
+    "book": 3,
+    "best": 7,
+    "brilliant": 3,
+    "inaccuracy": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 5,
+    "good": 1,
+    "blunder": 1,
+    "inaccuracy": 1,
+    "mistake": 1
+   },
+   "seconds": 26,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 94.9,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 70.3,
+     "endgame": null
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2466,
+    "b": 2323
+   },
+   "acpl": 0,
+   "depthReached": 17,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 9,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-9.json",
+   "runShard": 9,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/174819938651",
+   "plies": 126,
+   "band": "wittyalien",
+   "truth": {
+    "w": 99.09,
+    "b": 80.21
+   },
+   "ours": {
+    "w": 92.7,
+    "b": 77.9
+   },
+   "counts": {
+    "book": 3,
+    "best": 8,
+    "excellent": 2,
+    "good": 1,
+    "inaccuracy": 1,
+    "brilliant": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 2,
+    "best": 6,
+    "inaccuracy": 2,
+    "blunder": 1,
+    "mistake": 1
+   },
+   "seconds": 24,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 91.8,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 72.2,
+     "endgame": null
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2570,
+    "b": 2029
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 9,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-9.json",
+   "runShard": 9,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/165834009861",
+   "plies": 136,
+   "band": "wittyalien",
+   "truth": {
+    "w": 83.72,
+    "b": 56.95
+   },
+   "ours": {
+    "w": 95.1,
+    "b": 76.5
+   },
+   "counts": {
+    "book": 3,
+    "best": 8,
+    "good": 4,
+    "inaccuracy": 2,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "inaccuracy": 5,
+    "best": 5,
+    "great": 1,
+    "mistake": 3
+   },
+   "seconds": 39,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 95.1,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 72.5,
+     "endgame": null
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 2573,
+    "b": 2439
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 9,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-9.json",
+   "runShard": 9,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/172097285568",
+   "plies": 142,
+   "band": "wittyalien",
+   "truth": {
+    "w": 93.56,
+    "b": 71.23
+   },
+   "ours": {
+    "w": 94.4,
+    "b": 74
+   },
+   "counts": {
+    "book": 5,
+    "best": 8,
+    "excellent": 1,
+    "inaccuracy": 2,
+    "good": 2,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 3,
+    "excellent": 3,
+    "inaccuracy": 1,
+    "best": 4,
+    "mistake": 2,
+    "blunder": 1
+   },
+   "seconds": 33,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 94.1,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 65.5,
+     "endgame": null
+    }
+   },
+   "opening": "Pirc",
+   "ratings": {
+    "w": 2653,
+    "b": 2620
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 9,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-9.json",
+   "runShard": 9,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/174122952935",
+   "plies": 150,
+   "band": "wittyalien",
+   "truth": {
+    "w": 86.44,
+    "b": 70.7
+   },
+   "ours": {
+    "w": 78.2,
+    "b": 73.6
+   },
+   "counts": {
+    "book": 2,
+    "best": 10,
+    "good": 2,
+    "tricky": 1,
+    "mistake": 2,
+    "miss": 1,
+    "brilliant": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 4,
+    "best": 4,
+    "excellent": 1,
+    "great": 2,
+    "mistake": 4,
+    "inaccuracy": 1
+   },
+   "seconds": 33,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 75.2,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 69.6,
+     "endgame": null
+    }
+   },
+   "opening": "Caro-Kann",
+   "ratings": {
+    "w": 2516,
+    "b": 2169
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 9,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-9.json",
+   "runShard": 9,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/165090657814",
+   "plies": 156,
+   "band": "wittyalien",
+   "truth": {
+    "w": 91.68,
+    "b": 71.81
+   },
+   "ours": {
+    "w": 88.6,
+    "b": 82.2
+   },
+   "counts": {
+    "book": 4,
+    "best": 8,
+    "excellent": 2,
+    "good": 2,
+    "brilliant": 1,
+    "inaccuracy": 1,
+    "mistake": 1,
+    "great": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 6,
+    "excellent": 2,
+    "inaccuracy": 3,
+    "good": 3,
+    "blunder": 1,
+    "mistake": 1
+   },
+   "seconds": 40,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 86.6,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 77.8,
+     "endgame": null
+    }
+   },
+   "opening": "Sicilian",
+   "ratings": {
+    "w": 2476,
+    "b": 2397
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 9,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-9.json",
+   "runShard": 9,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/185160394446",
+   "plies": 160,
+   "band": "wittyalien",
+   "truth": {
+    "w": 89.67,
+    "b": 65.33
+   },
+   "ours": {
+    "w": 85.5,
+    "b": 69.3
+   },
+   "counts": {
+    "book": 4,
+    "best": 11,
+    "mistake": 2,
+    "inaccuracy": 2,
+    "brilliant": 1,
+    "good": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 3,
+    "best": 5,
+    "excellent": 1,
+    "mistake": 5,
+    "inaccuracy": 1,
+    "tricky": 1
+   },
+   "seconds": 38,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 82.5,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 60.3,
+     "endgame": null
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2599,
+    "b": 2476
+   },
+   "acpl": 0,
+   "depthReached": 14,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 9,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-9.json",
+   "runShard": 9,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/186828989427",
+   "plies": 168,
+   "band": "wittyalien",
+   "truth": {
+    "w": 71.83,
+    "b": 88.44
+   },
+   "ours": {
+    "w": 87.5,
+    "b": 94.5
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 3,
+    "best": 6,
+    "good": 5,
+    "blunder": 1,
+    "inaccuracy": 3
+   },
+   "opponentCounts": {
+    "book": 3,
+    "great": 1,
+    "best": 8,
+    "good": 2,
+    "inaccuracy": 2,
+    "brilliant": 4,
+    "tricky": 1,
+    "excellent": 1
+   },
+   "seconds": 44,
+   "phases": {
+    "w": {
+     "opening": 90.7,
+     "middlegame": 86.6,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 94.3,
+     "endgame": null
+    }
+   },
+   "opening": "Open game",
+   "ratings": {
+    "w": 2267,
+    "b": 2602
+   },
+   "acpl": 0,
+   "depthReached": 16,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 9,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-9.json",
+   "runShard": 9,
+   "runSet": "./wittyalien-set.json",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-a0ccf94a5ba4524b",
+   "frozenBuildEligible": true,
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/146994784400",
+   "plies": 172,
+   "band": "wittyalien",
+   "truth": {
+    "w": 92.13,
+    "b": 72.05
+   },
+   "ours": {
+    "w": 91.1,
+    "b": 79.5
+   },
+   "counts": {
+    "book": 4,
+    "best": 11,
+    "brilliant": 2,
+    "inaccuracy": 3,
+    "great": 1,
+    "mistake": 1,
+    "good": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "inaccuracy": 2,
+    "best": 9,
+    "good": 3,
+    "mistake": 2,
+    "excellent": 2,
+    "blunder": 1
+   },
+   "seconds": 45,
+   "phases": {
+    "w": {
+     "opening": 95.1,
+     "middlegame": 90,
+     "endgame": null
+    },
+    "b": {
+     "opening": 95.1,
+     "middlegame": 76.2,
+     "endgame": null
+    }
+   },
+   "opening": "French",
+   "ratings": {
+    "w": 2504,
+    "b": 2425
+   },
+   "acpl": 0,
+   "depthReached": 15,
+   "codeSha": "a0ccf94a5ba4524b",
+   "buildId": "mxwdb926",
+   "engineSha": "9f46c01bbd52ad56",
+   "setSha": "fda44337eb19aa0a",
+   "shard": 9,
+   "shards": 20,
+   "depth": 20,
+   "movetime": 900,
+   "cohort": "wittyalien",
+   "source": "c5-50790240045/results-9.json",
+   "runShard": 9,
    "runSet": "./wittyalien-set.json",
    "flags": [],
    "excludedFromAggregate": false,
