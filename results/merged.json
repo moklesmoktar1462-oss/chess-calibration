@@ -1,13 +1,14 @@
 {
  "model": "book-v1",
  "note": "Calibration measurements, not evidence of model improvement. Rows are partitioned by buildId and codeGeneration; never average across builds. Only buildId mxwdb926 rows are frozen-build eligible (frozenBuildEligible=true). Kaggle/Colab rows are labelled gen-kaggle-old-review-* because they ran the OLD review code, whatever their file dates suggest; they are corpus, not frozen-build evidence.",
- "mergedAt": "2026-12-21T00:22:50.051Z",
+ "mergedAt": "2026-12-21T00:23:31.878Z",
  "totals": {
-  "rows": 7498,
-  "distinctGames": 7498,
-  "excludedRows": 135,
+  "rows": 7598,
+  "distinctGames": 7598,
+  "excludedRows": 136,
   "builds": {
    "build-unstamped": 5825,
+   "mxwdb926-provenance": 100,
    "mxwdb926": 1673
   }
  },
@@ -231,6 +232,17 @@
    "meanAbsErrorNoZeroSide": 6,
    "meanAbsErrorWithBroken": 6.22,
    "biasClean": 0.76
+  },
+  {
+   "cohort": "hikaru-b2",
+   "buildId": "mxwdb926-provenance",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "rows": 100,
+   "excludedRows": 0,
+   "meanAbsErrorClean": 5.38,
+   "meanAbsErrorNoZeroSide": 5.38,
+   "meanAbsErrorWithBroken": 5.38,
+   "biasClean": 0.4
   },
   {
    "cohort": "hikaru-b3",
@@ -24928,6 +24940,4388 @@
    "buildId": "build-unstamped",
    "codeGeneration": "gen0-old-harness-pre-2304",
    "frozenBuildEligible": false,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/40595450817",
+   "error": "review: too few moves to score this game",
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [
+    "error"
+   ],
+   "excludedFromAggregate": true,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/2524520081",
+   "plies": 36,
+   "band": "over2000",
+   "truth": {
+    "w": 69.56,
+    "b": 100
+   },
+   "ours": {
+    "w": 74.3,
+    "b": 95.1
+   },
+   "counts": {
+    "book": 5,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 2,
+    "best": 1
+   },
+   "seconds": 5,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/112048958375",
+   "plies": 69,
+   "band": "over2000",
+   "truth": {
+    "w": 90.02,
+    "b": 82.82
+   },
+   "ours": {
+    "w": 91.8,
+    "b": 94.6
+   },
+   "counts": {
+    "book": 2,
+    "excellent": 2,
+    "good": 1,
+    "great": 1,
+    "best": 2,
+    "brilliant": 3,
+    "inaccuracy": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 3,
+    "best": 3,
+    "inaccuracy": 1,
+    "excellent": 1
+   },
+   "seconds": 19,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/27620384537",
+   "plies": 96,
+   "band": "over2000",
+   "truth": {
+    "w": 72.19,
+    "b": 96.29
+   },
+   "ours": {
+    "w": 77.8,
+    "b": 93.7
+   },
+   "counts": {
+    "book": 4,
+    "blunder": 1,
+    "inaccuracy": 1,
+    "excellent": 3,
+    "best": 6,
+    "good": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "great": 1,
+    "best": 11,
+    "excellent": 1
+   },
+   "seconds": 24,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/142377009904",
+   "plies": 117,
+   "band": "over2000",
+   "truth": {
+    "w": 87.58,
+    "b": 74.74
+   },
+   "ours": {
+    "w": 88.4,
+    "b": 78.3
+   },
+   "counts": {
+    "book": 3,
+    "good": 3,
+    "best": 8,
+    "inaccuracy": 3,
+    "miss": 1,
+    "brilliant": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 5,
+    "good": 2,
+    "excellent": 1,
+    "inaccuracy": 2,
+    "mistake": 3,
+    "tricky": 2
+   },
+   "seconds": 32,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/134327959321",
+   "plies": 147,
+   "band": "over2000",
+   "truth": {
+    "w": 92.29,
+    "b": 81.85
+   },
+   "ours": {
+    "w": 92.5,
+    "b": 85.5
+   },
+   "counts": {
+    "book": 3,
+    "good": 1,
+    "best": 13,
+    "excellent": 3,
+    "inaccuracy": 2,
+    "brilliant": 3
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 4,
+    "best": 8,
+    "great": 1,
+    "excellent": 2,
+    "inaccuracy": 3,
+    "mistake": 2
+   },
+   "seconds": 42,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3355246282",
+   "plies": 180,
+   "band": "over2000",
+   "truth": {
+    "w": 68.85,
+    "b": 82.22
+   },
+   "ours": {
+    "w": 80.4,
+    "b": 81.5
+   },
+   "counts": {
+    "book": 4,
+    "inaccuracy": 4,
+    "mistake": 2,
+    "best": 8,
+    "good": 4,
+    "great": 3,
+    "blunder": 1,
+    "tricky": 1,
+    "excellent": 3
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 5,
+    "great": 1,
+    "miss": 2,
+    "best": 14,
+    "brilliant": 2,
+    "mistake": 1,
+    "excellent": 2
+   },
+   "seconds": 64,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/126392367063",
+   "plies": 204,
+   "band": "over2000",
+   "truth": {
+    "w": 76.37,
+    "b": 82.7
+   },
+   "ours": {
+    "w": 83.8,
+    "b": 93.3
+   },
+   "counts": {
+    "book": 4,
+    "best": 9,
+    "excellent": 3,
+    "inaccuracy": 6,
+    "good": 4,
+    "tricky": 2,
+    "great": 3,
+    "mistake": 2,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 6,
+    "best": 12,
+    "inaccuracy": 5,
+    "tricky": 1,
+    "excellent": 4,
+    "brilliant": 2
+   },
+   "seconds": 60,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/1640909334",
+   "plies": 225,
+   "band": "over2000",
+   "truth": {
+    "w": 90.11,
+    "b": 80.39
+   },
+   "ours": {
+    "w": 89.1,
+    "b": 76.6
+   },
+   "counts": {
+    "book": 5,
+    "best": 15,
+    "good": 4,
+    "blunder": 1,
+    "tricky": 1,
+    "inaccuracy": 1,
+    "brilliant": 8,
+    "great": 1,
+    "mistake": 1,
+    "excellent": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 18,
+    "excellent": 4,
+    "inaccuracy": 3,
+    "tricky": 1,
+    "brilliant": 1,
+    "miss": 2,
+    "mistake": 3,
+    "good": 1
+   },
+   "seconds": 65,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/45355247745",
+   "plies": 267,
+   "band": "over2000",
+   "truth": {
+    "w": 91.73,
+    "b": 81.54
+   },
+   "ours": {
+    "w": 87.1,
+    "b": 85.4
+   },
+   "counts": {
+    "book": 4,
+    "good": 4,
+    "excellent": 6,
+    "best": 24,
+    "mistake": 1,
+    "great": 2,
+    "inaccuracy": 1,
+    "brilliant": 2,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 2,
+    "excellent": 4,
+    "best": 23,
+    "great": 5,
+    "mistake": 1,
+    "inaccuracy": 3,
+    "good": 3,
+    "tricky": 1,
+    "blunder": 2
+   },
+   "seconds": 88,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/56307377829",
+   "plies": 282,
+   "band": "over2000",
+   "truth": {
+    "w": 92.67,
+    "b": 98.79
+   },
+   "ours": {
+    "w": 86.7,
+    "b": 92.5
+   },
+   "counts": {
+    "book": 5,
+    "excellent": 8,
+    "best": 28,
+    "good": 2,
+    "great": 1,
+    "blunder": 1,
+    "mistake": 1,
+    "inaccuracy": 1
+   },
+   "opponentCounts": {
+    "good": 2,
+    "book": 3,
+    "excellent": 6,
+    "best": 31,
+    "great": 3,
+    "brilliant": 2
+   },
+   "seconds": 83,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/145396339428",
+   "plies": 309,
+   "band": "over2000",
+   "truth": {
+    "w": 95.38,
+    "b": 90.31
+   },
+   "ours": {
+    "w": 90.5,
+    "b": 88.6
+   },
+   "counts": {
+    "book": 4,
+    "best": 28,
+    "excellent": 7,
+    "good": 3,
+    "mistake": 1,
+    "brilliant": 8,
+    "great": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 6,
+    "great": 4,
+    "excellent": 11,
+    "best": 23,
+    "blunder": 1,
+    "inaccuracy": 1,
+    "tricky": 1
+   },
+   "seconds": 94,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/143350819981",
+   "plies": 345,
+   "band": "over2000",
+   "truth": {
+    "w": 91.72,
+    "b": 87.42
+   },
+   "ours": {
+    "w": 84.4,
+    "b": 82
+   },
+   "counts": {
+    "book": 4,
+    "good": 5,
+    "best": 28,
+    "excellent": 9,
+    "great": 5,
+    "mistake": 3,
+    "brilliant": 3,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "great": 7,
+    "excellent": 11,
+    "best": 25,
+    "miss": 2,
+    "good": 3,
+    "inaccuracy": 3,
+    "mistake": 1,
+    "blunder": 1
+   },
+   "seconds": 102,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/100378899433",
+   "plies": 378,
+   "band": "over2000",
+   "truth": {
+    "w": 93.83,
+    "b": 94.67
+   },
+   "ours": {
+    "w": 89.6,
+    "b": 89.4
+   },
+   "counts": {
+    "book": 5,
+    "best": 40,
+    "excellent": 7,
+    "great": 2,
+    "good": 6,
+    "inaccuracy": 1,
+    "mistake": 1,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 41,
+    "great": 4,
+    "brilliant": 3,
+    "excellent": 6,
+    "good": 3,
+    "mistake": 1,
+    "miss": 1
+   },
+   "seconds": 113,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/67801421461",
+   "plies": 402,
+   "band": "over2000",
+   "truth": {
+    "w": 91.54,
+    "b": 94.14
+   },
+   "ours": {
+    "w": 92,
+    "b": 90.4
+   },
+   "counts": {
+    "book": 4,
+    "best": 33,
+    "good": 5,
+    "excellent": 5,
+    "great": 12,
+    "tricky": 4,
+    "inaccuracy": 3,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 4,
+    "best": 44,
+    "tricky": 1,
+    "excellent": 2,
+    "brilliant": 9,
+    "miss": 2,
+    "great": 1,
+    "inaccuracy": 1
+   },
+   "seconds": 123,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/87666162145",
+   "plies": 426,
+   "band": "over2000",
+   "truth": {
+    "w": 83.92,
+    "b": 87.84
+   },
+   "ours": {
+    "w": 87.3,
+    "b": 88.6
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 7,
+    "inaccuracy": 5,
+    "best": 30,
+    "good": 11,
+    "great": 9,
+    "tricky": 1,
+    "blunder": 2,
+    "mistake": 2
+   },
+   "opponentCounts": {
+    "book": 5,
+    "best": 36,
+    "brilliant": 8,
+    "excellent": 4,
+    "good": 6,
+    "inaccuracy": 7,
+    "great": 2,
+    "mistake": 1,
+    "miss": 2
+   },
+   "seconds": 129,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5849563497",
+   "plies": 468,
+   "band": "over2000",
+   "truth": {
+    "w": 82.73,
+    "b": 86.89
+   },
+   "ours": {
+    "w": 88.3,
+    "b": 87.7
+   },
+   "counts": {
+    "book": 5,
+    "best": 41,
+    "excellent": 6,
+    "good": 10,
+    "brilliant": 4,
+    "inaccuracy": 4,
+    "great": 4,
+    "miss": 1,
+    "mistake": 3
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 44,
+    "excellent": 6,
+    "good": 9,
+    "inaccuracy": 1,
+    "mistake": 2,
+    "great": 3,
+    "brilliant": 7,
+    "miss": 2
+   },
+   "seconds": 150,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/166543166064",
+   "plies": 489,
+   "band": "over2000",
+   "truth": {
+    "w": 84.95,
+    "b": 79.87
+   },
+   "ours": {
+    "w": 88,
+    "b": 81.9
+   },
+   "counts": {
+    "book": 3,
+    "best": 37,
+    "good": 7,
+    "inaccuracy": 7,
+    "excellent": 8,
+    "great": 4,
+    "brilliant": 13,
+    "miss": 3
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 5,
+    "best": 42,
+    "great": 15,
+    "excellent": 5,
+    "mistake": 6,
+    "blunder": 3,
+    "inaccuracy": 1
+   },
+   "seconds": 156,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/93912033813",
+   "plies": 513,
+   "band": "over2000",
+   "truth": {
+    "w": 91.6,
+    "b": 89.07
+   },
+   "ours": {
+    "w": 89.8,
+    "b": 86.1
+   },
+   "counts": {
+    "book": 4,
+    "good": 13,
+    "great": 8,
+    "best": 43,
+    "mistake": 1,
+    "brilliant": 5,
+    "miss": 2,
+    "inaccuracy": 4,
+    "excellent": 6
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 34,
+    "excellent": 17,
+    "good": 8,
+    "great": 7,
+    "brilliant": 5,
+    "mistake": 3,
+    "inaccuracy": 6,
+    "blunder": 1
+   },
+   "seconds": 168,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/6422100560",
+   "plies": 543,
+   "band": "over2000",
+   "truth": {
+    "w": 96.9,
+    "b": 95.58
+   },
+   "ours": {
+    "w": 86.5,
+    "b": 87.6
+   },
+   "counts": {
+    "book": 4,
+    "best": 53,
+    "tricky": 1,
+    "excellent": 12,
+    "good": 11,
+    "miss": 4,
+    "inaccuracy": 1,
+    "brilliant": 2,
+    "great": 3
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 12,
+    "best": 43,
+    "tricky": 2,
+    "good": 8,
+    "great": 15,
+    "mistake": 2,
+    "inaccuracy": 3,
+    "blunder": 2
+   },
+   "seconds": 166,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-0.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3508662157",
+   "plies": 21,
+   "band": "over2000",
+   "truth": {
+    "w": 100,
+    "b": 100
+   },
+   "ours": {
+    "w": 95.1,
+    "b": 95.1
+   },
+   "counts": {
+    "book": 3,
+    "best": 1
+   },
+   "opponentCounts": {
+    "book": 3
+   },
+   "seconds": 2,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/101245966343",
+   "plies": 39,
+   "band": "over2000",
+   "truth": {
+    "w": 99.14,
+    "b": 73.74
+   },
+   "ours": {
+    "w": 88.8,
+    "b": 74.3
+   },
+   "counts": {
+    "book": 3,
+    "excellent": 2,
+    "best": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 1,
+    "blunder": 1
+   },
+   "seconds": 7,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4744872802",
+   "plies": 69,
+   "band": "over2000",
+   "truth": {
+    "w": 86.33,
+    "b": 52.55
+   },
+   "ours": {
+    "w": 92.9,
+    "b": 68.4
+   },
+   "counts": {
+    "book": 5,
+    "tricky": 1,
+    "excellent": 1,
+    "inaccuracy": 2,
+    "best": 3
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 3,
+    "best": 3,
+    "blunder": 2
+   },
+   "seconds": 15,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5085897519",
+   "plies": 99,
+   "band": "over2000",
+   "truth": {
+    "w": 99.12,
+    "b": 80.25
+   },
+   "ours": {
+    "w": 93.2,
+    "b": 82.9
+   },
+   "counts": {
+    "book": 4,
+    "good": 2,
+    "excellent": 2,
+    "best": 6,
+    "brilliant": 3
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 2,
+    "great": 1,
+    "best": 4,
+    "tricky": 1,
+    "inaccuracy": 2,
+    "mistake": 2
+   },
+   "seconds": 25,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/83011378727",
+   "plies": 117,
+   "band": "over2000",
+   "truth": {
+    "w": 89.9,
+    "b": 76.34
+   },
+   "ours": {
+    "w": 87.9,
+    "b": 74
+   },
+   "counts": {
+    "book": 4,
+    "good": 1,
+    "excellent": 2,
+    "brilliant": 3,
+    "best": 7,
+    "inaccuracy": 2,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 3,
+    "mistake": 2,
+    "inaccuracy": 3,
+    "great": 1,
+    "best": 6,
+    "blunder": 1
+   },
+   "seconds": 32,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/28251552395",
+   "plies": 147,
+   "band": "over2000",
+   "truth": {
+    "w": 98.87,
+    "b": 92.54
+   },
+   "ours": {
+    "w": 92.9,
+    "b": 88.6
+   },
+   "counts": {
+    "book": 4,
+    "good": 2,
+    "best": 14,
+    "excellent": 3,
+    "tricky": 1,
+    "inaccuracy": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 8,
+    "excellent": 2,
+    "good": 3,
+    "great": 4,
+    "inaccuracy": 2,
+    "blunder": 1
+   },
+   "seconds": 40,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/105294708521",
+   "plies": 180,
+   "band": "over2000",
+   "truth": {
+    "w": 84.73,
+    "b": 90.54
+   },
+   "ours": {
+    "w": 84.4,
+    "b": 94.2
+   },
+   "counts": {
+    "book": 5,
+    "excellent": 2,
+    "best": 10,
+    "good": 6,
+    "mistake": 3,
+    "inaccuracy": 3,
+    "great": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 12,
+    "good": 4,
+    "excellent": 2,
+    "inaccuracy": 3,
+    "brilliant": 4,
+    "great": 1
+   },
+   "seconds": 51,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/10798650039",
+   "plies": 204,
+   "band": "over2000",
+   "truth": {
+    "w": 97.51,
+    "b": 89.49
+   },
+   "ours": {
+    "w": 92,
+    "b": 90.6
+   },
+   "counts": {
+    "book": 5,
+    "best": 13,
+    "good": 7,
+    "inaccuracy": 1,
+    "mistake": 1,
+    "great": 5,
+    "excellent": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 5,
+    "best": 10,
+    "excellent": 8,
+    "inaccuracy": 3,
+    "great": 5
+   },
+   "seconds": 59,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4651610433",
+   "plies": 228,
+   "band": "over2000",
+   "truth": {
+    "w": 88.69,
+    "b": 96.5
+   },
+   "ours": {
+    "w": 80.2,
+    "b": 87.3
+   },
+   "counts": {
+    "book": 4,
+    "good": 3,
+    "great": 4,
+    "excellent": 4,
+    "best": 17,
+    "mistake": 2,
+    "brilliant": 2,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 7,
+    "excellent": 3,
+    "best": 13,
+    "great": 6,
+    "brilliant": 3,
+    "miss": 1,
+    "blunder": 1
+   },
+   "seconds": 65,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/147461935792",
+   "plies": 270,
+   "band": "over2000",
+   "truth": {
+    "w": 79.54,
+    "b": 86.44
+   },
+   "ours": {
+    "w": 77.5,
+    "b": 87
+   },
+   "counts": {
+    "book": 3,
+    "best": 16,
+    "excellent": 4,
+    "good": 8,
+    "tricky": 1,
+    "inaccuracy": 3,
+    "mistake": 3,
+    "great": 1,
+    "brilliant": 3,
+    "miss": 3
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 6,
+    "best": 18,
+    "excellent": 3,
+    "tricky": 1,
+    "brilliant": 6,
+    "blunder": 1,
+    "mistake": 2,
+    "great": 3,
+    "inaccuracy": 2
+   },
+   "seconds": 82,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/1142899997",
+   "plies": 282,
+   "band": "over2000",
+   "truth": {
+    "w": 74,
+    "b": 74.35
+   },
+   "ours": {
+    "w": 79,
+    "b": 81.5
+   },
+   "counts": {
+    "book": 4,
+    "best": 17,
+    "excellent": 7,
+    "good": 7,
+    "inaccuracy": 6,
+    "blunder": 1,
+    "mistake": 5
+   },
+   "opponentCounts": {
+    "book": 4,
+    "inaccuracy": 9,
+    "best": 12,
+    "excellent": 5,
+    "good": 5,
+    "brilliant": 7,
+    "mistake": 1,
+    "miss": 3,
+    "tricky": 1
+   },
+   "seconds": 96,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4753032400",
+   "plies": 312,
+   "band": "over2000",
+   "truth": {
+    "w": 92.28,
+    "b": 93.64
+   },
+   "ours": {
+    "w": 91.3,
+    "b": 95
+   },
+   "counts": {
+    "book": 4,
+    "good": 8,
+    "great": 3,
+    "best": 25,
+    "inaccuracy": 6,
+    "excellent": 5,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "best": 26,
+    "good": 8,
+    "excellent": 2,
+    "great": 7,
+    "inaccuracy": 4
+   },
+   "seconds": 92,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5495386139",
+   "plies": 351,
+   "band": "over2000",
+   "truth": {
+    "w": 98.64,
+    "b": 96.15
+   },
+   "ours": {
+    "w": 89.9,
+    "b": 92
+   },
+   "counts": {
+    "book": 4,
+    "best": 29,
+    "excellent": 5,
+    "good": 3,
+    "great": 3,
+    "inaccuracy": 4,
+    "mistake": 2,
+    "brilliant": 9
+   },
+   "opponentCounts": {
+    "book": 5,
+    "best": 30,
+    "good": 7,
+    "great": 5,
+    "inaccuracy": 5,
+    "excellent": 4,
+    "tricky": 1,
+    "blunder": 1
+   },
+   "seconds": 106,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/97435328773",
+   "plies": 378,
+   "band": "over2000",
+   "truth": {
+    "w": 75.71,
+    "b": 82.71
+   },
+   "ours": {
+    "w": 82.9,
+    "b": 83.6
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 3,
+    "best": 26,
+    "brilliant": 4,
+    "good": 9,
+    "tricky": 1,
+    "inaccuracy": 4,
+    "great": 6,
+    "mistake": 2,
+    "blunder": 2,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 5,
+    "best": 28,
+    "good": 6,
+    "tricky": 1,
+    "great": 6,
+    "brilliant": 6,
+    "inaccuracy": 3,
+    "miss": 2,
+    "mistake": 1,
+    "blunder": 2
+   },
+   "seconds": 127,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/152971002047",
+   "plies": 405,
+   "band": "over2000",
+   "truth": {
+    "w": 80.2,
+    "b": 77.84
+   },
+   "ours": {
+    "w": 83.3,
+    "b": 76.8
+   },
+   "counts": {
+    "book": 5,
+    "good": 13,
+    "brilliant": 3,
+    "best": 20,
+    "inaccuracy": 5,
+    "mistake": 4,
+    "excellent": 4,
+    "great": 11,
+    "blunder": 3
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 9,
+    "mistake": 3,
+    "great": 6,
+    "best": 20,
+    "tricky": 1,
+    "inaccuracy": 5,
+    "brilliant": 9,
+    "excellent": 4,
+    "miss": 6
+   },
+   "seconds": 123,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4233300679",
+   "plies": 435,
+   "band": "over2000",
+   "truth": {
+    "w": 88.32,
+    "b": 87.86
+   },
+   "ours": {
+    "w": 83.7,
+    "b": 77.8
+   },
+   "counts": {
+    "book": 5,
+    "best": 26,
+    "excellent": 6,
+    "good": 9,
+    "mistake": 6,
+    "inaccuracy": 8,
+    "great": 12,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 26,
+    "tricky": 1,
+    "inaccuracy": 7,
+    "great": 5,
+    "excellent": 5,
+    "good": 6,
+    "brilliant": 9,
+    "miss": 5,
+    "mistake": 3,
+    "blunder": 1
+   },
+   "seconds": 132,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4671480921",
+   "plies": 468,
+   "band": "over2000",
+   "truth": {
+    "w": 71.9,
+    "b": 83.99
+   },
+   "ours": {
+    "w": 76.2,
+    "b": 75.3
+   },
+   "counts": {
+    "book": 4,
+    "good": 7,
+    "best": 26,
+    "inaccuracy": 7,
+    "great": 12,
+    "excellent": 11,
+    "mistake": 5,
+    "blunder": 6
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 10,
+    "best": 28,
+    "good": 9,
+    "brilliant": 13,
+    "mistake": 2,
+    "miss": 8,
+    "inaccuracy": 5
+   },
+   "seconds": 155,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3091624979",
+   "plies": 492,
+   "band": "over2000",
+   "truth": {
+    "w": 78.74,
+    "b": 77.79
+   },
+   "ours": {
+    "w": 85.2,
+    "b": 82.7
+   },
+   "counts": {
+    "book": 5,
+    "best": 45,
+    "good": 5,
+    "inaccuracy": 5,
+    "mistake": 3,
+    "great": 8,
+    "brilliant": 3,
+    "excellent": 5,
+    "blunder": 1,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 9,
+    "best": 39,
+    "inaccuracy": 1,
+    "excellent": 9,
+    "tricky": 1,
+    "brilliant": 5,
+    "great": 8,
+    "miss": 3,
+    "mistake": 3,
+    "blunder": 1
+   },
+   "seconds": 161,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/72034923479",
+   "plies": 519,
+   "band": "over2000",
+   "truth": {
+    "w": 76.88,
+    "b": 76.64
+   },
+   "ours": {
+    "w": 85.7,
+    "b": 79.6
+   },
+   "counts": {
+    "book": 4,
+    "best": 38,
+    "good": 11,
+    "inaccuracy": 4,
+    "great": 8,
+    "excellent": 18,
+    "blunder": 3,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 19,
+    "best": 34,
+    "inaccuracy": 5,
+    "good": 12,
+    "brilliant": 5,
+    "mistake": 1,
+    "miss": 6,
+    "great": 1
+   },
+   "seconds": 162,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/108838248707",
+   "plies": 543,
+   "band": "over2000",
+   "truth": {
+    "w": 89.99,
+    "b": 89.92
+   },
+   "ours": {
+    "w": 89.9,
+    "b": 89.7
+   },
+   "counts": {
+    "book": 3,
+    "excellent": 10,
+    "best": 51,
+    "good": 8,
+    "great": 4,
+    "inaccuracy": 3,
+    "brilliant": 10,
+    "miss": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 39,
+    "excellent": 13,
+    "great": 20,
+    "good": 6,
+    "tricky": 1,
+    "inaccuracy": 4,
+    "mistake": 1,
+    "blunder": 1,
+    "brilliant": 1
+   },
+   "seconds": 167,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-1.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4393157280",
+   "plies": 21,
+   "band": "over2000",
+   "truth": {
+    "w": 94.89,
+    "b": 32.84
+   },
+   "ours": {
+    "w": 94.6,
+    "b": 92.2
+   },
+   "counts": {
+    "book": 2,
+    "inaccuracy": 1,
+    "best": 1
+   },
+   "opponentCounts": {
+    "book": 3
+   },
+   "seconds": 2,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/98036353447",
+   "plies": 39,
+   "band": "over2000",
+   "truth": {
+    "w": 98.05,
+    "b": 72.67
+   },
+   "ours": {
+    "w": 92.8,
+    "b": 74.3
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 1,
+    "good": 1,
+    "best": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 1,
+    "blunder": 1
+   },
+   "seconds": 6,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/142867821633",
+   "plies": 69,
+   "band": "over2000",
+   "truth": {
+    "w": 96.42,
+    "b": 78.67
+   },
+   "ours": {
+    "w": 95.1,
+    "b": 78.6
+   },
+   "counts": {
+    "book": 4,
+    "good": 2,
+    "best": 5,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 3,
+    "good": 2,
+    "inaccuracy": 1,
+    "blunder": 1
+   },
+   "seconds": 16,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/148279116156",
+   "plies": 99,
+   "band": "over2000",
+   "truth": {
+    "w": 93.28,
+    "b": 78.35
+   },
+   "ours": {
+    "w": 92.7,
+    "b": 85.3
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 2,
+    "brilliant": 4,
+    "good": 1,
+    "best": 5,
+    "inaccuracy": 1
+   },
+   "opponentCounts": {
+    "book": 2,
+    "excellent": 2,
+    "good": 3,
+    "inaccuracy": 3,
+    "best": 5,
+    "blunder": 1
+   },
+   "seconds": 27,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/26194781363",
+   "plies": 120,
+   "band": "over2000",
+   "truth": {
+    "w": 75.64,
+    "b": 89.57
+   },
+   "ours": {
+    "w": 76.9,
+    "b": 95.1
+   },
+   "counts": {
+    "book": 5,
+    "excellent": 2,
+    "inaccuracy": 2,
+    "best": 4,
+    "good": 2,
+    "mistake": 2,
+    "great": 2,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 5,
+    "excellent": 1,
+    "inaccuracy": 2,
+    "best": 5,
+    "brilliant": 3,
+    "great": 1
+   },
+   "seconds": 32,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5100484898",
+   "plies": 150,
+   "band": "over2000",
+   "truth": {
+    "w": 62.55,
+    "b": 88.55
+   },
+   "ours": {
+    "w": 78.7,
+    "b": 78.4
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 2,
+    "best": 8,
+    "brilliant": 1,
+    "tricky": 1,
+    "good": 2,
+    "miss": 1,
+    "inaccuracy": 3,
+    "great": 1,
+    "mistake": 1,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 7,
+    "excellent": 3,
+    "good": 1,
+    "mistake": 2,
+    "miss": 1,
+    "inaccuracy": 4,
+    "great": 1,
+    "brilliant": 2
+   },
+   "seconds": 41,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/63077949029",
+   "plies": 180,
+   "band": "over2000",
+   "truth": {
+    "w": 76.41,
+    "b": 89.74
+   },
+   "ours": {
+    "w": 83,
+    "b": 89.8
+   },
+   "counts": {
+    "book": 5,
+    "excellent": 2,
+    "good": 6,
+    "inaccuracy": 2,
+    "best": 11,
+    "great": 1,
+    "mistake": 1,
+    "blunder": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 17,
+    "good": 5,
+    "brilliant": 2,
+    "excellent": 2,
+    "miss": 1
+   },
+   "seconds": 63,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/134240956559",
+   "plies": 216,
+   "band": "over2000",
+   "truth": {
+    "w": 89.62,
+    "b": 95.68
+   },
+   "ours": {
+    "w": 91.2,
+    "b": 93.9
+   },
+   "counts": {
+    "book": 3,
+    "good": 6,
+    "best": 18,
+    "inaccuracy": 4,
+    "excellent": 2,
+    "great": 2,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 22,
+    "excellent": 3,
+    "good": 4,
+    "inaccuracy": 1,
+    "great": 2,
+    "brilliant": 1
+   },
+   "seconds": 64,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/144295769493",
+   "plies": 234,
+   "band": "over2000",
+   "truth": {
+    "w": 78.39,
+    "b": 87.12
+   },
+   "ours": {
+    "w": 85.5,
+    "b": 86.1
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 7,
+    "best": 14,
+    "inaccuracy": 3,
+    "good": 6,
+    "great": 3,
+    "blunder": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 10,
+    "best": 17,
+    "good": 3,
+    "inaccuracy": 2,
+    "great": 2,
+    "miss": 1
+   },
+   "seconds": 78,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3905025412",
+   "plies": 273,
+   "band": "over2000",
+   "truth": {
+    "w": 96.59,
+    "b": 69.61
+   },
+   "ours": {
+    "w": 91.1,
+    "b": 89
+   },
+   "counts": {
+    "book": 4,
+    "inaccuracy": 4,
+    "excellent": 5,
+    "best": 19,
+    "good": 6,
+    "brilliant": 6,
+    "tricky": 1,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 6,
+    "best": 22,
+    "excellent": 3,
+    "inaccuracy": 8,
+    "blunder": 1,
+    "mistake": 1
+   },
+   "seconds": 93,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/137182250395",
+   "plies": 282,
+   "band": "over2000",
+   "truth": {
+    "w": 82.24,
+    "b": 86.76
+   },
+   "ours": {
+    "w": 85.6,
+    "b": 88.8
+   },
+   "counts": {
+    "book": 3,
+    "good": 7,
+    "best": 19,
+    "excellent": 7,
+    "great": 4,
+    "brilliant": 1,
+    "inaccuracy": 2,
+    "mistake": 2,
+    "tricky": 1,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "inaccuracy": 5,
+    "best": 18,
+    "excellent": 5,
+    "great": 5,
+    "good": 5,
+    "brilliant": 4,
+    "mistake": 2
+   },
+   "seconds": 86,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/23654985831",
+   "plies": 327,
+   "band": "over2000",
+   "truth": {
+    "w": 84.99,
+    "b": 92.99
+   },
+   "ours": {
+    "w": 89.8,
+    "b": 90.4
+   },
+   "counts": {
+    "book": 4,
+    "inaccuracy": 5,
+    "great": 2,
+    "good": 6,
+    "best": 28,
+    "brilliant": 3,
+    "tricky": 1,
+    "excellent": 4,
+    "mistake": 1,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 22,
+    "excellent": 6,
+    "inaccuracy": 2,
+    "great": 3,
+    "good": 5,
+    "brilliant": 11,
+    "miss": 1
+   },
+   "seconds": 98,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5139749885",
+   "plies": 351,
+   "band": "over2000",
+   "truth": {
+    "w": 82.34,
+    "b": 85.78
+   },
+   "ours": {
+    "w": 85.8,
+    "b": 80.8
+   },
+   "counts": {
+    "book": 3,
+    "good": 8,
+    "best": 28,
+    "inaccuracy": 7,
+    "excellent": 2,
+    "brilliant": 6,
+    "mistake": 1,
+    "miss": 3,
+    "great": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 27,
+    "good": 8,
+    "excellent": 5,
+    "brilliant": 2,
+    "miss": 1,
+    "mistake": 6,
+    "great": 1,
+    "inaccuracy": 5
+   },
+   "seconds": 107,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5966448132",
+   "plies": 381,
+   "band": "over2000",
+   "truth": {
+    "w": 88.15,
+    "b": 85.45
+   },
+   "ours": {
+    "w": 86.4,
+    "b": 84.9
+   },
+   "counts": {
+    "book": 4,
+    "best": 24,
+    "good": 6,
+    "tricky": 2,
+    "excellent": 6,
+    "inaccuracy": 6,
+    "brilliant": 12,
+    "mistake": 3,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 10,
+    "best": 26,
+    "excellent": 6,
+    "tricky": 1,
+    "inaccuracy": 8,
+    "mistake": 3,
+    "great": 4,
+    "blunder": 2
+   },
+   "seconds": 118,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/147340416123",
+   "plies": 411,
+   "band": "over2000",
+   "truth": {
+    "w": 89.25,
+    "b": 83.97
+   },
+   "ours": {
+    "w": 93.3,
+    "b": 87.2
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 7,
+    "best": 43,
+    "good": 6,
+    "inaccuracy": 2,
+    "brilliant": 5,
+    "tricky": 1,
+    "great": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 12,
+    "best": 33,
+    "inaccuracy": 3,
+    "good": 6,
+    "great": 6,
+    "tricky": 1,
+    "mistake": 3
+   },
+   "seconds": 135,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/164569709958",
+   "plies": 435,
+   "band": "over2000",
+   "truth": {
+    "w": 87.88,
+    "b": 88.03
+   },
+   "ours": {
+    "w": 84.3,
+    "b": 85.1
+   },
+   "counts": {
+    "book": 5,
+    "inaccuracy": 5,
+    "best": 22,
+    "good": 11,
+    "excellent": 12,
+    "brilliant": 6,
+    "great": 7,
+    "mistake": 3,
+    "miss": 1,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "good": 7,
+    "best": 34,
+    "excellent": 6,
+    "mistake": 2,
+    "inaccuracy": 4,
+    "great": 10,
+    "tricky": 1,
+    "blunder": 1,
+    "miss": 2,
+    "brilliant": 1
+   },
+   "seconds": 134,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3591900546",
+   "plies": 468,
+   "band": "over2000",
+   "truth": {
+    "w": 89.12,
+    "b": 90.71
+   },
+   "ours": {
+    "w": 87.3,
+    "b": 86.9
+   },
+   "counts": {
+    "book": 5,
+    "best": 46,
+    "good": 8,
+    "excellent": 7,
+    "great": 6,
+    "mistake": 1,
+    "inaccuracy": 2,
+    "miss": 1,
+    "blunder": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 47,
+    "good": 9,
+    "great": 3,
+    "excellent": 8,
+    "miss": 2,
+    "inaccuracy": 1,
+    "brilliant": 3,
+    "blunder": 1,
+    "mistake": 1
+   },
+   "seconds": 143,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/2942807283",
+   "plies": 495,
+   "band": "over2000",
+   "truth": {
+    "w": 78.43,
+    "b": 74.21
+   },
+   "ours": {
+    "w": 92.3,
+    "b": 92.1
+   },
+   "counts": {
+    "book": 4,
+    "best": 38,
+    "excellent": 14,
+    "brilliant": 10,
+    "good": 13,
+    "tricky": 1,
+    "inaccuracy": 3
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 53,
+    "good": 11,
+    "tricky": 1,
+    "excellent": 8,
+    "inaccuracy": 4,
+    "blunder": 1
+   },
+   "seconds": 160,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/108992415093",
+   "plies": 522,
+   "band": "over2000",
+   "truth": {
+    "w": 73.49,
+    "b": 76.47
+   },
+   "ours": {
+    "w": 78.9,
+    "b": 79.9
+   },
+   "counts": {
+    "book": 5,
+    "excellent": 10,
+    "best": 29,
+    "brilliant": 2,
+    "inaccuracy": 14,
+    "great": 8,
+    "good": 8,
+    "mistake": 8,
+    "miss": 1,
+    "blunder": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "inaccuracy": 12,
+    "best": 36,
+    "great": 3,
+    "brilliant": 9,
+    "mistake": 3,
+    "excellent": 8,
+    "tricky": 1,
+    "blunder": 1,
+    "miss": 5,
+    "good": 6
+   },
+   "seconds": 160,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/1982036983",
+   "plies": 549,
+   "band": "over2000",
+   "truth": {
+    "w": 88.57,
+    "b": 86.9
+   },
+   "ours": {
+    "w": 88,
+    "b": 85.2
+   },
+   "counts": {
+    "book": 3,
+    "inaccuracy": 4,
+    "best": 58,
+    "excellent": 4,
+    "great": 9,
+    "good": 7,
+    "mistake": 3,
+    "miss": 2,
+    "brilliant": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 7,
+    "best": 51,
+    "great": 12,
+    "brilliant": 5,
+    "good": 4,
+    "inaccuracy": 3,
+    "miss": 2,
+    "mistake": 1,
+    "blunder": 3
+   },
+   "seconds": 180,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-2.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/1208386590",
+   "plies": 21,
+   "band": "over2000",
+   "truth": {
+    "w": 100,
+    "b": 100
+   },
+   "ours": {
+    "w": 95.1,
+    "b": 95.1
+   },
+   "counts": {
+    "book": 3,
+    "good": 1
+   },
+   "opponentCounts": {
+    "book": 2,
+    "best": 1
+   },
+   "seconds": 3,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/142172474602",
+   "plies": 39,
+   "band": "over2000",
+   "truth": {
+    "w": 98.42,
+    "b": 72.67
+   },
+   "ours": {
+    "w": 95.1,
+    "b": 74.3
+   },
+   "counts": {
+    "book": 4,
+    "good": 2,
+    "best": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 1,
+    "blunder": 1
+   },
+   "seconds": 6,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/97438892905",
+   "plies": 75,
+   "band": "over2000",
+   "truth": {
+    "w": 98.74,
+    "b": 80.7
+   },
+   "ours": {
+    "w": 93.9,
+    "b": 83.7
+   },
+   "counts": {
+    "book": 4,
+    "best": 7,
+    "good": 1,
+    "excellent": 1
+   },
+   "opponentCounts": {
+    "book": 2,
+    "good": 2,
+    "best": 5,
+    "excellent": 1,
+    "inaccuracy": 1,
+    "blunder": 1
+   },
+   "seconds": 20,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/2265366586",
+   "plies": 102,
+   "band": "over2000",
+   "truth": {
+    "w": 78.01,
+    "b": 94.06
+   },
+   "ours": {
+    "w": 75,
+    "b": 86.5
+   },
+   "counts": {
+    "book": 4,
+    "best": 4,
+    "good": 2,
+    "excellent": 1,
+    "great": 2,
+    "blunder": 1,
+    "mistake": 2,
+    "inaccuracy": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "best": 8,
+    "great": 1,
+    "miss": 1,
+    "brilliant": 2
+   },
+   "seconds": 25,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/744137960",
+   "plies": 123,
+   "band": "over2000",
+   "truth": {
+    "w": 99.5,
+    "b": 88.69
+   },
+   "ours": {
+    "w": 91.2,
+    "b": 84.3
+   },
+   "counts": {
+    "book": 5,
+    "best": 11,
+    "excellent": 4,
+    "good": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "best": 6,
+    "excellent": 5,
+    "good": 3,
+    "blunder": 1
+   },
+   "seconds": 31,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4068191936",
+   "plies": 153,
+   "band": "over2000",
+   "truth": {
+    "w": 67.34,
+    "b": 94.3
+   },
+   "ours": {
+    "w": 82.5,
+    "b": 94.3
+   },
+   "counts": {
+    "book": 5,
+    "best": 9,
+    "good": 2,
+    "excellent": 6,
+    "inaccuracy": 2,
+    "mistake": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 14,
+    "great": 1,
+    "excellent": 2,
+    "good": 4,
+    "brilliant": 1
+   },
+   "seconds": 41,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/76263614433",
+   "plies": 183,
+   "band": "over2000",
+   "truth": {
+    "w": 85.83,
+    "b": 79.33
+   },
+   "ours": {
+    "w": 89.2,
+    "b": 84.1
+   },
+   "counts": {
+    "book": 4,
+    "good": 5,
+    "best": 13,
+    "excellent": 3,
+    "great": 1,
+    "brilliant": 2,
+    "tricky": 1,
+    "inaccuracy": 1,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 4,
+    "best": 8,
+    "inaccuracy": 5,
+    "good": 3,
+    "great": 5,
+    "blunder": 2
+   },
+   "seconds": 53,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5065765327",
+   "plies": 216,
+   "band": "over2000",
+   "truth": {
+    "w": 40.55,
+    "b": 93.08
+   },
+   "ours": {
+    "w": 80,
+    "b": 91.4
+   },
+   "counts": {
+    "book": 5,
+    "best": 21,
+    "good": 3,
+    "inaccuracy": 2,
+    "blunder": 1,
+    "mistake": 3,
+    "excellent": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 3,
+    "best": 25,
+    "great": 1,
+    "inaccuracy": 2,
+    "brilliant": 1,
+    "miss": 1
+   },
+   "seconds": 72,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/102275134221",
+   "plies": 237,
+   "band": "over2000",
+   "truth": {
+    "w": 80.03,
+    "b": 86.56
+   },
+   "ours": {
+    "w": 83.1,
+    "b": 86.6
+   },
+   "counts": {
+    "book": 3,
+    "good": 3,
+    "excellent": 6,
+    "best": 15,
+    "inaccuracy": 7,
+    "blunder": 2,
+    "mistake": 1,
+    "great": 3
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 2,
+    "best": 14,
+    "great": 1,
+    "mistake": 3,
+    "inaccuracy": 3,
+    "good": 4,
+    "brilliant": 6,
+    "tricky": 2
+   },
+   "seconds": 71,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/184402711117",
+   "plies": 273,
+   "band": "over2000",
+   "truth": {
+    "w": 93.45,
+    "b": 85.37
+   },
+   "ours": {
+    "w": 88.5,
+    "b": 87.5
+   },
+   "counts": {
+    "book": 3,
+    "excellent": 9,
+    "best": 23,
+    "brilliant": 7,
+    "mistake": 1,
+    "tricky": 1,
+    "inaccuracy": 2
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 7,
+    "best": 19,
+    "good": 5,
+    "mistake": 2,
+    "inaccuracy": 6,
+    "great": 1,
+    "tricky": 1
+   },
+   "seconds": 82,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3315100851",
+   "plies": 282,
+   "band": "over2000",
+   "truth": {
+    "w": 94.78,
+    "b": 89.91
+   },
+   "ours": {
+    "w": 75.9,
+    "b": 83.7
+   },
+   "counts": {
+    "book": 5,
+    "excellent": 4,
+    "great": 5,
+    "best": 18,
+    "good": 2,
+    "brilliant": 5,
+    "mistake": 4,
+    "miss": 2,
+    "inaccuracy": 1,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 23,
+    "great": 3,
+    "good": 2,
+    "excellent": 4,
+    "inaccuracy": 4,
+    "mistake": 3,
+    "brilliant": 3,
+    "miss": 1
+   },
+   "seconds": 83,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3433258003",
+   "plies": 330,
+   "band": "over2000",
+   "truth": {
+    "w": 74.73,
+    "b": 93.25
+   },
+   "ours": {
+    "w": 82,
+    "b": 88
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 6,
+    "best": 23,
+    "good": 6,
+    "tricky": 2,
+    "inaccuracy": 6,
+    "mistake": 6,
+    "great": 2
+   },
+   "opponentCounts": {
+    "book": 5,
+    "best": 21,
+    "excellent": 6,
+    "good": 7,
+    "great": 1,
+    "inaccuracy": 4,
+    "brilliant": 8,
+    "miss": 2,
+    "tricky": 1
+   },
+   "seconds": 99,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/141895918040",
+   "plies": 351,
+   "band": "over2000",
+   "truth": {
+    "w": 82.79,
+    "b": 82.96
+   },
+   "ours": {
+    "w": 83.3,
+    "b": 80.5
+   },
+   "counts": {
+    "book": 4,
+    "good": 8,
+    "best": 21,
+    "excellent": 12,
+    "great": 7,
+    "inaccuracy": 2,
+    "blunder": 3,
+    "tricky": 1,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 9,
+    "best": 25,
+    "inaccuracy": 2,
+    "good": 7,
+    "great": 3,
+    "mistake": 1,
+    "brilliant": 3,
+    "miss": 4
+   },
+   "seconds": 103,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/21157888035",
+   "plies": 381,
+   "band": "over2000",
+   "truth": {
+    "w": 98.03,
+    "b": 87.77
+   },
+   "ours": {
+    "w": 90.4,
+    "b": 85.2
+   },
+   "counts": {
+    "book": 5,
+    "best": 33,
+    "inaccuracy": 3,
+    "great": 2,
+    "excellent": 3,
+    "good": 11,
+    "miss": 2,
+    "brilliant": 5
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 5,
+    "tricky": 2,
+    "great": 8,
+    "best": 27,
+    "good": 5,
+    "inaccuracy": 5,
+    "mistake": 4,
+    "brilliant": 2,
+    "blunder": 1
+   },
+   "seconds": 129,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/112023809929",
+   "plies": 411,
+   "band": "over2000",
+   "truth": {
+    "w": 90.05,
+    "b": 86.35
+   },
+   "ours": {
+    "w": 85.9,
+    "b": 82.7
+   },
+   "counts": {
+    "book": 4,
+    "best": 37,
+    "excellent": 9,
+    "inaccuracy": 3,
+    "great": 8,
+    "good": 3,
+    "brilliant": 1,
+    "mistake": 3,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 32,
+    "excellent": 10,
+    "good": 8,
+    "great": 5,
+    "inaccuracy": 2,
+    "brilliant": 3,
+    "miss": 3,
+    "mistake": 1,
+    "blunder": 1
+   },
+   "seconds": 127,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/10199555177",
+   "plies": 438,
+   "band": "over2000",
+   "truth": {
+    "w": 89.41,
+    "b": 95.01
+   },
+   "ours": {
+    "w": 83.4,
+    "b": 87.4
+   },
+   "counts": {
+    "book": 5,
+    "best": 27,
+    "good": 6,
+    "great": 1,
+    "excellent": 6,
+    "inaccuracy": 7,
+    "brilliant": 15,
+    "mistake": 3,
+    "miss": 3
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 12,
+    "best": 36,
+    "mistake": 3,
+    "inaccuracy": 3,
+    "excellent": 9,
+    "great": 6,
+    "blunder": 1
+   },
+   "seconds": 133,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/28666869735",
+   "plies": 471,
+   "band": "over2000",
+   "truth": {
+    "w": 88.12,
+    "b": 83.81
+   },
+   "ours": {
+    "w": 83.4,
+    "b": 84
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 7,
+    "best": 35,
+    "good": 6,
+    "brilliant": 11,
+    "mistake": 5,
+    "inaccuracy": 4,
+    "miss": 2,
+    "tricky": 1,
+    "great": 4
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 6,
+    "best": 37,
+    "good": 7,
+    "inaccuracy": 6,
+    "mistake": 5,
+    "great": 10,
+    "tricky": 2,
+    "blunder": 2
+   },
+   "seconds": 155,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/147433403865",
+   "plies": 495,
+   "band": "over2000",
+   "truth": {
+    "w": 85.49,
+    "b": 83.67
+   },
+   "ours": {
+    "w": 89.7,
+    "b": 88.9
+   },
+   "counts": {
+    "book": 5,
+    "best": 33,
+    "brilliant": 11,
+    "good": 9,
+    "great": 3,
+    "excellent": 8,
+    "inaccuracy": 10,
+    "mistake": 3,
+    "tricky": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 31,
+    "good": 10,
+    "excellent": 9,
+    "great": 15,
+    "inaccuracy": 10,
+    "mistake": 1,
+    "blunder": 2
+   },
+   "seconds": 151,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/154521997295",
+   "plies": 522,
+   "band": "over2000",
+   "truth": {
+    "w": 87.85,
+    "b": 90.51
+   },
+   "ours": {
+    "w": 88.4,
+    "b": 89.3
+   },
+   "counts": {
+    "book": 4,
+    "best": 46,
+    "excellent": 6,
+    "tricky": 1,
+    "good": 6,
+    "inaccuracy": 5,
+    "brilliant": 4,
+    "miss": 1,
+    "mistake": 2,
+    "great": 11,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 50,
+    "excellent": 8,
+    "great": 6,
+    "inaccuracy": 6,
+    "good": 6,
+    "tricky": 2,
+    "mistake": 2,
+    "brilliant": 2,
+    "miss": 1
+   },
+   "seconds": 163,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/116093494705",
+   "plies": 555,
+   "band": "over2000",
+   "truth": {
+    "w": 88.85,
+    "b": 88.65
+   },
+   "ours": {
+    "w": 86.3,
+    "b": 83.6
+   },
+   "counts": {
+    "book": 5,
+    "best": 34,
+    "good": 16,
+    "excellent": 15,
+    "inaccuracy": 6,
+    "great": 12,
+    "mistake": 3,
+    "miss": 1,
+    "blunder": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 18,
+    "best": 37,
+    "great": 7,
+    "mistake": 4,
+    "good": 9,
+    "inaccuracy": 6,
+    "brilliant": 5,
+    "miss": 2
+   },
+   "seconds": 169,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-3.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/59246382277",
+   "plies": 21,
+   "band": "over2000",
+   "truth": {
+    "w": 100,
+    "b": 100
+   },
+   "ours": {
+    "w": 95.1,
+    "b": 95.1
+   },
+   "counts": {
+    "book": 4
+   },
+   "opponentCounts": {
+    "book": 3
+   },
+   "seconds": 1,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/2921778897",
+   "plies": 51,
+   "band": "over2000",
+   "truth": {
+    "w": 97.82,
+    "b": 77.02
+   },
+   "ours": {
+    "w": 95.1,
+    "b": 81.7
+   },
+   "counts": {
+    "book": 4,
+    "best": 4,
+    "good": 1
+   },
+   "opponentCounts": {
+    "book": 2,
+    "good": 3,
+    "best": 2,
+    "blunder": 1
+   },
+   "seconds": 12,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/141669839690",
+   "plies": 75,
+   "band": "over2000",
+   "truth": {
+    "w": 93.54,
+    "b": 78.57
+   },
+   "ours": {
+    "w": 84.3,
+    "b": 65.5
+   },
+   "counts": {
+    "book": 4,
+    "good": 1,
+    "best": 3,
+    "brilliant": 4,
+    "miss": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 3,
+    "great": 1,
+    "mistake": 2,
+    "excellent": 2,
+    "blunder": 1
+   },
+   "seconds": 19,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3871150713",
+   "plies": 108,
+   "band": "over2000",
+   "truth": {
+    "w": 59.38,
+    "b": 99.05
+   },
+   "ours": {
+    "w": 88.9,
+    "b": 95.1
+   },
+   "counts": {
+    "book": 5,
+    "brilliant": 1,
+    "best": 5,
+    "good": 3,
+    "inaccuracy": 2,
+    "blunder": 1,
+    "tricky": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 3,
+    "best": 7,
+    "great": 1,
+    "inaccuracy": 1,
+    "brilliant": 3
+   },
+   "seconds": 28,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/1362366069",
+   "plies": 126,
+   "band": "over2000",
+   "truth": {
+    "w": 72.09,
+    "b": 92.43
+   },
+   "ours": {
+    "w": 83.6,
+    "b": 89.4
+   },
+   "counts": {
+    "book": 4,
+    "best": 9,
+    "excellent": 1,
+    "great": 1,
+    "blunder": 1,
+    "mistake": 1,
+    "inaccuracy": 2,
+    "good": 2
+   },
+   "opponentCounts": {
+    "book": 2,
+    "best": 8,
+    "great": 1,
+    "mistake": 1,
+    "brilliant": 5,
+    "excellent": 1,
+    "inaccuracy": 1,
+    "good": 1,
+    "tricky": 1
+   },
+   "seconds": 36,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5958202982",
+   "plies": 153,
+   "band": "over2000",
+   "truth": {
+    "w": 98.5,
+    "b": 50.46
+   },
+   "ours": {
+    "w": 89.3,
+    "b": 85.9
+   },
+   "counts": {
+    "book": 4,
+    "tricky": 1,
+    "excellent": 2,
+    "great": 1,
+    "inaccuracy": 3,
+    "best": 8,
+    "mistake": 1,
+    "brilliant": 6
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 7,
+    "excellent": 1,
+    "great": 3,
+    "good": 4,
+    "mistake": 1,
+    "tricky": 1,
+    "blunder": 1,
+    "inaccuracy": 3
+   },
+   "seconds": 43,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/96134098407",
+   "plies": 183,
+   "band": "over2000",
+   "truth": {
+    "w": 88.16,
+    "b": 81.65
+   },
+   "ours": {
+    "w": 78.3,
+    "b": 77.8
+   },
+   "counts": {
+    "book": 4,
+    "best": 10,
+    "excellent": 4,
+    "good": 1,
+    "inaccuracy": 1,
+    "great": 2,
+    "brilliant": 6,
+    "miss": 3
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 4,
+    "best": 12,
+    "great": 2,
+    "mistake": 2,
+    "good": 4,
+    "blunder": 2,
+    "inaccuracy": 1
+   },
+   "seconds": 53,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/72555870169",
+   "plies": 216,
+   "band": "over2000",
+   "truth": {
+    "w": 74.57,
+    "b": 84.82
+   },
+   "ours": {
+    "w": 82,
+    "b": 94.8
+   },
+   "counts": {
+    "book": 3,
+    "best": 18,
+    "excellent": 5,
+    "brilliant": 1,
+    "inaccuracy": 4,
+    "blunder": 2,
+    "tricky": 1,
+    "great": 1,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "book": 2,
+    "good": 3,
+    "best": 20,
+    "excellent": 1,
+    "inaccuracy": 4,
+    "brilliant": 6
+   },
+   "seconds": 63,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/5135867043",
+   "plies": 240,
+   "band": "over2000",
+   "truth": {
+    "w": 95.11,
+    "b": 98.47
+   },
+   "ours": {
+    "w": 87.6,
+    "b": 93.3
+   },
+   "counts": {
+    "book": 4,
+    "best": 16,
+    "excellent": 9,
+    "great": 4,
+    "good": 4,
+    "brilliant": 1,
+    "blunder": 1,
+    "inaccuracy": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "best": 21,
+    "great": 5,
+    "good": 3,
+    "excellent": 4,
+    "inaccuracy": 1,
+    "brilliant": 1
+   },
+   "seconds": 69,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/145619370605",
+   "plies": 273,
+   "band": "over2000",
+   "truth": {
+    "w": 88.83,
+    "b": 84.7
+   },
+   "ours": {
+    "w": 90.2,
+    "b": 88.4
+   },
+   "counts": {
+    "book": 3,
+    "excellent": 7,
+    "good": 7,
+    "great": 2,
+    "best": 15,
+    "brilliant": 4,
+    "inaccuracy": 6,
+    "mistake": 1,
+    "tricky": 1
+   },
+   "opponentCounts": {
+    "book": 1,
+    "best": 15,
+    "great": 5,
+    "excellent": 6,
+    "inaccuracy": 5,
+    "good": 11,
+    "mistake": 1,
+    "blunder": 1
+   },
+   "seconds": 85,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/2690973885",
+   "plies": 291,
+   "band": "over2000",
+   "truth": {
+    "w": 85.79,
+    "b": 81.25
+   },
+   "ours": {
+    "w": 83,
+    "b": 83.7
+   },
+   "counts": {
+    "book": 4,
+    "good": 7,
+    "best": 16,
+    "mistake": 1,
+    "excellent": 4,
+    "great": 2,
+    "inaccuracy": 3,
+    "brilliant": 9,
+    "miss": 3
+   },
+   "opponentCounts": {
+    "book": 4,
+    "excellent": 6,
+    "inaccuracy": 9,
+    "great": 4,
+    "good": 6,
+    "best": 14,
+    "mistake": 3,
+    "tricky": 1,
+    "blunder": 1
+   },
+   "seconds": 85,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/3697738676",
+   "plies": 333,
+   "band": "over2000",
+   "truth": {
+    "w": 85.66,
+    "b": 88.25
+   },
+   "ours": {
+    "w": 80.4,
+    "b": 81.3
+   },
+   "counts": {
+    "book": 4,
+    "best": 28,
+    "tricky": 1,
+    "excellent": 4,
+    "inaccuracy": 4,
+    "good": 3,
+    "mistake": 3,
+    "great": 3,
+    "brilliant": 3,
+    "miss": 3
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 24,
+    "excellent": 5,
+    "good": 4,
+    "great": 4,
+    "brilliant": 5,
+    "inaccuracy": 4,
+    "miss": 2,
+    "blunder": 3
+   },
+   "seconds": 110,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/102882094761",
+   "plies": 357,
+   "band": "over2000",
+   "truth": {
+    "w": 90.69,
+    "b": 84.5
+   },
+   "ours": {
+    "w": 89.7,
+    "b": 87.3
+   },
+   "counts": {
+    "book": 2,
+    "excellent": 6,
+    "good": 10,
+    "great": 7,
+    "best": 25,
+    "inaccuracy": 2,
+    "brilliant": 5,
+    "miss": 1,
+    "tricky": 1,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "book": 4,
+    "best": 21,
+    "excellent": 7,
+    "inaccuracy": 7,
+    "great": 9,
+    "good": 6,
+    "mistake": 2,
+    "brilliant": 2,
+    "blunder": 1
+   },
+   "seconds": 119,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/39134369217",
+   "plies": 381,
+   "band": "over2000",
+   "truth": {
+    "w": 83.88,
+    "b": 77.59
+   },
+   "ours": {
+    "w": 84.4,
+    "b": 82.6
+   },
+   "counts": {
+    "book": 3,
+    "good": 6,
+    "best": 35,
+    "excellent": 8,
+    "inaccuracy": 3,
+    "brilliant": 5,
+    "miss": 3,
+    "mistake": 1
+   },
+   "opponentCounts": {
+    "book": 2,
+    "excellent": 6,
+    "best": 39,
+    "great": 2,
+    "good": 5,
+    "inaccuracy": 2,
+    "tricky": 1,
+    "mistake": 3,
+    "blunder": 3
+   },
+   "seconds": 118,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/1635471939",
+   "plies": 417,
+   "band": "over2000",
+   "truth": {
+    "w": 86.83,
+    "b": 93.15
+   },
+   "ours": {
+    "w": 92.6,
+    "b": 93.5
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 9,
+    "best": 41,
+    "inaccuracy": 8,
+    "good": 6,
+    "great": 1,
+    "tricky": 1
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 6,
+    "best": 38,
+    "brilliant": 12,
+    "inaccuracy": 4,
+    "good": 5,
+    "tricky": 1
+   },
+   "seconds": 128,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/130106319209",
+   "plies": 447,
+   "band": "over2000",
+   "truth": {
+    "w": 81.47,
+    "b": 79.76
+   },
+   "ours": {
+    "w": 77,
+    "b": 81.9
+   },
+   "counts": {
+    "book": 5,
+    "best": 30,
+    "tricky": 2,
+    "good": 5,
+    "inaccuracy": 4,
+    "excellent": 7,
+    "great": 8,
+    "miss": 7,
+    "mistake": 2,
+    "brilliant": 5
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 8,
+    "best": 24,
+    "great": 13,
+    "excellent": 9,
+    "inaccuracy": 9,
+    "brilliant": 1,
+    "blunder": 4,
+    "mistake": 3
+   },
+   "seconds": 137,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/116696486289",
+   "plies": 474,
+   "band": "over2000",
+   "truth": {
+    "w": 93.13,
+    "b": 93.8
+   },
+   "ours": {
+    "w": 90,
+    "b": 91.5
+   },
+   "counts": {
+    "book": 5,
+    "best": 35,
+    "good": 7,
+    "inaccuracy": 4,
+    "excellent": 6,
+    "mistake": 3,
+    "great": 18,
+    "brilliant": 1
+   },
+   "opponentCounts": {
+    "book": 5,
+    "good": 8,
+    "best": 40,
+    "excellent": 10,
+    "inaccuracy": 5,
+    "great": 7,
+    "brilliant": 3,
+    "mistake": 1
+   },
+   "seconds": 143,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4771508609",
+   "plies": 498,
+   "band": "over2000",
+   "truth": {
+    "w": 94.8,
+    "b": 90.48
+   },
+   "ours": {
+    "w": 88.6,
+    "b": 90.3
+   },
+   "counts": {
+    "book": 4,
+    "excellent": 16,
+    "best": 42,
+    "great": 7,
+    "good": 4,
+    "brilliant": 6,
+    "mistake": 2,
+    "inaccuracy": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "best": 47,
+    "great": 9,
+    "excellent": 13,
+    "good": 4,
+    "inaccuracy": 4,
+    "brilliant": 2,
+    "blunder": 1
+   },
+   "seconds": 165,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/16764960239",
+   "plies": 525,
+   "band": "over2000",
+   "truth": {
+    "w": 90.56,
+    "b": 97.83
+   },
+   "ours": {
+    "w": 85.1,
+    "b": 91.4
+   },
+   "counts": {
+    "book": 3,
+    "excellent": 19,
+    "best": 41,
+    "great": 7,
+    "good": 9,
+    "tricky": 2,
+    "mistake": 5,
+    "inaccuracy": 2
+   },
+   "opponentCounts": {
+    "book": 3,
+    "excellent": 16,
+    "best": 43,
+    "great": 5,
+    "inaccuracy": 5,
+    "good": 7,
+    "brilliant": 8
+   },
+   "seconds": 164,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
+   "setSha": "unknown",
+   "duplicateCount": 0
+  },
+  {
+   "url": "https://www.chess.com/game/live/4720959510",
+   "plies": 558,
+   "band": "over2000",
+   "truth": {
+    "w": 75.68,
+    "b": 87.72
+   },
+   "ours": {
+    "w": 82.9,
+    "b": 83.1
+   },
+   "counts": {
+    "book": 5,
+    "inaccuracy": 8,
+    "best": 44,
+    "good": 12,
+    "mistake": 2,
+    "great": 3,
+    "excellent": 8,
+    "blunder": 3,
+    "brilliant": 5,
+    "miss": 3
+   },
+   "opponentCounts": {
+    "book": 3,
+    "good": 11,
+    "best": 42,
+    "inaccuracy": 8,
+    "brilliant": 4,
+    "excellent": 17,
+    "miss": 4,
+    "mistake": 2,
+    "great": 2
+   },
+   "seconds": 182,
+   "cohort": "hikaru-b2",
+   "source": "kaggle-b2s1/results-4.json",
+   "codeSha": "kaggle-provenance-mxwdb926",
+   "buildId": "mxwdb926-provenance",
+   "provenance": "kaggle-colab, bundle md5 2aad942849cbc90d verified by the launch cell",
+   "flags": [],
+   "excludedFromAggregate": false,
+   "codeGeneration": "gen-kaggle-provenance-mxwdb926",
+   "frozenBuildEligible": true,
    "setSha": "unknown",
    "duplicateCount": 0
   },
