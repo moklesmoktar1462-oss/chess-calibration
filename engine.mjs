@@ -32,7 +32,7 @@ export async function createEngine() {
     send('uci');
     await waitFor((l) => l.startsWith('uciok'), 20000);
     send('setoption name Threads value 1');
-    send('setoption name Hash value 32');
+    send('setoption name Hash value 16');
     send('isready');
     await waitFor((l) => l === 'readyok', 20000);
 

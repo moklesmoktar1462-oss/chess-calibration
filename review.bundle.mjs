@@ -1,4 +1,5 @@
-export const BUNDLE_BUILD = "mxwdb926";
+export const BUNDLE_BUILD = "mxy18book";
+export const BUNDLE_SETTINGS = {"depth":18,"movetime":900,"hash":16,"threads":1,"skill":20};
 // src/reviewcli.ts
 import { readFileSync } from "node:fs";
 
@@ -3477,9 +3478,10 @@ function toWhite(fen, result) {
 }
 
 // src/grade.ts
-var K_CHESSCOM = 45e-4;
+var K_CHESSCOM = 368208e-8;
 function curveFor(rating) {
-  return K_CHESSCOM;
+  const R = Math.max(1e3, Math.min(2500, rating || 2e3));
+  return 4e-3 * (0.0685 * R - 12) / 100;
 }
 function expectedPoints(cp, mate, rating) {
   if (mate !== void 0 && mate !== null) return mate > 0 ? 1 : 0;
@@ -3492,16 +3494,18 @@ function gradeMove(input) {
   const rating = input.rating ?? 1200;
   if (book && loss < 0.05) return "book";
   const lenient = rating <= 1200;
-  const onlyGoodMove = onlyMove && isBest && epAfter >= 0.55 && epBefore <= 0.9;
-  if ((isBest || loss < 0.02) && sacrifice && epAfter >= (lenient ? 0.4 : 0.45) && epBefore <= (lenient ? 0.95 : 0.9) || onlyGoodMove) {
+  const onlyGoodMove = false;
+  if (isBest && sacrifice && epAfter >= 0.55 && epBefore <= 0.9 || onlyGoodMove) {
     return "brilliant";
   }
   const turnedItAround = epBefore < 0.5 && epAfter >= 0.5;
   const tookTheLead = epBefore >= 0.5 && epBefore < 0.8 && epAfter >= 0.8;
   const bigSwing = rating <= 1200 && epAfter - epBefore >= 0.08;
-  const equalBest = loss <= 5e-3;
+  const equalBest = false;
   if (isBest || equalBest) {
-    if ((onlyMove || turnedItAround || tookTheLead || bigSwing) && epBefore < 0.95) return "great";
+    const keyMoment = epAfter >= 0.47 && epBefore < 0.9;
+    const tagged = turnedItAround || tookTheLead || bigSwing || onlyMove && keyMoment;
+    if (tagged && keyMoment) return "great";
     return "best";
   }
   const winningBefore = epBefore >= 0.7;
@@ -3512,12 +3516,45 @@ function gradeMove(input) {
   if (loss < 0.1) return lostTheChance || missedWin ? "miss" : trap ? "tricky" : "inaccuracy";
   if (loss < 0.2) return lostTheChance || missedWin ? "miss" : "mistake";
   if (lostTheChance || missedWin) return "miss";
+  if (!allowsMate && !losesMaterial) return "mistake";
   return "blunder";
 }
 function calibrateAccuracy(raw, rating) {
   const clamp = (value) => Math.max(0, Math.min(100, value));
   const shift = rating < 900 ? -10.5 : rating < 1e3 ? -8.2 : rating < 1600 ? -7.8 : rating < 2e3 ? -7 : -4.9;
   return Math.round(clamp(raw + shift) * 10) / 10;
+}
+function caps2MoveScore(p, b, pm, bm, floor) {
+  if (pm != null && bm != null && pm === bm) return 100;
+  if (bm != null && bm > 0 && pm != null && pm < 0) return floor;
+  if (bm != null && bm > 0 && pm != null && pm > 0 && pm > bm) {
+    return Math.abs(pm - bm) <= (bm <= 1 ? 1 : 2) ? 80 : 70;
+  }
+  if (pm != null && pm < 0 && !(bm != null && bm < 0)) return b <= -50 ? 70 : b > -50 && b <= -10 ? 30 : floor;
+  if (bm != null && bm < 0 && (pm == null || pm > 0)) return 100;
+  if (bm != null && bm > 0 && pm == null) return p >= 50 ? 70 : p >= 10 ? 30 : floor;
+  const delta = b - p;
+  const x = Math.min(Math.abs(p), 20);
+  const t1 = 0.579 - 0.138 * x + 0.0187 * x * x;
+  const t2 = 1.5 - 0.0699 * x + 0.0265 * x * x;
+  const t3 = 3.57 + 0.0291 * x + 0.0279 * x * x;
+  let score;
+  if (delta <= 0) score = 100;
+  else if (delta <= t1) score = 100 - 20 * delta / t1;
+  else if (delta <= t2) score = 80 - 50 * (delta - t1) / (t2 - t1);
+  else if (delta <= t3) score = 30 - 80 * (delta - t2) / (t3 - t2);
+  else score = Math.max(floor, -50 - (delta - t3) / (2.1401 * (t3 - t2)) * (50 + Math.abs(floor)));
+  if (p >= 30) score = Math.max(score, 30);
+  else if (p >= 10) score = Math.max(score, 80);
+  else if (p >= 6) score = Math.max(score, 30);
+  else if (p >= 5 || p <= -25 && b >= -10) score = Math.max(score, -50);
+  else if (p <= -20 && b >= -15) score = Math.max(score, 30);
+  else if (p > -30) {
+  } else score = Math.max(score, 0);
+  return Math.max(0, Math.min(100, score));
+}
+function caps2NextFloor(floor) {
+  return Math.min(floor + (Math.abs(floor) - 50) * 0.25, -50);
 }
 function accuracyFromCounts(counts, total) {
   if (!total) return 0;
@@ -3551,7 +3588,15 @@ function sansOf(pgn2) {
 var index = null;
 var building = null;
 function positionKey(fen) {
-  return fen.split(" ").slice(0, 4).join(" ");
+  const base = fen.split(" ").slice(0, 4).join(" ");
+  let h1 = 2166136261;
+  let h2 = 2654435769;
+  for (let i = 0; i < base.length; i += 1) {
+    const c = base.charCodeAt(i);
+    h1 = Math.imul(h1 ^ c, 16777619) >>> 0;
+    h2 = Math.imul(h2 ^ c, 2246822519) >>> 0;
+  }
+  return h1.toString(36) + "-" + h2.toString(36);
 }
 function build(lines) {
   const out = /* @__PURE__ */ new Map();
@@ -3589,9 +3634,33 @@ function build(lines) {
   }
   return out;
 }
+var shipped = null;
+async function loadShipped() {
+  if (shipped) return shipped;
+  try {
+    const response = await fetch("book.json");
+    if (!response.ok) return null;
+    const data = await response.json();
+    const out = /* @__PURE__ */ new Map();
+    for (const [key, value] of Object.entries(data)) {
+      const moves = /* @__PURE__ */ new Map();
+      for (const uci of value.m ?? []) moves.set(uci, 1);
+      out.set(key, { moves, name: value.n ?? "", eco: value.e ?? "", plies: 1 });
+    }
+    shipped = out;
+    return shipped;
+  } catch (error) {
+    return null;
+  }
+}
 async function loadBook() {
   if (index) return index;
   if (building) return building;
+  const fast = await loadShipped();
+  if (fast) {
+    index = fast;
+    return index;
+  }
   building = loadOpenings().then((data) => {
     index = build(data.lines);
     return index;
@@ -3694,6 +3763,93 @@ var COMMON_FIRST_MOVES = /* @__PURE__ */ new Set([
   "c3",
   "b6"
 ]);
+function materialOf(fen) {
+  const board = fen.split(" ")[0];
+  let white = 0;
+  let black = 0;
+  for (const ch of board) {
+    const lower = ch.toLowerCase();
+    if (PIECE_VALUE[lower] === void 0) continue;
+    if (ch === lower) black += PIECE_VALUE[lower];
+    else white += PIECE_VALUE[lower];
+  }
+  return (white - black) / 100;
+}
+var STRONG_SEE = 200;
+function seeOf(board, from, to) {
+  const target = board.get(to);
+  if (!target || target.type === "k") return -9999;
+  const gain = PIECE_VALUE[target.type] ?? 0;
+  const next = new Chess(board.fen());
+  let move;
+  try {
+    move = next.move({ from, to, promotion: "q" });
+  } catch (error) {
+    return gain;
+  }
+  if (!move) return gain;
+  let bestReply = 0;
+  for (const reply of next.moves({ verbose: true })) {
+    if (reply.to !== to || !reply.captured || reply.captured === "k") continue;
+    const value = seeOf(next, reply.from, to);
+    if (value > bestReply) bestReply = value;
+  }
+  return gain - bestReply;
+}
+function withTurn(fen, color) {
+  const parts = fen.split(" ");
+  parts[1] = color;
+  parts[3] = "-";
+  return parts.join(" ");
+}
+function seeMap(fen, by) {
+  const board = new Chess(withTurn(fen, by));
+  const map = /* @__PURE__ */ new Map();
+  for (const move of board.moves({ verbose: true })) {
+    if (!move.captured || move.captured === "k") continue;
+    const value = seeOf(board, move.from, move.to);
+    const current = map.get(move.to);
+    if (current === void 0 || value > current) map.set(move.to, value);
+  }
+  return map;
+}
+function strongThreats(fen, side) {
+  const board = new Chess(fen);
+  const threats = /* @__PURE__ */ new Map();
+  const see = seeMap(fen, side === "w" ? "b" : "w");
+  for (const row of board.board()) {
+    for (const square of row) {
+      if (!square || square.color !== side || square.type === "k") continue;
+      const value = see.get(square.square);
+      if (value !== void 0 && value >= STRONG_SEE) {
+        threats.set(square.square, PIECE_VALUE[square.type] ?? 0);
+      }
+    }
+  }
+  return threats;
+}
+function hasSafeSquare(fen, side, square) {
+  const opponent = side === "w" ? "b" : "w";
+  const board = new Chess(withTurn(fen, side));
+  for (const move of board.moves({ verbose: true })) {
+    if (move.from !== square) continue;
+    const next = new Chess(withTurn(fen, side));
+    let played;
+    try {
+      played = next.move({ from: move.from, to: move.to, promotion: "q" });
+    } catch (error) {
+      continue;
+    }
+    if (!played) continue;
+    if (!next.isAttacked(move.to, opponent)) return true;
+    const gain = played.captured ? PIECE_VALUE[played.captured] ?? 0 : 0;
+    const oppSee = seeMap(next.fen(), opponent).get(move.to);
+    if (oppSee === void 0) return true;
+    const ourLoss = Math.max(0, oppSee - gain);
+    if (gain - ourLoss >= 0) return true;
+  }
+  return false;
+}
 function isSacrifice(fenBefore, san) {
   const game = new Chess(fenBefore);
   let move;
@@ -3703,24 +3859,41 @@ function isSacrifice(fenBefore, san) {
     return false;
   }
   if (!move) return false;
-  const fenAfter = game.fen();
   const moved = game.get(move.to);
   if (!moved) return false;
-  const movedValue = PIECE_VALUE[moved.type] ?? 0;
-  if (movedValue < 300) return false;
-  const takenValue = move.captured ? PIECE_VALUE[move.captured] ?? 0 : 0;
-  if (takenValue >= movedValue - 100) return false;
-  const opponentMoves = game.moves({ verbose: true });
-  const captures = opponentMoves.filter((m) => m.to === move.to && m.captured);
-  if (!captures.length) return false;
-  const cheapest = Math.min(...captures.map((m) => PIECE_VALUE[m.piece] ?? 999));
-  if (cheapest >= movedValue) return false;
-  const reply = new Chess(fenAfter);
-  reply.move(captures[0].san);
-  const recaptures = reply.moves({ verbose: true }).filter((m) => m.to === move.to && m.captured);
-  if (!recaptures.length) return takenValue < movedValue - 100;
-  const gain = PIECE_VALUE[captures[0].captured] ?? 0;
-  return gain < movedValue - 100;
+  const side = moved.color;
+  const opponent = side === "w" ? "b" : "w";
+  const fenAfter = game.fen();
+  const captured = move.captured ? PIECE_VALUE[move.captured] ?? 0 : 0;
+  if (moved.type !== "p" && moved.type !== "k") {
+    const oppSee = seeMap(fenAfter, opponent).get(move.to) ?? -9999;
+    if (oppSee > captured && oppSee >= STRONG_SEE && hasSafeSquare(fenBefore, side, move.from)) return true;
+  }
+  const before = strongThreats(fenBefore, side);
+  const after = strongThreats(fenAfter, side);
+  let ignored = null;
+  for (const [square, value] of after) {
+    if (square === move.to || !before.has(square)) continue;
+    if (!ignored || value > ignored.value) ignored = { square, value };
+    else if (value === ignored.value) ignored = null;
+  }
+  if (ignored) {
+    const movedValue = PIECE_VALUE[moved.type] ?? 0;
+    const savedAsMuch = before.has(move.from) && movedValue >= ignored.value;
+    const trapped = !hasSafeSquare(fenAfter, side, ignored.square);
+    if (!savedAsMuch && !trapped && captured < ignored.value) return true;
+  }
+  let indirect = null;
+  for (const [square, value] of after) {
+    if (square === move.to || before.has(square)) continue;
+    if (!indirect || value > indirect.value) indirect = { square, value };
+    else if (value === indirect.value) indirect = null;
+  }
+  if (indirect) {
+    const trapped = !hasSafeSquare(fenAfter, side, indirect.square);
+    if (!trapped && captured < indirect.value) return true;
+  }
+  return false;
 }
 function seeGain(fen, from, to) {
   const game = new Chess(fen);
@@ -3933,6 +4106,9 @@ async function reviewGame(engine, options) {
   const winPercents = evals.map((point) => expectedPoints(point.cp, point.mate, rating) * 100);
   const moves = [];
   const allMoves = [];
+  const caps2Scores = { w: [], b: [] };
+  const caps2Floor = { w: -100, b: -100 };
+  const caps2Bad = { w: 0, b: 0 };
   const losses = [];
   const counts = {};
   const oppCounts = {};
@@ -3998,6 +4174,19 @@ async function reviewGame(engine, options) {
       losesMaterial,
       rating: moverRating
     });
+    if (label !== "book" && label !== "forced" && materialOf(fens[i]) * moverSign > -3) {
+      const playedMate = after.mate != null ? after.mate * moverSign : null;
+      const bestMate = before.mate != null ? before.mate * moverSign : null;
+      const playedPawns = after.cp * moverSign / 100;
+      const bestPawns = before.cp * moverSign / 100;
+      const x = Math.min(Math.abs(playedPawns), 20);
+      const t3 = 3.57 + 0.0291 * x + 0.0279 * x * x;
+      if (bestPawns - playedPawns > t3) {
+        caps2Bad[mover] += 1;
+        if (caps2Bad[mover] >= 2) caps2Floor[mover] = caps2NextFloor(caps2Floor[mover]);
+      }
+      caps2Scores[mover].push(caps2MoveScore(playedPawns, bestPawns, playedMate, bestMate, caps2Floor[mover]));
+    }
     options.onMoveFeatures?.({
       ply: i,
       san: move.san,
