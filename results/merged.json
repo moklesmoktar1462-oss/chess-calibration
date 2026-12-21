@@ -1,7 +1,7 @@
 {
  "model": "book-v1",
  "note": "Calibration measurements, not evidence of model improvement. Rows are partitioned by buildId and codeGeneration; never average across builds. Only buildId mxwdb926 rows are frozen-build eligible (frozenBuildEligible=true). Kaggle/Colab rows are labelled gen-kaggle-old-review-* because they ran the OLD review code, whatever their file dates suggest; they are corpus, not frozen-build evidence.",
- "mergedAt": "2026-12-21T10:13:04.291Z",
+ "mergedAt": "2026-12-21T10:21:08.017Z",
  "totals": {
   "rows": 13120,
   "distinctGames": 13120,
