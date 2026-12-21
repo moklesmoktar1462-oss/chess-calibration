@@ -1,7 +1,7 @@
 // Sharded calibration runner: node run.mjs --shard K --shards N [--set file] [--out file] [--limit n]
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { reviewGame } from './review.bundle.mjs';
+import { reviewGame, loadBook } from './review.bundle.mjs';
 import { createEngine } from './engine.mjs';
 
 const argv = process.argv.slice(2);
@@ -37,6 +37,11 @@ const engineSha = createHash('sha256').update(readFileSync(new URL('./engine.mjs
 const setSha = createHash('sha256').update(setBytes).digest('hex').slice(0, 16);
 const stamp = { codeSha, buildId, engineSha, setSha, shard, shards, depth, movetime };
 const mine = set.games.filter((game, index) => index % shards === shard).slice(0, limit > 0 ? limit : undefined);
+try {
+  const b = await loadBook();
+  const buf = existsSync('book.json') ? readFileSync('book.json') : null;
+  console.log('BOOKCHECK cwd=' + process.cwd() + ' index_size=' + (b && b.size != null ? b.size : 'null') + ' bookjson_bytes=' + (buf ? buf.length : 'absent') + ' sha=' + (buf ? createHash('sha256').update(buf).digest('hex') : 'none'));
+} catch (e) { console.log('BOOKCHECK error ' + String(e).slice(0,200)); }
 const engine = await createEngine();
 const results = [];
 const write = () => writeFileSync(outPath, JSON.stringify({ shard, shards, model: 'book-v1', depth, movetime, set: setPath, codeSha, buildId, engineSha, setSha, count: results.length, results }, null, 1));
