@@ -55,6 +55,7 @@ for (const game of mine) {
             ratings: review.ratings,
             acpl: review.acpl,
             depthReached: review.depth,
+            moves: (review.moves || []).map((m) => ({ ply: m.ply, san: m.san, label: m.label, loss: m.loss })),
             ...stamp,
         });
     } catch (error) {
